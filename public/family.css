@@ -13,23 +13,8 @@ h1, h2, h3, h4 { font-family: var(--heading); letter-spacing: 0; line-height: 1.
 h1 { font-size: clamp(2.8rem, 6.3vw, 5.2rem); }
 .header { background: rgba(16, 16, 32, .95); border-bottom-color: rgba(144, 240, 224, .2); }
 .nav { min-height: 86px; gap: 1rem; padding-block: .7rem; }
-.brand { flex-shrink: 0; gap: .7rem; }
-.brand img { width: 72px; }
-.brand-text { font-family: var(--heading); font-weight: 900; }
-.brand-text .brand-name {
-  display: grid;
-  margin: 0;
-  font-size: 1.1rem;
-  line-height: .95;
-  letter-spacing: 0;
-  text-transform: uppercase;
-}
-.brand-name span { display: inline; margin: 0; font-size: inherit; line-height: inherit; letter-spacing: 0; }
-.brand-name .brand-strange { color: var(--purple); text-shadow: 0 0 12px rgba(143, 77, 255, .8); }
-.brand-name .brand-but { color: var(--cyan); text-shadow: 0 0 12px rgba(95, 216, 255, .8); }
-.brand-name .brand-true { color: var(--gold); text-shadow: 0 0 12px rgba(255, 209, 102, .7); }
-.brand-text .brand-return { font-size: .7rem; color: var(--muted); letter-spacing: 0; text-transform: none; margin-top: .5rem; }
-.brand:hover .brand-return { color: var(--aqua); }
+.brand { flex-shrink: 0; }
+.brand img { width: 112px; height: auto; }
 .navlinks { gap: .9rem; }
 .navlinks > a { font-size: .88rem; font-weight: 700; }
 .navlinks > a:hover, .navlinks > a[aria-current="page"] { color: var(--aqua); }
@@ -77,8 +62,7 @@ h1 { font-size: clamp(2.8rem, 6.3vw, 5.2rem); }
   .section { padding: 2.5rem 0; }
 }
 @media (max-width: 530px) {
-  .brand img { width: 60px; }
-  .brand-text .brand-name { font-size: 1rem; }
+  .brand img { width: 94px; }
   .hero .eyebrow { font-size: .75rem; letter-spacing: 0; }
   .page-head h1 { font-size: 2.55rem; }
   .page-head .split-head > .sprite { display: block; width: 140px; margin: 1.2rem 0 0; }

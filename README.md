@@ -2,7 +2,7 @@
 
 A university invitation from Luke Nathan Hayes, with the Meet Me on Straddie tourism and events thread of his Strange but True sole trader business on Minjerribah / North Stradbroke Island.
 
-The website contains the complete 52-chapter invitation, introduction and prologue, 12 expanded topic guides, 18 possible experience formats, group gatherings, holiday-rental coordination and an enquiry planner. The clubs and community page connects suitable options with the proposed Sandy Sports Club, its developing internal Film Club and Point Lookout Fishing Club, where Luke is Secretary. Club involvement requires the relevant club's agreement. Original manuscript links are retained. Proposed organisations, facilities and partnerships must remain identified as proposals.
+The website contains the complete 59-chapter invitation, introduction and prologue, 12 expanded topic guides, 18 possible experience formats, group gatherings, holiday-rental coordination and an enquiry planner. The clubs and community page connects suitable options with the proposed Sandy Sports Club, its developing internal Film Club and Point Lookout Fishing Club, where Luke is Secretary. Club involvement requires the relevant club's agreement. Original manuscript links are retained. Proposed organisations, facilities and partnerships must remain identified as proposals.
 
 ## Website addresses
 
@@ -14,7 +14,7 @@ The website contains the complete 52-chapter invitation, introduction and prolog
 | https://github.com/auraofintelligence/strange-but-true | Existing business website source |
 | https://github.com/auraofintelligence/meet-me-on-straddie | Standalone source repository |
 
-The Cloudflare zone and Worker custom domains have been created. Luke saved `colin.ns.cloudflare.com` and `shaz.ns.cloudflare.com` at GoDaddy on 5 December 2026. Cloudflare activation was still pending at the source import check. The previous GoDaddy DNS record list has not been compared with Cloudflare. Recheck live state before making changes and preserve existing DNS records.
+The Cloudflare zone and Worker custom domains have been created. Luke saved `colin.ns.cloudflare.com` and `shaz.ns.cloudflare.com` at GoDaddy on 5 December 2026. The apex, www and invitation custom domains have active TLS certificates, verified on 6 December 2026. The previous GoDaddy DNS record list has not been compared with Cloudflare. Recheck live state before making changes and preserve existing DNS records.
 
 ## Build and edit
 
@@ -39,13 +39,13 @@ Luke supplied the portrait, travel, creative and beach photographs used here. Th
 
 The planner prepares a brief locally and forwards the visitor to the existing Strange but True contact form. It does not submit, charge or confirm a booking. Academic enquiries use `University invitation and collaboration`; island visits use `Meet Me on Straddie`. The existing site's shared script supports recognised `topic` and plain-text `message` query parameters.
 
-The current contact links use the functioning GitHub Pages business website. Once the apex domain is active, they can be changed to `https://strangebuttrue.xyz/contact.html` after testing the same form handoff there.
+All business-site links and the enquiry handoff use `https://strangebuttrue.xyz/`. Links to separate Aura of Intelligence projects retain their own addresses.
 
 ## Source import and deployment coordination
 
 Imported from Luke's supplied `meet-me-on-straddie-source.zip` into `G:\GithubLocal-PC\meet-me-on-straddie` on 5 December 2026. Archive SHA-256: `ebc5b5816a5dbca3abd68e815717ae661f90ae1e821a7a04df768c5e79800d90`. Source content and supplied assets are preserved. The generator explicitly reads and writes UTF-8 so it works on Windows.
 
-Coordinate with Luke before deployment or enabling automatic deployment while ChatGPT updates live imagery. This import does not deploy or change the existing Worker.
+Coordinate with Luke before future deployments or enabling automatic deployment while ChatGPT updates live imagery. Luke authorised deployment on 5 December and requested the revised manuscript, card imagery, header and domain links on 6 December.
 
 ## Cloudflare deployment
 
@@ -69,6 +69,14 @@ The local browser preview connection timed out, so interactive search, shortlist
 
 ## Strange but True styling alignment
 
-The shared page generator loads Nunito Sans and Atkinson Hyperlegible, matching the original business website. The header retains the complete banner alongside the coloured wordmark and a labelled link to the main business website. Purple primary buttons, cyan secondary buttons, content width and heading spacing follow the original identity. Three existing sprites illustrate the homepage entry cards, and section sprites remain visible on mobile. No manuscript, photograph or artwork files were changed.
+The shared page generator loads Nunito Sans and Atkinson Hyperlegible, matching the original business website. The header uses the complete original banner as a single logo linked to the main business website. Purple primary buttons, cyan secondary buttons, content width and heading spacing follow the original identity. Three existing sprites illustrate the homepage entry cards, and section sprites remain visible on mobile. No manuscript, photograph or artwork files were changed.
 
 Validation for this styling update: all 96 pages passed local link, fragment and duplicate-ID checks; repeated builds were identical. The homepage and sprite cards were inspected at desktop and 390-pixel mobile widths, and the mobile menu was exercised through the Meet on Straddie page. The local preview worked for this update. Deployment remains subject to coordination with Luke.
+
+## Revised narration and visual update, 6 December 2026
+
+Imported `aFGiTAoSI_University_Invitation_Narration_Linked_8.docx`: 59 chapters across 12 parts, plus introduction and prologue. Seven new chapters cover relationships and families, film worldbuilding, and an invitation to everyday people. Another 46 existing chapters have revised text. The source filename and SHA-256 are recorded in `manuscript.json`.
+
+To import a future revision, run `python tools/import-manuscript.py "path/to/document.docx"`, then `python build.py` and `python tools/check-site.py`. Unsupported content stops the importer for review. Word cross-chapter bookmarks become working page links. Chapter counts and the audience starting point are derived from the imported content. Numbered chapter URLs follow the current document's numbering.
+
+The 103-page build preserves all 737 reading paragraphs and 377 embedded links, including eight Word bookmarks. Every one of the 110 cards has an appropriate sprite from the supplied atlases. The single-logo header, mobile menu, chapter search and square sprite proportions were checked in the browser. All photographs and artwork files remain unchanged.
