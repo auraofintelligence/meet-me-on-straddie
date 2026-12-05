@@ -82,3 +82,10 @@ To import a future revision, run `python tools/import-manuscript.py "path/to/doc
 The 103-page build preserves all 737 reading paragraphs and 377 embedded links, including eight Word bookmarks. Every one of the 110 cards has an appropriate sprite from the supplied atlases. The single-logo header, mobile menu, chapter search and square sprite proportions were checked in the browser. All photographs and artwork files remain unchanged.
 
 Published the revised site to the existing Cloudflare Worker on 6 December 2026 (Brisbane time), from source commit `96e8f36`. The custom domain was checked live: the new chapter search, single-logo header, eight illustrated gathering cards and 59-chapter homepage count all passed. The enquiry category and full brief reached the existing form on `strangebuttrue.xyz` without sending an enquiry. Existing DNS records and all ten image assets were retained. Both GitHub repository website fields now point to their custom domains.
+
+## Clearer navigation, 6 December 2026
+
+The main menu now has four plain destinations: Home, Read the invitation, Visit Straddie and Enquire. The reading index groups chapters into the twelve manuscript parts, with direct links to the introduction, prologue and audience invitations. Chapter, idea, experience and main pages have named previous and next links above the footer. A back-to-top control appears after scrolling.
+
+Sprite artwork is now used as a landmark on selected cards. The reading index uses compact text links, the experience index uses each category illustration once, and gatherings use two distinct illustrations. The site now shows 24 illustrated cards across its pages, down from 110. The original image atlases and Luke's photographs are unchanged. Local validation passed for all 103 pages, all 737 manuscript paragraphs and 377 links. The reading list, mobile layout, footer links and back-to-top control were checked in a browser.
+

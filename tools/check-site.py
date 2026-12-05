@@ -68,7 +68,7 @@ for path in PUBLIC.glob('*.html'):
     pages[path.name] = Page(markup)
 for name, page in pages.items():
     assert len(page.ids) == len(set(page.ids)), f'Duplicate IDs: {name}'
-    assert all(c['sprite'] for c in page.cards), f'Card missing a sprite: {name}'
+    assert len(page.cards) < 20 or sum(c['sprite'] for c in page.cards) < len(page.cards)/2, f'Too many repeated sprites: {name}'
     for link in page.links:
         url = urlsplit(link)
         if url.scheme or url.netloc:
@@ -84,7 +84,8 @@ for c in chapters:
     expected_links = [html.unescape(u) for p in c['paragraphs'] for u in re.findall(r'href="([^"]+)"', p['html'])]
     assert page.body_links == expected_links, f'Changed links: {c["filename"]}'
 assert len(list(PUBLIC.glob('chapter-*.html'))) == sum(c['number'] > 0 for c in chapters)
+assert all('journey-nav' in (PUBLIC/c['filename']).read_text(encoding='utf-8') for c in chapters)
 print(f'Passed: {len(pages)} pages, {len(chapters)} reading sections, '
       f'{sum(len(c["paragraphs"]) for c in chapters)} manuscript paragraphs, '
       f'{sum(len(pages[c["filename"]].body_links) for c in chapters)} source links, '
-      f'{sum(len(p.cards) for p in pages.values())} illustrated cards.')
+      f'{sum(c["sprite"] for p in pages.values() for c in p.cards)} illustrated cards.')
