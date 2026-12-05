@@ -1,0 +1,111 @@
+{
+  "title": "A little play. A wider circle.",
+  "short": "Community clubs can give an island visit another dimension: a beach activity, a film conversation or a chance to understand how people make things happen together.",
+  "clubs": [
+    {
+      "title": "Sandy Sports Club",
+      "tag": "Luke is starting this club",
+      "sprite": "stay",
+      "paragraphs": [
+        "Luke is developing Sandy Sports Club as a proposed club for beach activities, recreation and community connection on Minjerribah. Its developing Film Club belongs within Sandy Sports Club, bringing together opportunities to watch, make, share and learn about island films.",
+        "An agreed Meet Me on Straddie programme could pair suitable beach play with a conversation about recreation, belonging or community event design. A film discussion or screening could also be explored with the developing Film Club. Activities, equipment, facilitation, location, screening rights and club involvement would need to be agreed for the particular occasion.",
+        "Sandy's Film Club also proposes fundraising for a reconfigurable LED screen kit: smaller arrangements for workshops, medium arrangements for club events and larger outdoor cinema configurations. That equipment is a fundraising goal, with the actual setup for a gathering agreed separately."
+      ],
+      "url": "https://sandysportsclub.com/",
+      "label": "Explore Sandy Sports Club",
+      "links": [
+        {
+          "label": "Sandy Sports Film Club",
+          "url": "https://sandysportsclub.com/film-club.html"
+        },
+        {
+          "label": "Modular screen fundraising proposal",
+          "url": "https://sandysportsclub.com/donate.html"
+        }
+      ]
+    },
+    {
+      "title": "Point Lookout Fishing Club",
+      "tag": "Luke is the club secretary",
+      "sprite": "shared-table",
+      "paragraphs": [
+        "Luke serves as secretary of Point Lookout Fishing Club. That role brings a practical connection with club administration, volunteering and the work behind community activities.",
+        "A suitable club or community gathering could open conversations about participation, office-holder responsibilities, local recreation or organising a group well. Any PLFC activity, introduction, venue use or club participation needs the club's agreement and its usual arrangements.",
+        "The linked PLFC clubhouse website is a developing preview for club review. Use a direct enquiry to discuss any current club arrangements rather than relying on the preview as an events booking service."
+      ],
+      "url": "https://plfc-clubhouse.auraofintelligence.workers.dev/#home",
+      "label": "Explore the PLFC website preview"
+    }
+  ],
+  "programmes": [
+    {
+      "title": "Beach play, then a story to tell",
+      "short": "Pair a suitable beach activity with a simple phone-filming or storyboard exercise. A conversation afterwards can connect teamwork, storytelling and the work of starting a community club.",
+      "activities": [
+        "Agreed informal beach play at a suitable pace",
+        "A simple filming or storyboard activity with participants who choose to take part",
+        "A conversation about the developing Sandy Sports Club and Film Club"
+      ],
+      "links": [
+        {
+          "label": "Play first, ideas later",
+          "url": "experience-play-and-belong.html"
+        },
+        {
+          "label": "One good question",
+          "url": "experience-one-good-question.html"
+        }
+      ]
+    },
+    {
+      "title": "A little play, a film and something to discuss",
+      "short": "Pair a suitable daytime activity with a Film Club conversation or a separately agreed screening. The group might explore creativity, the island, scientific storytelling or a question raised by the film.",
+      "activities": [
+        "A suitable daytime activity",
+        "A break or independently arranged meal",
+        "A film conversation, or a screening with the required venue, rights and equipment arrangements"
+      ],
+      "links": [
+        {
+          "label": "A screen, a story, a conversation",
+          "url": "experience-screen-and-discuss.html"
+        },
+        {
+          "label": "Make the idea visible",
+          "url": "experience-creative-lab.html"
+        }
+      ]
+    },
+    {
+      "title": "People who make a community happen",
+      "short": "Combine a hosted conversation with an agreed introduction to club life, volunteering or the systems behind a community activity. University and alumni groups could bring questions about governance, learning, participation or local work.",
+      "activities": [
+        "A question-led discussion with Luke",
+        "A possible club introduction where the club agrees",
+        "A reflection on roles, skills and useful next steps"
+      ],
+      "links": [
+        {
+          "label": "A day beyond the faculty walls",
+          "url": "experience-faculty-away-day.html"
+        },
+        {
+          "label": "A shared table, a wider conversation",
+          "url": "experience-shared-table.html"
+        }
+      ]
+    }
+  ],
+  "arrangements": "These are possible programme shapes, with no fixed dates or prices. Club participation, venues, equipment and any screening are confirmed separately. Guests can enjoy a conversation without joining a club. Membership, volunteering, training or access to a club activity follows that club's own arrangements.",
+  "source_notes": {
+    "research_file": "../clubs-content.json",
+    "primary_sources": [
+      "https://sandysportsclub.com/",
+      "https://sandysportsclub.com/film-club.html",
+      "https://sandysportsclub.com/donate.html",
+      "https://plfc-clubhouse.auraofintelligence.workers.dev/#home"
+    ],
+    "roles": "Luke supplied his role as Sandy Sports originator and Point Lookout Fishing Club secretary in this conversation.",
+    "status": "Sandy Sports remains proposed, including developing Film Club. PLFC exists; linked clubhouse software is committee-review preview."
+  }
+}

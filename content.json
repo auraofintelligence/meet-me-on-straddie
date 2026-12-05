@@ -1,0 +1,993 @@
+{
+  "audience": {
+    "primary": "The university community: prospective and current students, graduates, teachers, lecturers, researchers, professors, heads of schools, deans and alumni.",
+    "also_welcome": "Creative practitioners, experienced tradespeople, community organisations, local enterprises, lifelong learners and curious visitors with their own questions.",
+    "principle": "No academic title, political affiliation or agreement with the whole philosophy is required to enjoy an appropriate gathering."
+  },
+  "positioning": {
+    "name": "Meet Me on Straddie",
+    "parent": "Strange but True",
+    "hero": "An island. A good question. A world of possibilities.",
+    "intro": "Meet Luke on Minjerribah, North Stradbroke Island, for hosted conversations, project outings, creative gatherings and workshops shaped around your interests. Bring your curiosity; we’ll work out the kind of occasion that suits your group.",
+    "business": "A tourism and events thread of Luke’s Strange but True sole-trader business.",
+    "booking": "Enquire to shape an occasion. Dates, availability, scope and prices are agreed directly before a booking is confirmed."
+  },
+  "experiences": [
+    {
+      "slug": "one-good-question",
+      "title": "One good question",
+      "category": "conversation",
+      "short": "Bring the question that keeps following you around. Make some space to explore it together.",
+      "paragraphs": [
+        "An unhurried conversation can be a useful beginning when an idea crosses more than one field. You might be choosing a course, wrestling with an AI question, considering a community project or wondering how a creative interest connects with the rest of your life. Start with the thing you actually care about.",
+        "Luke can introduce relevant examples from the public projects and explain how they developed. You bring your own experience, doubts and possible directions. The aim is to leave with a clearer question and some useful paths to follow, whether or not those paths remain connected with the wider work."
+      ],
+      "activities": [
+        "Agree one starting question",
+        "Explore related examples and sources",
+        "Sketch possible next steps"
+      ],
+      "topics": [
+        "Personal intelligence",
+        "Learning",
+        "Creative practice",
+        "A fair go"
+      ],
+      "audience": "Individuals, Prospective students, Graduates, Lifelong learners.",
+      "practical": "An informal conversation by arrangement. Choose a suitable public meeting place or agreed venue; refreshments and other inclusions are confirmed in the quote.",
+      "status": "Suggested format ,  enquire to shape an occasion"
+    },
+    {
+      "slug": "ideas-salon",
+      "title": "Strange but True ideas salon",
+      "category": "conversation",
+      "short": "A hosted exchange for people who enjoy a big question and a view beyond their usual subject.",
+      "paragraphs": [
+        "A salon gives a small group room to compare perspectives without needing to arrive at a single agreed answer. Choose a theme such as a fair go in the age of AI, time and ownership, the future of learning or what makes a community worth belonging to. A short introduction opens the conversation; the people in the room give it direction.",
+        "The source manuscript invites criticism and independent judgement. That spirit matters here. A scientist, a musician, a tradesperson and a student may notice quite different things in the same proposal. We can keep those differences visible and ask what would help us understand them better."
+      ],
+      "activities": [
+        "Choose a shared theme",
+        "Use a project or creative work as a conversation starter",
+        "Compare perspectives and unanswered questions"
+      ],
+      "topics": [
+        "Joyful Responsible Abundance",
+        "Human values",
+        "AI and society"
+      ],
+      "audience": "Student societies, Alumni groups, Mixed-interest groups.",
+      "practical": "Public or private format, venue and group size by agreement. Participation does not imply membership or endorsement of a political or other proposed organisation.",
+      "status": "Suggested format ,  enquire to shape an occasion"
+    },
+    {
+      "slug": "shared-table",
+      "title": "A shared table, a wider conversation",
+      "category": "shared-table",
+      "short": "Make a meal the meeting place for ideas, stories and new connections.",
+      "paragraphs": [
+        "Food is an easy way into a complex conversation. An agreed meal can bring together people who would rarely meet in the same lecture, office or committee room. It can also be enjoyed simply as a meal, with room for the conversation to wander.",
+        "The proposed Shared Table work links gardens, kitchens, surplus produce, recipes and the relationships that make useful local cooperation possible. A hosted gathering can explore those ideas through a chosen topic: food resilience, community knowledge, time, belonging or the skills we would like to share. Any catering or food preparation is arranged for the particular occasion."
+      ],
+      "activities": [
+        "Choose the style of gathering",
+        "Agree food and dietary arrangements",
+        "Use optional discussion prompts",
+        "Leave space for ordinary conversation"
+      ],
+      "topics": [
+        "Food systems",
+        "Shared Table",
+        "Community relationships"
+      ],
+      "audience": "Research groups, Alumni, Visiting friends, Community organisations.",
+      "practical": "Food, venue permission, dietary requirements, preparation and cleaning responsibilities must be agreed. No catering provider or functioning Shared Table network is implied.",
+      "status": "Suggested format ,  enquire to shape an occasion",
+      "club_link": true
+    },
+    {
+      "slug": "sunset-salon",
+      "title": "Sunset, songs and possibilities",
+      "category": "music-film",
+      "short": "An easy-going listening and conversation format shaped around place, music and the questions the day leaves behind.",
+      "paragraphs": [
+        "Luke’s music carries stories about Minjerribah, care, travel, personal identity and imagined futures. A small listening session can open those themes without requiring everyone to read a long document beforehand. A favourite track may give one person a research question and another a memory of their own.",
+        "This format can be quiet and reflective or more social, depending on the group and the setting. Discuss how music changes the way an idea is encountered, compare versions of a song or simply enjoy an agreed selection together. A live performance or DJ element would be a separate agreed inclusion."
+      ],
+      "activities": [
+        "Choose a musical thread",
+        "Listen to selected i C. infinity songs",
+        "Discuss place, memory and possible futures"
+      ],
+      "topics": [
+        "Music",
+        "Personal history",
+        "Creative communication"
+      ],
+      "audience": "Creative practitioners, Student groups, Visitors, Alumni.",
+      "practical": "Weather, sunset timing, sound restrictions and venue permission shape the plan. Amplified music, food and live performance are only included when specifically agreed.",
+      "status": "Suggested format ,  enquire to shape an occasion"
+    },
+    {
+      "slug": "ferry-gateway",
+      "title": "The ferry gateway, reimagined",
+      "category": "projects",
+      "short": "Use the island’s arrival point to explore transport, design and the choices that shape a place.",
+      "paragraphs": [
+        "The ferry gateway brings infrastructure into everyday view: how people arrive, wait, transfer, park, move freight and find their way. A public-place outing can use that familiar setting to introduce Luke’s independent alternative business-case enquiry and the linked Ferry Terminal Open Data Lab.",
+        "Compare the existing experience with ideas shown in public models and illustrations. Ask what a useful change would need to establish about access, ecology, cost, cultural priorities, operations and long-term benefit. This is a discussion of proposals and observations from suitable public locations; the proposed tunnels and connected facilities are not built attractions."
+      ],
+      "activities": [
+        "Observe an agreed public area",
+        "Explore source photographs and models",
+        "Compare questions about access and transport",
+        "Identify evidence a design would need"
+      ],
+      "topics": [
+        "Grain by Grain",
+        "Ferry Terminal Open Data Lab",
+        "Transport",
+        "Built environment"
+      ],
+      "audience": "Engineering and design groups, Policy students, Researchers, Curious visitors.",
+      "practical": "Route, mobility requirements, weather and suitable public access are agreed in advance. No access to restricted transport operations or endorsement by ferry operators or government is implied.",
+      "status": "Suggested format ,  enquire to shape an occasion"
+    },
+    {
+      "slug": "place-and-model",
+      "title": "A place and its digital twin",
+      "category": "projects",
+      "short": "Take a closer look at what a model can show, what it misses and whose knowledge belongs in it.",
+      "paragraphs": [
+        "A digital twin begins with a real place and a limited set of observations. An agreed walk, accessible outing or indoor session can explore how photographs, measurements, maps, memories and proposals become a representation. The interesting questions include what was selected, what remains uncertain and who has authority over the information.",
+        "Participants can compare a view of a place with selected public project material and discuss how a model might help explain an issue. Optional photography or mapping would have a defined purpose and permission arrangements. A useful outcome might be a list of better questions rather than a polished 3D model."
+      ],
+      "activities": [
+        "Look at a place through several kinds of record",
+        "Distinguish observation and inference",
+        "Sketch a useful modelling question"
+      ],
+      "topics": [
+        "Digital twins",
+        "Place-based learning",
+        "Provenance",
+        "Accessible design"
+      ],
+      "audience": "Design students, Computing groups, Environmental researchers, Creative visitors.",
+      "practical": "No private property, cultural knowledge or identifiable people are recorded without appropriate permission. Equipment, route and any practical modelling work are agreed separately.",
+      "status": "Suggested format ,  enquire to shape an occasion"
+    },
+    {
+      "slug": "citizen-science",
+      "title": "Small observations, bigger questions",
+      "category": "projects",
+      "short": "Explore how an ordinary observation can become the beginning of a worthwhile enquiry.",
+      "paragraphs": [
+        "An observation gains meaning through its place, time, method and circumstances. A coast-side discussion or agreed public-place outing can introduce the Sensorium idea through things that are easy to recognise: a changing shoreline, temperature, shade, water, a plant or the timing of an event.",
+        "Choose one question and consider what would need to be measured, what an instrument could actually establish and which other explanations might account for the result. This is an introduction to careful observation and source-linked thinking. Formal field research, collecting specimens and work requiring specialist expertise would need their own arrangements."
+      ],
+      "activities": [
+        "Choose an observable question",
+        "Describe a measurement and its limitations",
+        "Compare an observation with a model",
+        "Discuss how findings could return to a community"
+      ],
+      "topics": [
+        "Web3 Sensorium",
+        "Environmental observation",
+        "Scientific method"
+      ],
+      "audience": "Students, Teachers, Citizen-science groups, Lifelong learners.",
+      "practical": "Activity depends on route, conditions and permission. Wildlife observation is incidental, sightings cannot be guaranteed, and no collecting or research-station access is included by default.",
+      "status": "Suggested format ,  enquire to shape an occasion"
+    },
+    {
+      "slug": "aura-workshop",
+      "title": "Your memories, your meaning",
+      "category": "workshop",
+      "short": "A gentle introduction to personal knowledge, memory maps and the minimum viable self.",
+      "paragraphs": [
+        "Bring an example you are comfortable discussing, or work with a fictional one. A song, a photograph or a remembered turning point can reveal how moments connect across a life. Explore ways of ordering those connections by time, place, people and the questions that matter now.",
+        "Luke can show public examples from his own memory map, work history and spatial interfaces. The workshop asks what would make a personal intelligence environment useful to its owner, how they could correct it and what they would choose to keep private. It is an educational and creative activity, with no requirement to disclose intimate history."
+      ],
+      "activities": [
+        "Explore public or fictional examples",
+        "Map a chosen memory or learning thread",
+        "Consider permissions and portability",
+        "Choose a useful next experiment"
+      ],
+      "topics": [
+        "Aura of Intelligence",
+        "Minimum viable self",
+        "Memory",
+        "Personal archives"
+      ],
+      "audience": "Students, Educators, Designers, Alumni, Lifelong learners.",
+      "practical": "Participants choose what to bring and share. No clinical assessment, therapy, biometric collection or health treatment is part of this workshop.",
+      "status": "Suggested format ,  enquire to shape an occasion"
+    },
+    {
+      "slug": "ai-in-your-hands",
+      "title": "AI in your own hands",
+      "category": "workshop",
+      "short": "Move from impressive answers to questions about context, sources, tools and practical control.",
+      "paragraphs": [
+        "AI becomes more useful when we understand the task, the information it can draw on and the way its answer will be checked. This session can use an agreed non-sensitive example to compare a generated explanation with its sources and examine what a personal or local system would need to do well.",
+        "The discussion connects personal devices with the proposed Missing Middle of community computing. There is room to explore compact models, retrieval, local operation, remote services, privacy, maintenance and the freedom to change providers. The workshop is shaped around the group’s existing knowledge and the tools available for the occasion."
+      ],
+      "activities": [
+        "Choose a practical non-sensitive task",
+        "Trace an answer back to sources",
+        "Explore personal and community computing options",
+        "Identify a useful next learning step"
+      ],
+      "topics": [
+        "AI literacy",
+        "Personal computing",
+        "Missing Middle",
+        "Data control"
+      ],
+      "audience": "Students, Educators, Small-business groups, Community organisations.",
+      "practical": "Demonstration software, devices and any account requirements are confirmed beforehand. Do not bring confidential workplace or personal records unless a suitable arrangement has been made.",
+      "status": "Suggested format ,  enquire to shape an occasion"
+    },
+    {
+      "slug": "evidence-clinic",
+      "title": "From a claim to a better question",
+      "category": "workshop",
+      "short": "A practical session for separating observations, models, assumptions and stories.",
+      "paragraphs": [
+        "An attractive image and a confident paragraph can make a proposal feel more mature than it is. Choose a public example and explore what it actually establishes: an observation, a calculation, an interpretation, a prediction or an imagined possibility. Then ask what evidence would move the enquiry forward.",
+        "The source manuscript returns to this distinction throughout law, science, health, civic information and creative media. A group can apply the same habit to its own public communication, an assignment or a project proposal. The purpose is to make curiosity more productive and the limitations easier to see."
+      ],
+      "activities": [
+        "Choose a public claim or illustration",
+        "Map the sources and assumptions",
+        "Compare alternative explanations",
+        "Draft a clearer question or caption"
+      ],
+      "topics": [
+        "Research literacy",
+        "Provenance",
+        "Scientific disagreement",
+        "Communication"
+      ],
+      "audience": "Research students, Teachers, Journalism and media groups, Lifelong learners.",
+      "practical": "Uses public or appropriately cleared material. Legal, medical and financial questions remain with the relevant qualified professionals.",
+      "status": "Suggested format ,  enquire to shape an occasion"
+    },
+    {
+      "slug": "community-wealth",
+      "title": "Who owns the future?",
+      "category": "workshop",
+      "short": "Explore ownership, useful work and the value that a community can retain.",
+      "paragraphs": [
+        "An AI-generated business idea still needs people, equipment, customers, time and a workable arrangement. This workshop uses public proposals to explore how productive assets could be financed, operated, maintained and eventually owned. A community computing node or small enterprise can make the questions concrete.",
+        "Compare the perspectives of a worker, an existing owner, a customer, a financier and a community member. Follow costs and responsibilities over the life of an asset. The Braided Economy then opens another view: money, voluntary human time and actual outcomes need different measures."
+      ],
+      "activities": [
+        "Choose a sample enterprise or asset",
+        "Map owners, operators, users and responsibilities",
+        "Compare assumptions and missing evidence",
+        "Discuss what a fair go would mean in that setting"
+      ],
+      "topics": [
+        "Mutual Futures",
+        "500 Queens",
+        "Braided Economy",
+        "Community wealth"
+      ],
+      "audience": "Business students, Alumni, Social-enterprise groups, Researchers.",
+      "practical": "Educational discussion using illustrative cases. No investment offer, promised return or personalised financial advice is made.",
+      "status": "Suggested format ,  enquire to shape an occasion"
+    },
+    {
+      "slug": "creative-lab",
+      "title": "Make the idea visible",
+      "category": "music-film",
+      "short": "Turn a complicated question into a storyboard, visual explanation or short creative concept.",
+      "paragraphs": [
+        "A question can become easier to understand when someone chooses a useful way to show it. This session can bring writers, designers, researchers and people with practical experience together around one agreed subject. A sketch, a game mechanic, a short script or a song response might be the right beginning.",
+        "The Build lane and Screen lane give the group a clear way to work with reality and imagination. Existing observations can anchor the story; an imagined scene can help expose a question. Generated pictures and speculative scenes should carry their origins so the audience can follow the distinction."
+      ],
+      "activities": [
+        "Choose an idea and an audience",
+        "Find the source material",
+        "Develop a storyboard or creative concept",
+        "Review what the audience might misunderstand"
+      ],
+      "topics": [
+        "Film",
+        "Animation",
+        "Game design",
+        "Science communication",
+        "Infinity Engines"
+      ],
+      "audience": "Creative students, Researchers, Media groups, Mixed-discipline teams.",
+      "practical": "Deliverable, software, equipment and rights to participant work are agreed for the session. Production of a finished film or commissioned artwork is a separate scope.",
+      "status": "Suggested format ,  enquire to shape an occasion",
+      "club_link": true
+    },
+    {
+      "slug": "play-and-belong",
+      "title": "Play first, ideas later",
+      "category": "stay",
+      "short": "Build an afternoon around enjoyable movement and the company of other people.",
+      "paragraphs": [
+        "Sport can be a doorway into friendship, teamwork, event design or a question about accessible recreation. It can also be worth doing simply because playing is fun. An agreed informal activity can be paired with a short conversation about the proposed Sandy Sports Club and the work that makes community recreation possible.",
+        "Choose a suitable activity, pace and setting for the group. Equipment, facilitation and any coaching need to be confirmed. People who prefer to watch, talk or take part in a quieter role should have room to enjoy the occasion too.",
+        "Luke is starting Sandy Sports Club, including its developing Film Club. An agreed programme could connect suitable beach play with a simple filming, storytelling or film-discussion activity. Club involvement and the equipment or facilitation for that occasion would need to be confirmed."
+      ],
+      "activities": [
+        "Agree an activity and pace",
+        "Enjoy an organised social session",
+        "Use optional reflection on teamwork or community sport"
+      ],
+      "topics": [
+        "Sandy Sports",
+        "Recreation",
+        "Belonging",
+        "Event design"
+      ],
+      "audience": "Student societies, Alumni, Visiting groups, Community groups.",
+      "practical": "Weather, surface, access, equipment and participant requirements determine suitability. Sandy Sports Club is proposed, with no clubhouse or established club service implied. Any club-linked programme is developed with the club arrangements agreed for that occasion.",
+      "status": "Suggested format ,  enquire to shape an occasion",
+      "club_link": true
+    },
+    {
+      "slug": "screen-and-discuss",
+      "title": "A screen, a story, a conversation",
+      "category": "music-film",
+      "short": "A film or visual presentation can give a group a shared place to begin.",
+      "paragraphs": [
+        "Choose an agreed piece of creative or project material and spend time with the questions it raises. A documentary treatment, source-linked presentation or short film can connect scientific, local and personal perspectives in a way a long report cannot.",
+        "The proposed Long Game: Grain by Grain offers one thread: a place, the capabilities people need and the future they might imagine together. The session can examine how a storyteller distinguishes evidence from a simulated scene, or it can simply open a wider discussion around an agreed theme.",
+        "Sandy Sports Club's developing Film Club provides another possible thread: watching, making and sharing island films. Its proposed modular LED screen kit is a fundraising goal, with any actual screening setup agreed for the event."
+      ],
+      "activities": [
+        "Choose cleared screening material",
+        "Watch together",
+        "Explore the story and its evidence",
+        "Discuss possible creative or research responses"
+      ],
+      "topics": [
+        "Film",
+        "Grain by Grain",
+        "Research communication"
+      ],
+      "audience": "Film societies, Creative groups, Researchers, Community organisations.",
+      "practical": "Venue, equipment, screening rights, sound and weather arrangements must be agreed. An outdoor cinema installation or unreleased documentary screening is not assumed.",
+      "status": "Suggested format ,  enquire to shape an occasion",
+      "club_link": true
+    },
+    {
+      "slug": "game-design",
+      "title": "Play with the possibilities",
+      "category": "workshop",
+      "short": "Explore a serious question through rules, choices, feedback and the pleasure of playing.",
+      "paragraphs": [
+        "A game can let people try a decision rather than only hear about it. Begin with a question about a community, a scientific instrument, a shared resource or an imagined place, then ask which choices a player would make and how the game would respond.",
+        "The wider work includes civic simulations, virtual scientific worlds and an escape-room team-building proposal. This workshop can borrow their questions without implying an operating escape-room attraction. A paper prototype or simple playable idea may be enough to discover what is interesting and what needs to change."
+      ],
+      "activities": [
+        "Choose the player experience",
+        "Sketch rules, choices and feedback",
+        "Try a small prototype",
+        "Discuss enjoyment, accessibility and learning"
+      ],
+      "topics": [
+        "Game design",
+        "Simulation",
+        "Escape-room concepts",
+        "Virtual Solar Swarm"
+      ],
+      "audience": "Game-design students, Educators, Creative teams, Student societies.",
+      "practical": "A facilitated design session, not a booking for an established escape room. Tools, materials and any finished prototype are agreed in advance.",
+      "status": "Suggested format ,  enquire to shape an occasion"
+    },
+    {
+      "slug": "faculty-away-day",
+      "title": "A day beyond the faculty walls",
+      "category": "stay",
+      "short": "Bring different disciplines into the same place and discover where their questions meet.",
+      "paragraphs": [
+        "A useful away-day can combine an agreed project outing, a hosted conversation and time for independent exchange. Engineering, business, law, education, health and creative practitioners may each see something different in the same public project. The point is to make those connections available without forcing everyone into a single programme.",
+        "The group can choose a focused question or a broader introduction to A Fair Go in the Age of Superintelligence. Leave with an agreed record of useful questions, possible introductions and the matters that need separate follow-up. Formal research, placements and institutional commitments remain decisions for the people authorised to make them."
+      ],
+      "activities": [
+        "Agree the group’s purpose",
+        "Combine suitable outings and discussion",
+        "Map disciplinary connections",
+        "Identify independently useful next steps"
+      ],
+      "topics": [
+        "Academic collaboration",
+        "Interdisciplinary research",
+        "Community capability"
+      ],
+      "audience": "Faculties, Research centres, Leadership groups, Teaching teams.",
+      "practical": "Agenda, travel, venue, access, food and facilitation by agreement. The visit does not establish a university partnership or grant research access.",
+      "status": "Suggested format ,  enquire to shape an occasion",
+      "club_link": true
+    },
+    {
+      "slug": "research-clinic",
+      "title": "The research-question clinic",
+      "category": "stay",
+      "short": "Bring an early idea and work towards a question someone can actually investigate.",
+      "paragraphs": [
+        "A wide horizon can hide a small, valuable research problem. Choose one public project and identify what exists, what is proposed, what remains unknown and what a useful result would establish. The session can connect that question with relevant disciplines and public source material.",
+        "Possible outputs include a question map, a preliminary scope or a list of evidence and capabilities to seek. An academic participant retains their own standards, interests and independence. A negative finding or a better alternative can be a valuable outcome."
+      ],
+      "activities": [
+        "Identify the originating problem",
+        "Inspect public sources and current limits",
+        "Define an investigable question",
+        "List methods, expertise and permissions needed"
+      ],
+      "topics": [
+        "Research design",
+        "Academic independence",
+        "Source archives"
+      ],
+      "audience": "Research students, Supervisors, Graduates, Capstone coordinators.",
+      "practical": "An exploratory discussion. Supervision, ethics approval, access to facilities, data-sharing and commercial rights require separate arrangements.",
+      "status": "Suggested format ,  enquire to shape an occasion"
+    },
+    {
+      "slug": "island-enquiry-retreat",
+      "title": "Make room for an island enquiry",
+      "category": "stay",
+      "short": "A longer visit for groups that want time to think, create and enjoy being together.",
+      "paragraphs": [
+        "A multi-day format can give a group room to explore one question from several directions. It might combine hosted discussions, suitable public-place outings, independent work, creative activity and meals, with time to enjoy the island between sessions. The plan begins with what the group hopes to understand or make.",
+        "Accommodation can be sourced through local estate agents or other accommodation providers under their own terms. A holiday rental can only host the agreed activity when its owner or authorised agent has permitted it. Event setup, pack-down and cleaning can be scoped separately with suitable local providers. The proposed ready SET Co-op is one future coordination pathway, not an established staffing guarantee."
+      ],
+      "activities": [
+        "Agree purpose, dates and pace",
+        "Choose accommodation and venue arrangements",
+        "Combine hosted and self-directed sessions",
+        "Plan setup, cleaning and a useful handover"
+      ],
+      "topics": [
+        "Research",
+        "Creative work",
+        "Team learning",
+        "Community capability"
+      ],
+      "audience": "Small research teams, Creative collaborators, Alumni groups, Professional groups.",
+      "practical": "Enquiry only. Accommodation, venue approval, transport, catering, equipment, noise conditions and supplier responsibilities must be confirmed; no current agent partnership is implied.",
+      "status": "Suggested format ,  enquire to shape an occasion",
+      "club_link": true
+    }
+  ],
+  "themes": [
+    {
+      "slug": "a-fair-go",
+      "title": "A fair go in the age of superintelligence",
+      "short": "What could people do with their lives if useful intelligence and productive capability were more widely available?",
+      "paragraphs": [
+        "The university invitation begins with a human question: what gives people the freedom to imagine lives they value and help make them possible? Access to an intelligent answer is one part of that freedom. Time, security, relationships, equipment, education and the ability to influence the conditions of participation matter too.",
+        "Luke uses Joyful Responsible Abundance as a three-part lens. Joy concerns the experience of living and the possibilities worth pursuing. Responsibility concerns consequences, obligations and relationships. Abundance concerns useful capabilities, resources and opportunities. People can question those words, interpret them differently and bring alternatives that better express their own purposes.",
+        "The projects connect personal memory and learning with community computing, ownership, recreation, civic information, science and creative work. Their shared architecture concerns how a record keeps its source, how a person chooses what to share, how a useful disagreement can be investigated and how knowledge returns to the people involved.",
+        "A conversation on Straddie is a small, practical way into that larger enquiry. You can arrive with a particular interest, enjoy the place and choose how much of the wider story to explore. Taking part does not require agreement with every forecast, scientific hypothesis or political proposal in the source manuscript."
+      ],
+      "questions": [
+        "What does a fair go mean in the circumstances you know?",
+        "Which capabilities would make a worthwhile difference?",
+        "Who can decide, own and benefit as technology changes?"
+      ],
+      "links": [
+        {
+          "label": "Joyful Responsible Abundance",
+          "url": "https://auraofintelligence.github.io/joyful-responsible-abundance/"
+        },
+        {
+          "label": "Project Atlas",
+          "url": "https://auraofintelligence.github.io/project-atlas/"
+        }
+      ],
+      "source_chapters": [
+        6,
+        7,
+        8,
+        13,
+        52
+      ]
+    },
+    {
+      "slug": "aura-personal-intelligence",
+      "title": "Aura and the person at the centre",
+      "short": "Memories, context, values and useful tools that remain connected through a changing life.",
+      "paragraphs": [
+        "Aura of Intelligence explores a personal environment in which selected memories, work, relationships, knowledge and intentions can maintain continuity. The minimum viable self is the first useful, recognisable account of that understanding. Its value comes from the relationships among meaningful moments and the person’s ability to revisit what they mean.",
+        "Public examples include a lifetime memory map, a spatial horn-torus interface and an illustrated record of work and learning. Each is a different representation of a life. A remembered account, a qualification, a source document and a generated illustration carry different kinds of evidence, even when they appear beside one another.",
+        "A useful personal AI would retrieve relevant context for a task while respecting its purpose. A job application, a medical conversation and a creative project need different information. The owner should be able to inspect an interpretation, correct it and move their permitted records to another tool. Shared research work and private reflection can remain separate.",
+        "On Straddie, this theme can be explored through public demonstrations, fictional examples or material participants freely choose to bring. The Geode, Genesis and related intensive pathways are proposals requiring their own development and research arrangements. An ordinary workshop does not involve clinical treatment or a requirement to share intimate data."
+      ],
+      "questions": [
+        "What would make a personal record useful to its owner?",
+        "How should uncertainty and changing memories appear?",
+        "Can a person correct the AI and leave with their records?"
+      ],
+      "links": [
+        {
+          "label": "Aura of Intelligence",
+          "url": "https://auraofintelligence.github.io/"
+        },
+        {
+          "label": "Minimum viable self",
+          "url": "https://auraofintelligence.github.io/aura-genesis-observer-studio/#questionnaire"
+        },
+        {
+          "label": "Lifetime Memory Map",
+          "url": "https://auraofintelligence.github.io/lifetime-memory-map/"
+        },
+        {
+          "label": "The Mind Behind the Man",
+          "url": "https://auraofintelligence.github.io/luke-nathan-hayes-man-and-mind/"
+        }
+      ],
+      "source_chapters": [
+        1,
+        4,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "slug": "community-computing",
+      "title": "Computing with a place in the community",
+      "short": "Explore the proposed Missing Middle between personal devices and enormous centralised facilities.",
+      "paragraphs": [
+        "The Missing Middle asks whether communities could gain useful intermediate computing capacity and a meaningful ownership interest in the assets that provide it. A local node might support selected AI workloads, multimedia, simulation, learning or community applications while maintaining relationships with specialist university and national resources.",
+        "A serious enquiry begins with demand and operating conditions. What work would run there? Who would pay? What power, cooling, connectivity, maintenance and security are needed? Who owns the premises and equipment, who operates the service, and what happens when hardware needs replacing? Editable planning figures help expose these questions; they do not establish a funded installation.",
+        "Heat reuse connects thermodynamics with the actual needs of a neighbouring facility. The temperature, timing and cost of delivering heat matter. Useful heat could be supplied without charge under an agreed arrangement; it should not quietly become assumed revenue in the finance model. Workforce development also requires qualified people, suitable supervision and ongoing support.",
+        "A group can explore public models and the fictional demonstration Command Centre, compare a sample site or connect an engineering question with business and education. No operational island compute facility or access to restricted equipment is offered through this website. Physical installations remain proposed and location-specific."
+      ],
+      "questions": [
+        "Which workloads belong locally and which need larger facilities?",
+        "What evidence would make a site financially and technically credible?",
+        "How could training and ownership strengthen local capability?"
+      ],
+      "links": [
+        {
+          "label": "Missing Middle infrastructure",
+          "url": "https://missing-middle-infrastructure.auraofintelligence.workers.dev/"
+        },
+        {
+          "label": "Financing workbench",
+          "url": "https://missing-middle-financing.auraofintelligence.workers.dev/"
+        },
+        {
+          "label": "Public demonstration Command Centre",
+          "url": "https://missing-middle-command-centre-demo.auraofintelligence.workers.dev/"
+        }
+      ],
+      "source_chapters": [
+        13,
+        14,
+        15,
+        48
+      ]
+    },
+    {
+      "slug": "ownership-time",
+      "title": "Ownership, time and the Braided Economy",
+      "short": "Follow the relationship between productive assets, useful work and the freedom to use time differently.",
+      "paragraphs": [
+        "Mutual Futures explores voluntary business succession and possible routes to shared productive ownership. An enterprise contains more than equipment: relationships, practical knowledge and the people who keep it useful also matter. Any transition needs real valuations, finance, legal agreements and a viable plan for the people involved.",
+        "The Braided Economy keeps money, voluntary human time and outcomes visible as separate things. In the current C-Hour design, one verified hour of voluntary human contribution has no dollar conversion, cash-out or investment value. Paid employment obligations remain separate, and essential rights and services do not depend on a person accumulating contribution records.",
+        "Intermittent Retirement asks how periods of funded freedom could become possible throughout life for learning, care, travel, creativity and recovery. 500 Queens asks how more women could gain the capital, relationships and authority to originate enterprises. Proposed community wealth funds extend the enquiry across generations and places.",
+        "An event can use an illustrative enterprise or asset to compare who owns, operates, benefits and bears a shortfall. These are proposals and research questions, not investment offers. Participants can bring quite different views about economics and still examine a concrete assumption together."
+      ],
+      "questions": [
+        "How does a productive asset create value over its whole life?",
+        "Who retains knowledge when an owner retires?",
+        "Could greater productivity give people more time and choices?"
+      ],
+      "links": [
+        {
+          "label": "Mutual Futures",
+          "url": "https://auraofintelligence.github.io/mutual-futures/"
+        },
+        {
+          "label": "500 Queens",
+          "url": "https://auraofintelligence.github.io/500-Queens-VC-2026/"
+        },
+        {
+          "label": "C-Hour introduction",
+          "url": "https://auraofintelligence.github.io/C-Hour-introduction/"
+        },
+        {
+          "label": "Community wealth and mutuals",
+          "url": "https://auraofintelligence.github.io/moreton-bay-community-wealth-and-mutuals/"
+        }
+      ],
+      "source_chapters": [
+        16,
+        48
+      ]
+    },
+    {
+      "slug": "learning-capability",
+      "title": "Learning, capability and the qualified self",
+      "short": "Practical knowledge that can travel with a person and remain useful to the next group.",
+      "paragraphs": [
+        "The proposed ready SET Co-op explores support for sustainable employment and training. Its developing portal includes local groups, learning guides, course-building tools, progress records and administrative workspaces. Cooperative formation and training-organisation registration remain to be established; some courses are deliberately draft material.",
+        "The qualified self is a person’s continuing record of capability. Formal qualifications, work samples, supervised assessments, practical experience and voluntary contributions carry different authority. A receiving organisation still decides what somebody is authorised to do in that setting, under its own responsibilities.",
+        "This theme connects education with handovers and institutional memory. A useful induction can show a new committee member what the role requires. A practitioner can preserve a method. A student can retain a permitted record of an experiment after the semester ends. AI-generated teaching material needs review by someone competent in the subject.",
+        "For a hosted gathering, the proposed relationship with ready SET Co-op offers a future way to coordinate suitable local work such as setup, pack-down and cleaning. Actual tasks, providers, qualifications, payment and responsibility must be established for each occasion. The website should never present a proposed cooperative as an existing guaranteed labour service."
+      ],
+      "questions": [
+        "What evidence shows that someone can apply a skill?",
+        "What should remain with the organisation through a handover?",
+        "How can learning stay enjoyable without assessing every moment?"
+      ],
+      "links": [
+        {
+          "label": "ready SET Co-op",
+          "url": "https://readysetco-op.com/"
+        },
+        {
+          "label": "Trust and handover work",
+          "url": "https://auraofintelligence.github.io/ready-set-co-op-trust-hub/"
+        },
+        {
+          "label": "Luke’s World of Work",
+          "url": "https://auraofintelligence.github.io/Lukes-world-of-work-experience/"
+        }
+      ],
+      "source_chapters": [
+        5,
+        17,
+        40,
+        41,
+        42,
+        43,
+        46
+      ]
+    },
+    {
+      "slug": "community-play",
+      "title": "Recreation, food and the joy of belonging",
+      "short": "Sport, meals, media and ordinary enjoyable activities can reveal new relationships.",
+      "paragraphs": [
+        "The proposed Sandy Sports Club connects beach volleyball and other activities with film, music, events, shared facilities and useful local roles. Its software explores the administration that makes a good session possible: equipment, planning, communication, membership proposals and handovers. The club and its facilities are still proposed.",
+        "The proposed Shared Table links gardens, pantries, surplus produce, recipes and meals. Garden Mate and Kitchen Mate offer public ways to explore growing conditions and food already available. The Straddie Noticeboard Network and Minjerribah Screen Media Network explore how local opportunities and independent voices might stay connected.",
+        "These activities can open research questions about accessibility, participation, communication, tourism, food waste and community resilience. They also have value through enjoyment itself. Someone can want an afternoon of sport or a shared meal without signing up for a research programme or the wider philosophy.",
+        "A Meet Me on Straddie gathering can borrow that welcoming approach while its own arrangements remain specific: the activity, venue, food, equipment, access, responsibilities and weather plan should be clear. A planned club, media network or facility is a subject to explore rather than an attraction to imply is already operating."
+      ],
+      "questions": [
+        "What makes an activity easy to join?",
+        "How can a group share administration and preserve the fun?",
+        "Which relationships remain useful after the event?"
+      ],
+      "links": [
+        {
+          "label": "Sandy Sports Club",
+          "url": "https://sandysportsclub.com/"
+        },
+        {
+          "label": "Shared Table Initiative",
+          "url": "https://auraofintelligence.github.io/shared-table-initiative/"
+        },
+        {
+          "label": "Straddie Noticeboard Network",
+          "url": "https://snn.readysetco-op.com/"
+        },
+        {
+          "label": "Screen Media Network",
+          "url": "https://auraofintelligence.github.io/minjerribah-screen-media-network/"
+        }
+      ],
+      "source_chapters": [
+        18,
+        19,
+        21
+      ]
+    },
+    {
+      "slug": "civic-evidence",
+      "title": "Public evidence and the rules we live with",
+      "short": "Make the path from a personal question to a source and an actual decision easier to follow.",
+      "paragraphs": [
+        "Luke’s legal enquiry began with the rules already affecting his own circumstances. The contemporary Your Relevance questionnaire, Australian Legal Engine and Legal Memory Workbench explore different parts of finding context, retrieving sources and preserving an investigation. They are developing research tools; their demonstrations do not amount to a maintained, complete legal-advice service.",
+        "The civic work connects a place or issue with decision-makers, consultation processes, evidence and alternatives. P4A remains a proposed political party, and its membership development is separate from the public information workbench. A researcher can study civic interfaces while retaining academic and political independence.",
+        "The annual civic budget and five Civic AI participation surges over three years are policy proposals for a continuing rhythm of public learning. The wider question is how people can understand and influence a decision while it is being developed, then return to see what happened.",
+        "A hosted discussion can use a public issue or fictional example to examine sources, uncertainty and routes to participation. It does not submit anything on participants’ behalf or require political affiliation. Legal advice and official determinations remain with the appropriate people and institutions."
+      ],
+      "questions": [
+        "Who has authority to make this decision?",
+        "Which source is current and what does it establish?",
+        "How can a person question or correct a public representation?"
+      ],
+      "links": [
+        {
+          "label": "Australian Law 2012",
+          "url": "https://auraofintelligence.github.io/australian-law-2012-lukes-relevance/"
+        },
+        {
+          "label": "Legal Memory Workbench",
+          "url": "https://auraofintelligence.github.io/legal-memory-workbench/"
+        },
+        {
+          "label": "P4A public workbench",
+          "url": "https://p4a.xyz/"
+        },
+        {
+          "label": "Redlands Civic Lab",
+          "url": "https://auraofintelligence.github.io/redlands-mayoral-campaign/"
+        }
+      ],
+      "source_chapters": [
+        2,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "slug": "sensorium-science",
+      "title": "The Sensorium and scientific disagreement",
+      "short": "Connect observations, models, interpretations and the questions that could distinguish them.",
+      "paragraphs": [
+        "The proposed Web3 Sensorium is a shared environment for scientific records with traceable sources and meaningful access arrangements. An observation belongs to an instrument, a time, a place and a method. A simulation belongs to its software, assumptions and inputs. Keeping those relationships visible helps another person examine a result.",
+        "Distributed software can support local operation and exchange, but a reconciled record is not automatically true. A signature can help establish who signed a message and whether it changed; calibration, interpretation and authority require their own evidence. Scientific practice remains essential to the architecture.",
+        "The idea scales from a garden or kitchen to a coastal observation and a planetary instrument. A household might share a selected growing result. A community could compare agreed measurements with researchers. Useful findings could return to the people who supplied the observations, while unrelated personal or culturally restricted information stays within its own arrangements.",
+        "On Straddie, this offers a rich introduction to research literacy and place-based learning. Participants can ask what would need to be measured, how a result could be reproduced and which evidence would change their view. Formal sampling, fieldwork or research involving participants needs its own permissions and design."
+      ],
+      "questions": [
+        "What does this instrument actually measure?",
+        "Which observation would distinguish the explanations?",
+        "How will a useful result return to the people involved?"
+      ],
+      "links": [
+        {
+          "label": "Web3 Sensorium for Science Debate",
+          "url": "https://p4a.xyz/pages/web3-sensorium.html"
+        },
+        {
+          "label": "Sovereign Space Builder",
+          "url": "https://auraofintelligence.github.io/SSB/"
+        },
+        {
+          "label": "Mate Ecosystem",
+          "url": "https://auraofintelligence.github.io/mate-ecosystem/"
+        }
+      ],
+      "source_chapters": [
+        24,
+        27,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "slug": "solar-system",
+      "title": "From an island question to the solar system",
+      "short": "Explore instruments, virtual worlds and the ambition to observe more of our celestial neighbourhood.",
+      "paragraphs": [
+        "Virtual Solar Swarm grew from a question Luke put to students in India: if transport were available, which instruments would they send to interesting solar-system objects, what would they measure and why? The continuing objective is a persistent network of 144,000 satellites or more. It remains a proposal supported by reports and interactive modelling software.",
+        "The current environment gives visitors ways to compare bodies, instruments, orbital assumptions, fleet allocations and communication constraints. A model can be useful for learning while retaining limits that would need independent validation for mission design. Real missions and imagined ones should remain distinguishable.",
+        "The original zero-delay communication aspiration is a foundational research question. Current quantum theory does not permit deliberately chosen information to be sent faster than light through entanglement alone. Demonstrating the proposed capability would require a reproducible departure from those predictions. Existing quantum sensing and communications research offers other substantial questions independently.",
+        "A session can connect astronomy, engineering, computation, manufacturing, governance and game design. The pleasure of imagining an instrument can lead towards a precise question about its resources and measurements. No spacecraft programme or functioning nonstandard communication system is implied."
+      ],
+      "questions": [
+        "Which measurement would be most valuable at a chosen target?",
+        "How do distance and delay change the instrument’s design?",
+        "What is the difference between a useful educational model and a validated mission design?"
+      ],
+      "links": [
+        {
+          "label": "Virtual Solar Swarm",
+          "url": "https://auraofintelligence.github.io/virtual-solar-swarm/"
+        },
+        {
+          "label": "Origins of the question",
+          "url": "https://auraofintelligence.github.io/virtual-solar-swarm/origins.html"
+        },
+        {
+          "label": "Extreme Matter Atlas",
+          "url": "https://auraofintelligence.github.io/extreme-matter-atlas/"
+        }
+      ],
+      "source_chapters": [
+        3,
+        15,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "slug": "island-futures",
+      "title": "Grain by Grain and island futures",
+      "short": "Use a real arrival point to investigate transport, energy, materials and community capability.",
+      "paragraphs": [
+        "Grain by Grain connects the ferry gateway with Luke’s independent alternative business-case enquiry for Minjerribah. Public photographs, official source links and models supply a beginning for comparing ideas. The proposed park-and-ride tunnel loop, clean-energy systems and subterranean facilities are possibilities under investigation rather than built infrastructure.",
+        "The questions span transport performance, whole-life cost, groundwater, wet-sand behaviour, ecology, cultural priorities, access and ownership. A proposal to reuse excavated material must account for its actual composition, processing requirements, environmental effects and lawful use. Attractive imagery cannot establish those conditions.",
+        "The longer horizon extends into habitable spaces, aeroponics, air systems and very large imagined habitats. These can open useful comparisons about food, water, energy, maintenance and long-lived infrastructure, while keeping the engineering at each scale distinct.",
+        "An outing can view suitable public locations and discuss the public models. An indoor session can work for groups for whom a walk is unsuitable or weather changes the plan. Quandamooka authority and the rights of the people responsible for each setting remain fundamental. No private-site, construction-site or cultural-tour access is implied."
+      ],
+      "questions": [
+        "What problem would a particular intervention solve?",
+        "Which evidence could make a business case credible?",
+        "What benefits and responsibilities would the island retain?"
+      ],
+      "links": [
+        {
+          "label": "Grain by Grain",
+          "url": "https://auraofintelligence.github.io/grain-by-grain/"
+        },
+        {
+          "label": "Ferry Terminal Open Data Lab",
+          "url": "https://auraofintelligence.github.io/dunwich-gumpi-ferry-terminal-open-data-lab/"
+        },
+        {
+          "label": "Straddie Clean Energy Superpower",
+          "url": "https://auraofintelligence.github.io/straddie-clean-energy-superpower/"
+        },
+        {
+          "label": "Sandworm Subterranean Systems",
+          "url": "https://auraofintelligence.github.io/sandworm-subterranean-systems/"
+        }
+      ],
+      "source_chapters": [
+        21,
+        28,
+        29
+      ]
+    },
+    {
+      "slug": "creative-adventure",
+      "title": "Music, film and playable possibilities",
+      "short": "Creative work can give an idea an emotional life and help people discover their own doorway.",
+      "paragraphs": [
+        "Luke creates music as i C. infinity. Songs of Straddie, Straddie Fun, A Protopian Gambit and other albums carry themes of place, memory, care, travel and imagined futures. A listener can enjoy a song through their own associations and choose whether to follow its connections with a project.",
+        "The proposed Long Game: Grain by Grain documentary asks how a place and its long-term possibilities could be explored through research and story. Its evidence distinctions include established findings, source-linked local information, modelled results, disputed interpretations, speculation and fiction. Generated reconstructions and imagined scenes should be recognisable as such.",
+        "The Build lane concerns real observations, tests, agreements and implementations. The Screen lane includes simulations, exploratory designs, cinema and imagined worlds. They can inform each other while preserving what the representation actually establishes. Game design adds the pleasure of learning through action, choice and feedback.",
+        "A creative gathering might become a listening session, a storyboard workshop, a design conversation or a small game prototype. The scope and rights are agreed around the participants. A finished production, unreleased film screening or live performance is a separate arrangement."
+      ],
+      "questions": [
+        "What should the audience feel, understand or want to explore?",
+        "Which parts of the scene are observed, simulated or invented?",
+        "How can a playful experience remain enjoyable on its own terms?"
+      ],
+      "links": [
+        {
+          "label": "i C. infinity music universe",
+          "url": "https://auraofintelligence.github.io/i-C-infinity-music-universe/"
+        },
+        {
+          "label": "Straddie Fun",
+          "url": "https://auraofintelligence.github.io/i-C-infinity-music-universe/albums/straddie-fun/"
+        },
+        {
+          "label": "The Long Game documentary",
+          "url": "https://auraofintelligence.github.io/grain-by-grain-documentary/"
+        },
+        {
+          "label": "Infinity Engines",
+          "url": "https://auraofintelligence.github.io/infinity-engine/"
+        },
+        {
+          "label": "Escape-room team building proposal",
+          "url": "https://auraofintelligence.github.io/escape-room-team-building/"
+        }
+      ],
+      "source_chapters": [
+        18,
+        19,
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "slug": "global-garland",
+      "title": "GAJRA Earth and an open invitation",
+      "short": "Distinct people and locally rooted projects can cooperate without losing their own purposes.",
+      "paragraphs": [
+        "GAJRA Earth takes its image from a flower garland: distinct flowers brought into relationship. The proposed Global Association for Joyful Responsible Abundance on Earth invites people to explore worthwhile futures in their own circumstances and find useful ways to cooperate across places and disciplines.",
+        "The July 2035 gathering proposal uses the fiftieth anniversary of Live Aid as a long horizon for three continuous days of music, art, reflection and participation themed around past, present and future. Organisational formation, resources and participation are still to be established. The value of useful projects and relationships need not wait for that event.",
+        "World Travel Patterns and Outreach CMS provide related public workbenches for understanding places and developing genuine relationships. A potential contact, an invitation, an accepted discussion and a confirmed collaboration are different states. Someone appearing in a directory does not establish a partnership or authority to speak for a community.",
+        "The university invitation can begin at many levels at once, from one student’s question to a conversation with institutional leadership. An event on Straddie may be a complete enjoyable experience, a starting point for research or the beginning of a relationship that travels elsewhere. Each participant retains the choice of what comes next."
+      ],
+      "questions": [
+        "Which part of the invitation has meaning in your own place?",
+        "How can a common standard preserve local authority?",
+        "What would make a relationship useful after the occasion ends?"
+      ],
+      "links": [
+        {
+          "label": "GAJRA Earth",
+          "url": "https://auraofintelligence.github.io/gajra-earth-public-hub/"
+        },
+        {
+          "label": "World Travel Patterns",
+          "url": "https://auraofintelligence.github.io/world-travel-patterns/"
+        },
+        {
+          "label": "Outreach CMS",
+          "url": "https://auraofintelligence.github.io/outreach-cms/"
+        },
+        {
+          "label": "UNGA81 contribution",
+          "url": "https://auraofintelligence.github.io/UNGA81-Luke-Hayes/"
+        }
+      ],
+      "source_chapters": [
+        7,
+        32,
+        33,
+        34,
+        47,
+        51,
+        52
+      ]
+    }
+  ],
+  "practical": {
+    "planning_steps": [
+      {
+        "title": "Bring a starting point",
+        "text": "Tell us who is coming, the question or activity that interests you, and your preferred dates."
+      },
+      {
+        "title": "Shape the occasion",
+        "text": "Agree a suitable pace, route or venue, access needs, food, equipment and any local supplier requirements."
+      },
+      {
+        "title": "Receive a clear proposal",
+        "text": "Confirm scope, inclusions, exclusions, price, payment and cancellation terms before committing."
+      },
+      {
+        "title": "Meet, enjoy, follow the thread",
+        "text": "Spend time together and choose whether any useful question, source or relationship deserves a next step."
+      }
+    ],
+    "access": "Describe the practical access requirements that would help your group participate. Routes, seating, rest breaks, toilet access, transport and an indoor alternative can be discussed around the actual plan. Accessibility is confirmed for the chosen setting rather than promised across the whole island.",
+    "weather": "Outdoor activities depend on the conditions. An agreed plan can include a different public route, an indoor discussion, rescheduling or cancellation terms. The booking proposal should state how changes are handled.",
+    "getting_here": "Allow time for the mainland-to-island journey and onward travel. Book transport and check current timetables directly with the relevant operator. Your gathering’s meeting place and timing will be confirmed separately.",
+    "country": "Minjerribah is Quandamooka Country. Strange but True does not speak for Quandamooka people or offer their cultural knowledge as its own. Cultural experiences, restricted knowledge and access to particular places require the relevant authority and arrangements.",
+    "photos": "Enjoy the occasion without assuming that everyone wants to be recorded. Photography, audio, video, publication and any research use are discussed separately. A social visit does not automatically make someone a research participant.",
+    "children": "Tell us the ages and supervision needs of participants when enquiring so a suitable format can be discussed. Requirements vary with the activity and setting.",
+    "partnerships": "University names, source links and local project references identify invitations and subjects to explore. They do not indicate endorsement, an institutional agreement or an existing accommodation-agent partnership.",
+    "illustrations": "Generated illustrations help show the kinds of activities and ideas being explored. They do not document an existing facility, a guaranteed sighting or a confirmed event."
+  },
+  "hosts": {
+    "intro": "A small gathering can be arranged in a suitable hired venue or holiday property when the person authorised to approve its use has agreed. Accommodation bookings and hosted activities remain clearly scoped.",
+    "pathway": [
+      {
+        "title": "Guest or group brief",
+        "text": "Describe the purpose, dates, number of people, access needs and the activities being considered."
+      },
+      {
+        "title": "Property and venue permission",
+        "text": "The owner or authorised agent confirms that the proposed use, visitors, equipment and sound fit the property’s conditions."
+      },
+      {
+        "title": "Separate supplier scopes",
+        "text": "Identify who books accommodation and who supplies facilitation, catering, transport, equipment, setup, pack-down and cleaning."
+      },
+      {
+        "title": "A clear handover",
+        "text": "Agree access, timing, keys, equipment checks, cleaning expectations and responsibility for any issues."
+      }
+    ],
+    "ready_set": "The proposed ready SET Co-op could become a coordination pathway for suitable local providers and training opportunities. It is currently a proposal with developing software. Each actual task needs an available provider, agreed payment and the appropriate competence and authorisation.",
+    "agent_cta": "Local estate agents, property managers, venue owners and service providers are welcome to discuss a possible arrangement. No agency, property or staffing partnership is currently represented as confirmed."
+  },
+  "source": {
+    "title": "A Fair Go in the Age of Superintelligence",
+    "date": "December 2026",
+    "chapters": 52,
+    "words": 53557,
+    "note": "Content expanded from the attached discussion manuscript. Visitor activities are proposed formats developed from its invitation to meetings, events, workshops and project tours; no schedule or confirmed partnership is invented."
+  }
+}

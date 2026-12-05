@@ -1,0 +1,20 @@
+{
+  "account_id": "8ec4bbe64bddc4086162119149e37ef8",
+  "worker_name": "meet-me-on-straddie",
+  "compatibility_date": "2026-12-05",
+  "main_module": "worker.js",
+  "bindings": [
+    {
+      "type": "assets",
+      "name": "ASSETS"
+    }
+  ],
+  "assets": {
+    "config": {
+      "html_handling": "auto-trailing-slash",
+      "not_found_handling": "404-page"
+    }
+  },
+  "custom_domain": "meetmeonstraddie.strangebuttrue.xyz",
+  "zone_id": "2b87ad79f8d1d4c3ca7672fedc57c9c4"
+}

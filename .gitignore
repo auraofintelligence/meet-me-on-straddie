@@ -1,3 +1,12 @@
+__pycache__/
+*-session*.json
+*-completion*.json
+*-asset-upload-map.json
+*.progress.json
+preview-*.png
+check.cjs
+check.mjs
+
 .env
 .env.*
 !.env.example
