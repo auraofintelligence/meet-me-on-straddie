@@ -21,13 +21,46 @@ project_sites = {
     for group in project_directory['groups']
     for site in group['sites']
 }
-illustrated_experiences={next(e['slug'] for e in experiences if e.get('category')==category) for category in CATS if any(e.get('category')==category for e in experiences)}
+EXPERIENCE_SPRITE_SHEETS = {
+    'experience-detail-sprites-a': (
+        'ideas-salon', 'place-and-model', 'citizen-science',
+        'ai-in-your-hands', 'evidence-clinic', 'community-wealth',
+    ),
+    'experience-detail-sprites-b': (
+        'creative-lab', 'screen-and-discuss', 'game-design',
+        'faculty-away-day', 'research-clinic', 'island-enquiry-retreat',
+    ),
+}
+EXPERIENCE_SPRITES = {
+    experience_slug: (sheet, index)
+    for sheet, slugs in EXPERIENCE_SPRITE_SHEETS.items()
+    for index, experience_slug in enumerate(slugs)
+}
+SUPPLEMENTARY_GUIDE_SPRITES = {
+    'civic-evidence': 0, 'sensorium-science': 1, 'solar-system': 2,
+    'island-futures': 3, 'creative-adventure': 4, 'global-garland': 5,
+}
 chapters=json.loads((ROOT/'chapters.json').read_text(encoding='utf-8')) if (ROOT/'chapters.json').exists() else []
 if isinstance(chapters,dict):chapters=chapters.get('chapters',[])
 chapter_count=sum(c.get('number',0)>0 for c in chapters)
 audience_start=next(c['filename'] for c in chapters if c['title']=='To prospective university students')
 def sprite(cat):return f'<span class="sprite" data-sprite="{esc(cat)}" aria-hidden="true"><img src="assets/experience-sprites.webp" alt="" width="1536" height="1024" loading="lazy"></span>'
 def theme_sprite(index):return f'<span class="sprite theme-sprite" data-theme="{index}" aria-hidden="true"><img src="assets/theme-sprites.webp" alt="" width="1536" height="1024" loading="lazy"></span>'
+def atlas_sprite(sheet, index, extra_class=''):
+    offset_x, offset_y = -(index % 3) * 100, -(index // 3) * 100
+    classes = 'sprite atlas-sprite' + (' ' + extra_class if extra_class else '')
+    return (
+        f'<span class="{classes}" aria-hidden="true" '
+        f'style="--sprite-x:{offset_x}%;--sprite-y:{offset_y}%">'
+        f'<img src="assets/{sheet}.webp" alt="" width="1536" height="1024" loading="lazy">'
+        '</span>'
+    )
+
+
+def card_visual(art):
+    return f'<div class="card-visual">{art}</div>'
+
+
 def chapter_visual(c):
  title=c['title'].lower()
  if any(t in title for t in ('film','music','documentary','screen')):return theme_sprite(4)
@@ -35,11 +68,40 @@ def chapter_visual(c):
  return theme_sprite({'begin':0,'1':0,'2':0,'3':0,'4':1,'5':2,'6':2,'7':5,'8':3,'9':1,'10':0,'11':2,'12':3}.get(part,0))
 def link(url,label,cls=''):return f'<a href="{esc(url)}" class="{esc(cls)}">{esc(label)}</a>'
 def button(url,label,secondary=False):return link(url,label,'button'+(' secondary' if secondary else ''))
-def card(e,detail=True,visual=False):
- cat=e.get('category','conversation');cat=cat if cat in CATS else 'conversation';title=e['title'];page='experience-'+e['slug']+'.html';search=' '.join([title,e.get('short',''),' '.join(e.get('topics',[]))]);art=f'<div class="card-visual">{sprite(cat)}</div>' if visual else '';return f'''<article class="card" data-filter-item data-category="{esc(cat)}" data-search="{esc(search)}">{art}<span class="tag">{esc(CATS[cat])}</span><h3>{link(page,title)}</h3><p>{esc(e.get('short',''))}</p><div class="card-foot">{link(page,'Explore this idea →')}<button type="button" class="add-plan" data-add-plan="{esc(title)}">Add to my plan</button></div></article>'''
-def theme_card(t,i):
- art=f'<div class="card-visual">{theme_sprite(i-1)}</div>' if i<=6 else ''
- return f'''<article class="card" data-filter-item data-category="ideas" data-search="{esc(t['title']+' '+t.get('short',''))}">{art}<div class="topic-number">{i:02d}</div><h3>{link('idea-'+t['slug']+'.html',t['title'])}</h3><p>{esc(t.get('short',''))}</p><div class="card-foot">{link('idea-'+t['slug']+'.html','Read the guide →')}</div></article>'''
+def card(experience):
+    category = experience.get('category', 'conversation')
+    if category not in CATS:
+        category = 'conversation'
+    title = experience['title']
+    url = 'experience-' + experience['slug'] + '.html'
+    summary = experience.get('short', '')
+    search = ' '.join([title, summary, *experience.get('topics', [])])
+    tile = EXPERIENCE_SPRITES.get(experience['slug'])
+    art = atlas_sprite(*tile) if tile else sprite(category)
+    return (
+        f'<article class="card" data-filter-item data-category="{esc(category)}" data-search="{esc(search)}">'
+        f'{card_visual(art)}<span class="tag">{esc(CATS[category])}</span>'
+        f'<h3>{link(url, title)}</h3><p>{esc(summary)}</p>'
+        f'<div class="card-foot">{link(url, "Explore this idea →")}'
+        f'<button type="button" class="add-plan" data-add-plan="{esc(title)}">Add to my plan</button>'
+        '</div></article>'
+    )
+
+
+def theme_card(guide, number):
+    title = guide['title']
+    url = 'idea-' + guide['slug'] + '.html'
+    summary = guide.get('short', '')
+    index = SUPPLEMENTARY_GUIDE_SPRITES.get(guide['slug'])
+    art = atlas_sprite('topic-guides-sprites', index) if index is not None else theme_sprite(number - 1)
+    return (
+        f'<article class="card" data-filter-item data-category="ideas" data-search="{esc(title + " " + summary)}">'
+        f'{card_visual(art)}<div class="topic-number">{number:02d}</div>'
+        f'<h3>{link(url, title)}</h3><p>{esc(summary)}</p>'
+        f'<div class="card-foot">{link(url, "Read the guide →")}</div></article>'
+    )
+
+
 def related_project_links(page_id, existing=()):
     links = [project_sites[site_id] for site_id in project_directory['related'].get(page_id, [])]
     return [
@@ -52,19 +114,13 @@ def related_project_links(page_id, existing=()):
 def project_section():
     groups = []
     for index, group in enumerate(project_directory['groups']):
-        offset_x, offset_y = -(index % 3) * 100, -(index // 3) * 100
-        sprite = (
-            f'<span class="sprite project-sprite" aria-hidden="true" '
-            f'style="--sprite-x:{offset_x}%;--sprite-y:{offset_y}%">'
-            '<img src="assets/project-sprites.webp" alt="" width="1536" height="1024" loading="lazy">'
-            '</span>'
-        )
+        art = atlas_sprite('project-sprites', index, 'project-sprite')
         sites = ''.join(
             f'<li>{link(site["url"], site["name"] + " ↗")}</li>' for site in group['sites']
         )
         groups.append(
             f'<section class="project-group" id="projects-{esc(group["id"])}">'
-            f'<header>{sprite}<h3>{esc(group["title"])}</h3></header><ul>{sites}</ul></section>'
+            f'<header>{art}<h3>{esc(group["title"])}</h3></header><ul>{sites}</ul></section>'
         )
     return (
         '<section class="section project-sites" id="project-sites"><div class="wrap">'
@@ -107,7 +163,7 @@ def footer_steps(filename,title):
 def page(filename,title,description,body,active=None):
  body+=footer_steps(filename,title)
  nav=''.join(f'<a href="{url}"'+(' aria-current="page"' if url==(active or filename) else '')+(' class="nav-enquire"' if url=='enquire.html' else '')+f'>{label}</a>' for url,label in NAV)
- markup=f'''<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | Strange but True</title><meta name="description" content="{esc(description)}"><meta name="theme-color" content="#101020"><link rel="canonical" href="{BASE}{esc(filename if filename!='index.html' else '')}"><meta property="og:type" content="website"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{BASE}{esc(filename)}"><meta property="og:image" content="{BASE}assets/strange-but-true-banner.webp"><link rel="icon" href="assets/sbt-icon.webp"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Nunito+Sans:wght@700;800;900&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css?v=20261205-proportions"><link rel="stylesheet" href="family.css?v=20261206-projects"><script src="app.js" defer></script></head><body><a class="skip" href="#main">Skip to content</a><header class="header"><div class="wrap"><nav class="nav" aria-label="Main navigation"><a class="brand" href="index.html" aria-label="Invitation home"><img src="assets/strange-but-true-banner.webp" alt="Strange but True" width="1600" height="1129"><span class="site-name">University invitation<br><small>Meet Me on Straddie</small></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button><div class="navlinks" id="main-nav">{nav}</div></nav></div></header><main id="main">{body}</main><button type="button" class="back-to-top" aria-label="Back to top" hidden>↑ <span>Top</span></button><footer class="footer"><div class="wrap"><div class="footer-main"><div><h3>Strange but True</h3><p>A Fair Go in the Age of Superintelligence.<br>Ideas, conversations and island experiences with Luke Nathan Hayes.<br>Minjerribah / North Stradbroke Island, Queensland.</p><p>{link('https://strangebuttrue.xyz/','Explore Strange but True →')}</p></div><nav aria-label="Explore"><h3>Read and explore</h3>{link('read.html','Read the university invitation')}{link('ideas.html#topic-guides','Topic guides')}{link('ideas.html#project-sites','Project websites')}{link('meet-me.html','Meet Me on Straddie')}{link('about.html','About Luke & the invitation')}{link('clubs.html','Clubs & community')}</nav><nav aria-label="Practical links"><h3>Visit and enquire</h3>{link('experiences.html','Experiences & activities')}{link('gatherings.html','Meetings & events')}{link('stay.html','Stays, venues & local partners')}{link('enquire.html','Enquire')}{link('privacy.html','Privacy & terms')}</nav></div><p class="legal">We acknowledge the Quandamooka people as the Traditional Owners of Minjerribah and respect their continuing connection to Country. Cultural interpretation belongs with authorised Quandamooka people and organisations.<br>© 2026 Luke Nathan Hayes / Strange but True / Aura of Intelligence. ABN 81 913 657 174. Meet Me on Straddie is a developing tourism and events thread of Luke's sole trader business. Experiences are by enquiry and written agreement. Named universities, estate agents and community projects are invitations or proposals unless a specific arrangement is confirmed. Original material is covered by the Strange But True Public Source Licence. Illustrations are AI-generated concepts.</p></div></footer></body></html>'''
+ markup=f'''<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | Strange but True</title><meta name="description" content="{esc(description)}"><meta name="theme-color" content="#101020"><link rel="canonical" href="{BASE}{esc(filename if filename!='index.html' else '')}"><meta property="og:type" content="website"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{BASE}{esc(filename)}"><meta property="og:image" content="{BASE}assets/strange-but-true-banner.webp"><link rel="icon" href="assets/sbt-icon.webp"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Nunito+Sans:wght@700;800;900&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css?v=20261205-proportions"><link rel="stylesheet" href="family.css?v=20261206-card-art"><script src="app.js" defer></script></head><body><a class="skip" href="#main">Skip to content</a><header class="header"><div class="wrap"><nav class="nav" aria-label="Main navigation"><a class="brand" href="index.html" aria-label="Invitation home"><img src="assets/strange-but-true-banner.webp" alt="Strange but True" width="1600" height="1129"><span class="site-name">University invitation<br><small>Meet Me on Straddie</small></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button><div class="navlinks" id="main-nav">{nav}</div></nav></div></header><main id="main">{body}</main><button type="button" class="back-to-top" aria-label="Back to top" hidden>↑ <span>Top</span></button><footer class="footer"><div class="wrap"><div class="footer-main"><div><h3>Strange but True</h3><p>A Fair Go in the Age of Superintelligence.<br>Ideas, conversations and island experiences with Luke Nathan Hayes.<br>Minjerribah / North Stradbroke Island, Queensland.</p><p>{link('https://strangebuttrue.xyz/','Explore Strange but True →')}</p></div><nav aria-label="Explore"><h3>Read and explore</h3>{link('read.html','Read the university invitation')}{link('ideas.html#topic-guides','Topic guides')}{link('ideas.html#project-sites','Project websites')}{link('meet-me.html','Meet Me on Straddie')}{link('about.html','About Luke & the invitation')}{link('clubs.html','Clubs & community')}</nav><nav aria-label="Practical links"><h3>Visit and enquire</h3>{link('experiences.html','Experiences & activities')}{link('gatherings.html','Meetings & events')}{link('stay.html','Stays, venues & local partners')}{link('enquire.html','Enquire')}{link('privacy.html','Privacy & terms')}</nav></div><p class="legal">We acknowledge the Quandamooka people as the Traditional Owners of Minjerribah and respect their continuing connection to Country. Cultural interpretation belongs with authorised Quandamooka people and organisations.<br>© 2026 Luke Nathan Hayes / Strange but True / Aura of Intelligence. ABN 81 913 657 174. Meet Me on Straddie is a developing tourism and events thread of Luke's sole trader business. Experiences are by enquiry and written agreement. Named universities, estate agents and community projects are invitations or proposals unless a specific arrangement is confirmed. Original material is covered by the Strange But True Public Source Licence. Illustrations are AI-generated concepts.</p></div></footer></body></html>'''
  (OUT/filename).write_text(clean(markup), encoding='utf-8')
  return filename
 
@@ -120,13 +176,13 @@ home=f'''<section class="hero"><div class="wrap hero-grid"><div><p class="eyebro
 page('index.html','A Fair Go in the Age of Superintelligence',f'An invitation to students, researchers, university leaders, alumni and curious communities. Read {chapter_count} chapters, explore connected projects and meet Luke on Straddie.',home)
 
 meet=head('Come meet me on Straddie.','Bring a question, a few good people and a little room for the unexpected. We can shape a conversation, workshop, project tour or island gathering around what interests you.','Minjerribah / North Stradbroke Island','conversation')
-meet+='''<section class="section"><div class="wrap"><div class="section-top"><div><p class="eyebrow gold">Six ways to begin</p><h2>Make a day of an idea.</h2></div>'''+link('experiences.html','Explore all experiences →','text-link')+'''</div><div class="category-grid">'''+''.join(f'<a class="category" href="experiences.html?category={cat}">{sprite(cat)}<strong>{esc(label)}</strong></a>' for cat,label in CATS.items())+'''</div><p class="caption">AI-generated concept sprites. Activities, venues, pricing and access are agreed for each enquiry.</p></div></section><section class="section soft"><div class="wrap"><div class="section-top"><div><p class="eyebrow">Your people, your questions</p><h2>Ideas travel better with company.</h2></div></div><div class="grid three">'''+''.join(card(e,visual=(e['slug'] in illustrated_experiences)) for e in experiences[:3])+'''</div></div></section><section class="section"><div class="wrap host-invitation"><figure class="island-host-photo"><img src="assets/luke-beach.webp" alt="Luke Nathan Hayes at the beach with his bodyboard and fins" width="571" height="910" loading="lazy"><figcaption class="caption">Luke, at home by the water.</figcaption></figure><div class="host-invitation-copy"><p class="eyebrow gold">A personal invitation</p><h2>From a shared meal to a shared project.</h2><p>The university invitation is deliberately wide. So are the ways to meet. An informal discussion can sit alongside a creative afternoon, a practical demonstration or a carefully planned group event.</p><p>Luke brings the connections among his projects, his creative work and an appetite for questions. You bring the interests, experience and different perspectives that make the meeting worthwhile.</p>'''+link('gatherings.html','Find a gathering format →','text-link')+'''<div class="season-note host-planning-note"><h3>Let's arrange it properly.</h3><p>Tell Luke who is coming, what you would enjoy and what would make participation comfortable. We will agree the date, venue, activities, price and responsibilities before anything is confirmed.</p><p>Local holiday accommodation and event support can be explored with willing estate agents, owners and suppliers. The proposed ready SET Co-op could help coordinate setup and cleanup as those arrangements develop.</p>'''+link('stay.html','Explore stays & local arrangements →','text-link')+'''</div></div></div></section>'''+cta('Make room for a proper conversation.','Choose a few interests, or start with a blank page. We can work out the shape together.','enquire.html','Plan an enquiry →')
+meet+='''<section class="section"><div class="wrap"><div class="section-top"><div><p class="eyebrow gold">Six ways to begin</p><h2>Make a day of an idea.</h2></div>'''+link('experiences.html','Explore all experiences →','text-link')+'''</div><div class="category-grid">'''+''.join(f'<a class="category" href="experiences.html?category={cat}">{sprite(cat)}<strong>{esc(label)}</strong></a>' for cat,label in CATS.items())+'''</div><p class="caption">AI-generated concept sprites. Activities, venues, pricing and access are agreed for each enquiry.</p></div></section><section class="section soft"><div class="wrap"><div class="section-top"><div><p class="eyebrow">Your people, your questions</p><h2>Ideas travel better with company.</h2></div></div><div class="grid three">'''+''.join(card(e) for e in experiences[:3])+'''</div></div></section><section class="section"><div class="wrap host-invitation"><figure class="island-host-photo"><img src="assets/luke-beach.webp" alt="Luke Nathan Hayes at the beach with his bodyboard and fins" width="571" height="910" loading="lazy"><figcaption class="caption">Luke, at home by the water.</figcaption></figure><div class="host-invitation-copy"><p class="eyebrow gold">A personal invitation</p><h2>From a shared meal to a shared project.</h2><p>The university invitation is deliberately wide. So are the ways to meet. An informal discussion can sit alongside a creative afternoon, a practical demonstration or a carefully planned group event.</p><p>Luke brings the connections among his projects, his creative work and an appetite for questions. You bring the interests, experience and different perspectives that make the meeting worthwhile.</p>'''+link('gatherings.html','Find a gathering format →','text-link')+'''<div class="season-note host-planning-note"><h3>Let's arrange it properly.</h3><p>Tell Luke who is coming, what you would enjoy and what would make participation comfortable. We will agree the date, venue, activities, price and responsibilities before anything is confirmed.</p><p>Local holiday accommodation and event support can be explored with willing estate agents, owners and suppliers. The proposed ready SET Co-op could help coordinate setup and cleanup as those arrangements develop.</p>'''+link('stay.html','Explore stays & local arrangements →','text-link')+'''</div></div></div></section>'''+cta('Make room for a proper conversation.','Choose a few interests, or start with a blank page. We can work out the shape together.','enquire.html','Plan an enquiry →')
 meet+=cta('A little play. A wider circle.','Explore possible links with the Sandy Sports Club Luke is starting, its developing Film Club and Point Lookout Fishing Club, where he is secretary.','clubs.html','Explore clubs & community →')
 meet+=cta('Explore local projects','Visit the homepages for island clubs, tools and community proposals.','ideas.html#projects-island','Minjerribah project websites →')
 page('meet-me.html','Meet Me on Straddie','Conversations, project tours, workshops, music, shared meals and group gatherings on Minjerribah with Luke Hayes.',meet)
 
 exp=head('An island of possibilities.','Mix a subject you care about with an activity you enjoy. These are starting ideas for a tailored enquiry, with dates, suitability, venues and inclusions agreed together.','Experiences & activities')
-exp+='<section class="section"><div class="wrap">'+filters('Search experiences','Try AI, music, ownership or walking',list(CATS.items()))+'<div class="grid three">'+''.join(card(e,visual=(e['slug'] in illustrated_experiences)) for e in experiences)+'</div><p class="empty" data-empty hidden>No matching experiences yet. Try a different word or choose all interests.</p><p class="notice">Plans stay in this browser tab for the session. No personal details are saved here.</p></div></section>'+cta('Something else in mind?','Tell Luke what you would enjoy, or suggest a subject that deserves a gathering.')
+exp+='<section class="section"><div class="wrap">'+filters('Search experiences','Try AI, music, ownership or walking',list(CATS.items()))+'<div class="grid three">'+''.join(card(e) for e in experiences)+'</div><p class="empty" data-empty hidden>No matching experiences yet. Try a different word or choose all interests.</p><p class="notice">Plans stay in this browser tab for the session. No personal details are saved here.</p></div></section>'+cta('Something else in mind?','Tell Luke what you would enjoy, or suggest a subject that deserves a gathering.')
 page('experiences.html','Experiences & activities','Explore varied island conversations, project tours, workshops, shared meals and creative activities. Build an enquiry around your interests.',exp,'meet-me.html')
 for e in experiences:
  project_links = related_project_links('experience-' + e['slug'])
@@ -179,9 +235,19 @@ for i,c in enumerate(chapters):
 
 # Gathering formats.
 gather=head('Gather around a good question.','A conversation can be public or private, practical or philosophical, an hour together or part of a longer stay. Choose a format, then shape the details around the people.','Meetings, events & small group programmes','stay')
-gather_sprites={0:'conversation',5:'music-film'}
+gather_sprites = {
+    'A conversation by the water': sprite('conversation'),
+    'A creative evening': sprite('music-film'),
+}
+gather_sprites.update({
+    title: atlas_sprite('gathering-sprites', index)
+    for index, title in enumerate((
+        'A university field day', 'A project roundtable', 'A workshop with something to make',
+        'A shared table & listening session', 'An island mini-conference', 'A gathering at a holiday rental',
+    ))
+})
 formats=[('A conversation by the water','A small informal meeting for people who want to understand the work, ask a question or talk through a possible connection. Agree a suitable public meeting place, pace and length.','An introduction, a shared question and a practical next step.'),('A university field day','Bring a class, lab, student society or multidisciplinary group. Pair a prepared discussion with a project briefing, observation exercise or creative activity that suits the group.','A shared focus, accessible materials and a useful reflection afterwards.'),('A project roundtable','Bring a specific question about an Aura, local compute, learning, ownership, community media or another connected proposal. Participants compare assumptions, evidence and possible next investigations.','A question to investigate and an agreed record of what was learned.'),('A workshop with something to make','Turn an idea into a small output: a concept map, story, prototype, research question, event outline or memory structure. Agree the tools and level beforehand.','A tangible draft participants can take away.'),('A shared table & listening session','Bring food and conversation into a suitable permitted venue. A theme, short talk or musical listening session can give the gathering a shape without filling every minute.','A welcoming table, time to listen and plenty of room for conversation.'),('A creative evening','Explore songs, documentary ideas, storytelling or an outdoor screening concept. The programme, venue permissions, equipment, noise limits and any screening rights need to be settled in advance.','A thoughtful creative programme and a clearly agreed event plan.'),('An island mini-conference','Combine several short sessions around a shared enquiry. A university team, alumni group or circle of collaborators might explore multiple connected topics across a day or a stay.','A programme sized for the people and the place.'),('A gathering at a holiday rental','Explore a small private gathering at accommodation approved by its owner and managing agent. Guest numbers, visitors, hours, noise, supplier access and cleanup must fit the property rules.','A clear venue agreement and a comfortable, well organised gathering.')]
-gather+='<section class="section"><div class="wrap"><div class="grid two">'+''.join('<article class="card">'+('<div class="card-visual">'+sprite(gather_sprites[i])+'</div>' if i in gather_sprites else '')+'<span class="tag">By enquiry</span><h3>'+esc(t)+'</h3><p>'+esc(p)+'</p><p><strong>'+esc(o)+'</strong></p><div class="card-foot">'+link('enquire.html?experience='+__import__('urllib.parse',fromlist=['quote']).quote(t),'Discuss this format →')+'</div></article>' for i,(t,p,o) in enumerate(formats))+'</div></div></section><section class="section soft"><div class="wrap"><h2>A programme we agree together.</h2><div class="grid three"><div><h3>Before the day</h3><p>Discuss the purpose, people, preferred timing, venue, access and budget. Agree the responsibilities, inclusions, weather alternative and any supplier arrangements in writing.</p></div><div><h3>During the gathering</h3><p>Leave room for introductions, breaks, participation and the island setting. Recording and photography need clear consent and an agreed purpose.</p></div><div><h3>Afterwards</h3><p>Share any promised notes or outputs, settle agreed arrangements and decide whether there is a useful next conversation. Further collaboration has its own scope.</p></div></div></div></section>'+cta('An occasion that fits your people.','Tell Luke the kind of gathering you have in mind and the question you would like it to open.')
+gather+='<section class="section"><div class="wrap"><div class="grid two">'+''.join('<article class="card">'+card_visual(gather_sprites[t])+'<span class="tag">By enquiry</span><h3>'+esc(t)+'</h3><p>'+esc(p)+'</p><p><strong>'+esc(o)+'</strong></p><div class="card-foot">'+link('enquire.html?experience='+__import__('urllib.parse',fromlist=['quote']).quote(t),'Discuss this format →')+'</div></article>' for t,p,o in formats)+'</div></div></section><section class="section soft"><div class="wrap"><h2>A programme we agree together.</h2><div class="grid three"><div><h3>Before the day</h3><p>Discuss the purpose, people, preferred timing, venue, access and budget. Agree the responsibilities, inclusions, weather alternative and any supplier arrangements in writing.</p></div><div><h3>During the gathering</h3><p>Leave room for introductions, breaks, participation and the island setting. Recording and photography need clear consent and an agreed purpose.</p></div><div><h3>Afterwards</h3><p>Share any promised notes or outputs, settle agreed arrangements and decide whether there is a useful next conversation. Further collaboration has its own scope.</p></div></div></div></section>'+cta('An occasion that fits your people.','Tell Luke the kind of gathering you have in mind and the question you would like it to open.')
 gather+=cta('An island gathering can connect with club life.','Beach activities, film conversations and suitable community introductions can help shape a programme, with each club involved by agreement.','clubs.html','Explore club-linked ideas →')
 page('gatherings.html','Meetings, events & gatherings','Explore conversation circles, university field days, workshops, creative evenings, project roundtables and private island gatherings.',gather)
 

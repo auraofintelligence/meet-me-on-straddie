@@ -32,9 +32,11 @@ class Page(HTMLParser):
         if tag == 'article':
             self.article = 'article' in classes
             if 'card' in classes:
-                self.current_card = {'sprite': False}
+                self.current_card = {'sprite': None, 'image': None}
         if self.current_card is not None and 'sprite' in classes:
-            self.current_card['sprite'] = True
+            self.current_card['sprite'] = (attrs.get('data-sprite'), attrs.get('data-theme'), attrs.get('style'))
+        if self.current_card is not None and self.current_card['sprite'] and tag == 'img':
+            self.current_card['image'] = attrs.get('src')
         if self.article and tag == 'p' and 'source-credit' not in classes:
             self.paragraph = []
         if self.paragraph is not None and tag == 'a':
@@ -68,7 +70,9 @@ for path in PUBLIC.glob('*.html'):
     pages[path.name] = Page(markup)
 for name, page in pages.items():
     assert len(page.ids) == len(set(page.ids)), f'Duplicate IDs: {name}'
-    assert len(page.cards) < 20 or sum(c['sprite'] for c in page.cards) < len(page.cards)/2, f'Too many repeated sprites: {name}'
+    assert all(c['image'] for c in page.cards), f'Card missing a sprite: {name}'
+    illustrations = {(c['image'], c['sprite']) for c in page.cards}
+    assert len(illustrations) == len(page.cards), f'Repeated card illustration: {name}'
     for link in page.links:
         url = urlsplit(link)
         if url.scheme or url.netloc:
@@ -88,4 +92,4 @@ assert all('journey-nav' in (PUBLIC/c['filename']).read_text(encoding='utf-8') f
 print(f'Passed: {len(pages)} pages, {len(chapters)} reading sections, '
       f'{sum(len(c["paragraphs"]) for c in chapters)} manuscript paragraphs, '
       f'{sum(len(pages[c["filename"]].body_links) for c in chapters)} source links, '
-      f'{sum(c["sprite"] for p in pages.values() for c in p.cards)} illustrated cards.')
+      f'{sum(len(p.cards) for p in pages.values())} illustrated cards.')
