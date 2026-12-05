@@ -1,0 +1,229 @@
+{
+  "groups": [
+    {
+      "id": "island",
+      "title": "Minjerribah and island life",
+      "sites": [
+        {
+          "id": "sandy-sports-club",
+          "name": "Sandy Sports Club",
+          "url": "https://sandysportsclub.com/"
+        },
+        {
+          "id": "straddie-noticeboard-network",
+          "name": "Straddie Noticeboard Network",
+          "url": "https://snn.readysetco-op.com/"
+        },
+        {
+          "id": "straddie-digital-twin-builders",
+          "name": "Straddie Digital Twin Builders",
+          "url": "https://auraofintelligence.github.io/straddie-digital-twin-builders/"
+        },
+        {
+          "id": "stradbroke-grants-lab",
+          "name": "Stradbroke Grants Lab",
+          "url": "https://auraofintelligence.github.io/stradbroke-grants-lab/"
+        }
+      ]
+    },
+    {
+      "id": "aura",
+      "title": "Personal AI and memory",
+      "sites": [
+        {
+          "id": "aura-ecosystem",
+          "name": "Aura Ecosystem",
+          "url": "https://auraofintelligence.github.io/aura-ecosystem/"
+        },
+        {
+          "id": "aura-genesis-geode-atlas",
+          "name": "Aura Genesis Geode Atlas",
+          "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/"
+        },
+        {
+          "id": "aura-verse-box",
+          "name": "Aura Verse Box",
+          "url": "https://auraofintelligence.github.io/aura-verse-box/"
+        },
+        {
+          "id": "aura-whole-of-life",
+          "name": "Aura Whole of Life",
+          "url": "https://auraofintelligence.github.io/aura-whole-of-life/"
+        }
+      ]
+    },
+    {
+      "id": "cooperation",
+      "title": "Work and shared ownership",
+      "sites": [
+        {
+          "id": "ready-set-co-op",
+          "name": "ready SET Co-op",
+          "url": "https://readysetco-op.com/"
+        },
+        {
+          "id": "mutual-futures",
+          "name": "Mutual Futures",
+          "url": "https://auraofintelligence.github.io/mutual-futures/"
+        },
+        {
+          "id": "installing-the-missing-middle",
+          "name": "Installing the Missing Middle",
+          "url": "https://auraofintelligence.github.io/installing-the-missing-middle/"
+        },
+        {
+          "id": "straddie-makerspace-lab",
+          "name": "Straddie Makerspace Lab",
+          "url": "https://auraofintelligence.github.io/straddie-makerspace-lab/"
+        }
+      ]
+    },
+    {
+      "id": "civic",
+      "title": "Civic life and public decisions",
+      "sites": [
+        {
+          "id": "p4a",
+          "name": "P4A",
+          "url": "https://p4a.xyz/"
+        },
+        {
+          "id": "gamify-democracy",
+          "name": "Gamify Democracy",
+          "url": "https://gamifydemocracy.com/"
+        },
+        {
+          "id": "legal-memory-workbench",
+          "name": "Legal Memory Workbench",
+          "url": "https://auraofintelligence.github.io/legal-memory-workbench/"
+        },
+        {
+          "id": "redlands-civic-lab",
+          "name": "Redlands Civic Lab",
+          "url": "https://auraofintelligence.github.io/redlands-mayoral-campaign/"
+        }
+      ]
+    },
+    {
+      "id": "creative",
+      "title": "Film, music and worldbuilding",
+      "sites": [
+        {
+          "id": "strange-but-true-cosmic-nexus",
+          "name": "Strange but True Cosmic Nexus",
+          "url": "https://auraofintelligence.github.io/strange-but-true-cosmic-nexus/"
+        },
+        {
+          "id": "film-club-documentary-builders",
+          "name": "Film Club Documentary Builders",
+          "url": "https://auraofintelligence.github.io/film-club-documentary-builders/"
+        },
+        {
+          "id": "infinity-creative-workshop",
+          "name": "Infinity Creative Workshop",
+          "url": "https://auraofintelligence.github.io/infinity-creative-workshop/"
+        },
+        {
+          "id": "i-c-infinity-music-universe",
+          "name": "i C. infinity Music Universe",
+          "url": "https://auraofintelligence.github.io/i-C-infinity-music-universe/"
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "title": "Science and global projects",
+      "sites": [
+        {
+          "id": "extreme-matter-atlas",
+          "name": "Extreme Matter Atlas",
+          "url": "https://auraofintelligence.github.io/extreme-matter-atlas/"
+        },
+        {
+          "id": "virtual-solar-swarm",
+          "name": "Virtual Solar Swarm",
+          "url": "https://auraofintelligence.github.io/virtual-solar-swarm/"
+        },
+        {
+          "id": "space-weather-news",
+          "name": "Space Weather News",
+          "url": "https://auraofintelligence.github.io/space-weather-news/"
+        },
+        {
+          "id": "world-travel-patterns",
+          "name": "World Travel Patterns",
+          "url": "https://auraofintelligence.github.io/world-travel-patterns/"
+        }
+      ]
+    }
+  ],
+  "related": {
+    "idea-aura-personal-intelligence": [
+      "aura-ecosystem",
+      "aura-genesis-geode-atlas",
+      "aura-verse-box",
+      "aura-whole-of-life"
+    ],
+    "idea-community-computing": [
+      "installing-the-missing-middle",
+      "straddie-makerspace-lab"
+    ],
+    "idea-community-play": [
+      "stradbroke-grants-lab",
+      "straddie-digital-twin-builders"
+    ],
+    "idea-civic-evidence": [
+      "gamify-democracy"
+    ],
+    "idea-solar-system": [
+      "space-weather-news"
+    ],
+    "idea-creative-adventure": [
+      "strange-but-true-cosmic-nexus",
+      "film-club-documentary-builders",
+      "infinity-creative-workshop"
+    ],
+    "experience-play-and-belong": [
+      "sandy-sports-club",
+      "straddie-noticeboard-network"
+    ],
+    "experience-ferry-gateway": [
+      "straddie-digital-twin-builders"
+    ],
+    "experience-place-and-model": [
+      "straddie-digital-twin-builders",
+      "straddie-makerspace-lab"
+    ],
+    "experience-citizen-science": [
+      "space-weather-news",
+      "virtual-solar-swarm"
+    ],
+    "experience-aura-workshop": [
+      "aura-genesis-geode-atlas",
+      "aura-verse-box"
+    ],
+    "experience-ai-in-your-hands": [
+      "aura-ecosystem",
+      "aura-verse-box"
+    ],
+    "experience-community-wealth": [
+      "mutual-futures",
+      "ready-set-co-op"
+    ],
+    "experience-creative-lab": [
+      "infinity-creative-workshop",
+      "film-club-documentary-builders"
+    ],
+    "experience-screen-and-discuss": [
+      "film-club-documentary-builders",
+      "strange-but-true-cosmic-nexus"
+    ],
+    "experience-game-design": [
+      "gamify-democracy",
+      "strange-but-true-cosmic-nexus"
+    ],
+    "experience-sunset-salon": [
+      "i-c-infinity-music-universe"
+    ]
+  }
+}
