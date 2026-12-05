@@ -1,0 +1,90 @@
+/* Shared Strange but True identity, with the invitation's richer artwork. */
+:root {
+  --max: 1120px;
+  --green: #62f6a5;
+  --heading: "Nunito Sans", "Avenir Next", Arial, sans-serif;
+  --body: "Atkinson Hyperlegible", "Source Sans 3", Arial, sans-serif;
+  font-family: var(--body);
+}
+
+body { font-size: 18px; line-height: 1.55; }
+.wrap { width: min(var(--max), calc(100% - 2.5rem)); }
+h1, h2, h3, h4 { font-family: var(--heading); letter-spacing: 0; line-height: 1.04; }
+h1 { font-size: clamp(2.8rem, 6.3vw, 5.2rem); }
+.header { background: rgba(16, 16, 32, .95); border-bottom-color: rgba(144, 240, 224, .2); }
+.nav { min-height: 86px; gap: 1rem; padding-block: .7rem; }
+.brand { flex-shrink: 0; gap: .7rem; }
+.brand img { width: 72px; }
+.brand-text { font-family: var(--heading); font-weight: 900; }
+.brand-text .brand-name {
+  display: grid;
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: .95;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+.brand-name span { display: inline; margin: 0; font-size: inherit; line-height: inherit; letter-spacing: 0; }
+.brand-name .brand-strange { color: var(--purple); text-shadow: 0 0 12px rgba(143, 77, 255, .8); }
+.brand-name .brand-but { color: var(--cyan); text-shadow: 0 0 12px rgba(95, 216, 255, .8); }
+.brand-name .brand-true { color: var(--gold); text-shadow: 0 0 12px rgba(255, 209, 102, .7); }
+.brand-text .brand-return { font-size: .7rem; color: var(--muted); letter-spacing: 0; text-transform: none; margin-top: .5rem; }
+.brand:hover .brand-return { color: var(--aqua); }
+.navlinks { gap: .9rem; }
+.navlinks > a { font-size: .88rem; font-weight: 700; }
+.navlinks > a:hover, .navlinks > a[aria-current="page"] { color: var(--aqua); }
+.navlinks .nav-enquire, .menu-toggle { border-radius: 8px; }
+.menu-toggle { font-family: var(--heading); font-weight: 800; border-color: rgba(247, 243, 255, .45); }
+.eyebrow { color: var(--green); font-family: var(--heading); font-weight: 900; font-size: .82rem; letter-spacing: 0; }
+.hero { padding: 4rem 0 3rem; }
+.hero-grid { gap: 2.5rem; }
+.hero .lede { font-size: clamp(1.1rem, 2.1vw, 1.35rem); }
+.hero-art { margin-inline: 0; }
+.hero-art img { border-radius: 8px; box-shadow: 0 0 38px rgba(95, 216, 255, .18), 0 20px 70px rgba(0, 0, 0, .55); }
+.button {
+  font-family: var(--heading);
+  font-size: 1rem;
+  font-weight: 900;
+  border: 1px solid var(--purple);
+  border-radius: 8px;
+  padding: .85rem 1rem;
+  color: var(--white);
+  background: var(--purple);
+  box-shadow: 0 0 22px rgba(143, 77, 255, .45);
+}
+.button:hover { background: #7739df; border-color: #7739df; color: var(--white); }
+.button.secondary { background: transparent; color: var(--cyan); border-color: rgba(95, 216, 255, .75); box-shadow: none; }
+.button.secondary:hover { background: rgba(95, 216, 255, .08); color: var(--cyan); border-color: var(--cyan); }
+.section { padding: 4rem 0; }
+.card, .category, .callout, .form-card, .sidebar { border-radius: 8px; }
+.card h3 a { color: var(--cyan); }
+.text-link, .card-foot > a { color: var(--green); font-weight: 700; }
+.text-link:hover, .card-foot > a:hover { color: var(--aqua); }
+.sidebar h2 { letter-spacing: 0; }
+
+@media (max-width: 1120px) {
+  .nav { min-height: 78px; }
+  .navlinks > a { font-size: .95rem; }
+}
+@media (max-width: 800px) {
+  body { font-size: 17px; }
+  .wrap { width: min(var(--max), calc(100% - 2rem)); }
+  .hero { padding: 2.6rem 0 2rem; }
+  .hero-grid { gap: 1.5rem; }
+  .hero h1 { font-size: clamp(2.8rem, 10vw, 4.6rem); }
+  .hero .lede { font-size: 1.1rem; }
+  .hero-art { margin-inline: auto; }
+  .section { padding: 2.5rem 0; }
+}
+@media (max-width: 530px) {
+  .brand img { width: 60px; }
+  .brand-text .brand-name { font-size: 1rem; }
+  .hero .eyebrow { font-size: .75rem; letter-spacing: 0; }
+  .page-head h1 { font-size: 2.55rem; }
+  .page-head .split-head > .sprite { display: block; width: 140px; margin: 1.2rem 0 0; }
+  .actions .button { width: 100%; }
+}
+@media print {
+  .wrap { width: 100%; }
+  .hero-art img { box-shadow: none; }
+}

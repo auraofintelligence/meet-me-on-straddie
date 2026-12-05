@@ -25,7 +25,7 @@ Run `python build.py` from this directory. Python's standard library is sufficie
 - `manuscript.json` retains the complete extracted manuscript and its structure.
 - `content.json` contains the expanded topic and experience material.
 - `clubs-content.json` records the club connections and suggested programme options.
-- `public/styles.css` and `public/app.js` are maintained directly. The generator preserves them.
+- `public/styles.css`, `public/family.css` and `public/app.js` are maintained directly. The generator preserves them. `family.css` aligns the typography, buttons, header and spacing with Strange but True.
 - `public/assets/` contains production artwork, approved photographs and the original brand assets.
 - `worker.js` is the minimal assets-binding Worker.
 
@@ -66,3 +66,9 @@ The website uses the Strange But True Public Source Licence in `LICENCE.md`. Exi
 The Windows build passed after adding explicit UTF-8 encoding. All 96 generated HTML pages, including 52 chapter pages and the 404 page, passed local file, fragment and duplicate-ID checks. The generated pages contain no em dashes. Rebuilt output matches the supplied public files apart from platform line endings, all supplied JSON source files and assets are unchanged, and a repeat build produces identical files. JavaScript syntax checks passed for `public/app.js` and `worker.js`.
 
 The local browser preview connection timed out, so interactive search, shortlist and enquiry behaviour has not been independently retested during this import. No deployment or automatic deployment integration was performed.
+
+## Strange but True styling alignment
+
+The shared page generator loads Nunito Sans and Atkinson Hyperlegible, matching the original business website. The header retains the complete banner alongside the coloured wordmark and a labelled link to the main business website. Purple primary buttons, cyan secondary buttons, content width and heading spacing follow the original identity. Three existing sprites illustrate the homepage entry cards, and section sprites remain visible on mobile. No manuscript, photograph or artwork files were changed.
+
+Validation for this styling update: all 96 pages passed local link, fragment and duplicate-ID checks; repeated builds were identical. The homepage and sprite cards were inspected at desktop and 390-pixel mobile widths, and the mobile menu was exercised through the Meet on Straddie page. The local preview worked for this update. Deployment remains subject to coordination with Luke.
