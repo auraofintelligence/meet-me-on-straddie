@@ -459,6 +459,29 @@
       "practical": "Enquiry only. Accommodation, venue approval, transport, catering, equipment, noise conditions and supplier responsibilities must be confirmed; no current agent partnership is implied.",
       "status": "Suggested format ,  enquire to shape an occasion",
       "club_link": true
+    },
+    {
+      "slug": "straddie-camp-out",
+      "title": "Straddie camp-out",
+      "category": "stay",
+      "short": "Bring your tent for a night on Minjerribah, with an evening conversation and a short morning session with Luke.",
+      "paragraphs": [
+        "Set up at a booked campground on Minjerribah / North Stradbroke Island, then meet Luke for a small-group conversation at a place agreed with the campground or venue manager. Bring a question, a creative idea or a project to talk through. Reconvene the next morning for a short reflection and a practical next step.",
+        "For a first camp-out, consider an established campground with the facilities your group needs. Amity Point is one option to check. Ask about tent sites, toilets, showers, accessible routes and a suitable place for the group to meet. A nearby venue can also work for the hosted sessions."
+      ],
+      "activities": [
+        "Arrive with time to settle in and set up your tent.",
+        "Join an evening discussion around a shared question.",
+        "Bring your own food and make time to eat together if the venue permits.",
+        "Meet again the next morning to share notes and choose what to do next."
+      ],
+      "topics": [
+        "Small-group conversation",
+        "Creative collaboration",
+        "Project planning"
+      ],
+      "audience": "Small groups of adults, friends, creative teams and university collaborators who are comfortable arranging their own camping.",
+      "practical": "Enquire with your group size, dates, camping experience and access needs. Agree the meeting place, hosted sessions and weather fallback with Luke before booking. Book your own campsite and ferry, and bring your own tent, bedding, torch, drinking water and food. Follow campground rules for quiet hours, cooking, waste and fire restrictions."
     }
   ],
   "themes": [
