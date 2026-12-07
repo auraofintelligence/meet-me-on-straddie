@@ -115,3 +115,10 @@ Linked 8 remains the approved source while Luke develops later drafts. The manus
 ## Guided visitor journey and readable typography, 8 December 2026
 
 The visitor route is now a three-step journey: the invitation, choosing a meeting format, and arranging the session. The three format choices use native radio controls and one Continue button, passing the selection directly into the existing enquiry form. Reading, stays, club links and practical details remain available in optional disclosures. The visitor footer is compact. Standalone links and footer copy use readable sizing, link arrows stay with their labels, and long bright-blue link lists have been replaced with quiet panels inside the optional reading areas. No manuscript content or enquiry delivery service was changed.
+
+
+## Local participation lane, 8 December 2026
+
+Island residents and working holiday makers living here can enter through join-in.html, reached from the main invitation and meeting-format page. The three preferences are a volunteer contribution, paying for hosted time, or discussing a mix. The copy keeps generosity and a sustainable income together, with the actual contribution, hosted time and any cost agreed individually.
+
+The same enquiry form receives the preference, shared interests and island availability. Messages retain the existing Meet Me on Straddie topic and reference, with Local participation in the message, so they enter the existing private inbox/register workflow. No separate booking service, public volunteer register, pricing schedule or automatic commitment was created.

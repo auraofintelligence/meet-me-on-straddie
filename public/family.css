@@ -235,3 +235,19 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
  .navlinks>a,.navlinks .nav-enquire{display:flex;align-items:center;min-height:46px;margin:0;padding:.65rem .85rem;font-size:1.0625rem;line-height:1.35;text-align:left;white-space:normal;color:var(--white);border:0;border-radius:6px}
  .navlinks>a:hover,.navlinks>a[aria-current=page]{background:rgba(143,77,255,.15);color:var(--white)}
 }
+
+/* A local participation lane within the same guided journey. */
+.local-route{font-size:1.0625rem;line-height:1.5;margin:1rem 0 1.75rem}
+.local-route>a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.local-understanding{max-width:800px;margin-top:2rem}.local-understanding h2{font-size:1.6rem;line-height:1.2}
+.local-enquiry{border:1px solid var(--line);border-radius:8px;padding:1rem;margin:1rem 0 1.5rem;min-width:0}
+.local-enquiry[hidden]{display:none}
+.local-enquiry legend{font-size:1.125rem;font-weight:800;padding:0 .4rem}
+.local-basis-options{display:grid;gap:.5rem;margin-bottom:1rem}
+.local-basis-options label{display:flex;align-items:center;gap:.65rem;min-height:44px;font-size:1.0625rem;font-weight:400}
+.local-basis-options input{width:1.25rem;height:1.25rem;flex:0 0 1.25rem;margin:0;accent-color:var(--purple)}
+.local-enquiry>label{font-size:1.0625rem}
+.local-enquiry textarea{min-height:5rem}
+
+.booking-form .fine,.booking-form .field>label,.booking-form .check span{font-size:1rem;line-height:1.5}
+.booking-form .planning-details>summary{color:var(--white);font-size:1.0625rem}

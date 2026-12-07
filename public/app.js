@@ -10,12 +10,26 @@ const booking = q('[data-booking-form]');
 if (booking) {
   const params = new URLSearchParams(location.search);
   const experience = params.get('experience');
-  if (experience && experience.length <= 160 && params.get('flow') === 'meeting') {
+  if (experience && experience.length <= 160 && ['meeting', 'local'].includes(params.get('flow'))) {
     plan = [experience]; savePlan();
   } else if (experience && experience.length <= 160 && !plan.includes(experience) && plan.length < 40) {
     plan.push(experience); savePlan();
   }
-  if (params.get('intent') === 'question') q('[name=intent][value=question]', booking).checked = true;
+  const intent = params.get('intent');
+  if (['question', 'local'].includes(intent)) q('[name=intent][value="' + intent + '"]', booking).checked = true;
+  const localFields = q('[data-local-fields]', booking);
+  const participationLabels = {volunteer: 'Contribute as a volunteer', paid: 'Pay for hosted time', mix: 'Find a mix that works'};
+  if (['volunteer', 'paid', 'mix'].includes(params.get('participation'))) q('[name=participation][value="' + params.get('participation') + '"]', booking).checked = true;
+  const pageTitle = q('.page-head h1'), pageIntro = q('.page-head .lede');
+  const originalTitle = pageTitle.textContent, originalIntro = pageIntro.textContent;
+  function refreshIntent() {
+    const isLocal = q('[name=intent]:checked', booking).value === 'local';
+    localFields.hidden = !isLocal; localFields.disabled = !isLocal;
+    pageTitle.textContent = isLocal ? 'Let’s find your place in the work.' : originalTitle;
+    pageIntro.textContent = isLocal ? 'Tell me what draws you in, what you’d like to contribute or explore, and when you’re around. We’ll agree a useful next step and any cost together.' : originalIntro;
+  }
+  qa('[name=intent]', booking).forEach(input => input.addEventListener('change', refreshIntent));
+  refreshIntent();
   let reference, sending = false;
   window.addEventListener('pageshow', () => { sending = false; const send = q('[data-send-request]'); if (send) { send.disabled = false; send.textContent = 'Send request →'; } });
   booking.addEventListener('submit', event => {
@@ -32,8 +46,9 @@ if (booking) {
       reference = 'MM-' + parts.year + parts.month + parts.day + '-' + suffix;
     }
     const message = [
-      'Meet Me on Straddie / ' + (data.get('intent') === 'question' ? 'Questions and ideas' : 'Booking request'),
+      'Meet Me on Straddie / ' + ({question: 'Questions and ideas', local: 'Local participation', booking: 'Booking request'}[data.get('intent')] || 'Booking request'),
       'Reference: ' + reference,
+      ...(data.get('intent') === 'local' ? ['Participation preference: ' + participationLabels[data.get('participation')], 'Time on island / availability: ' + (data.get('local_timing') || 'To discuss')] : []),
       'Preferred date: ' + (data.get('dates') || 'Flexible / to discuss'),
       'Adults: ' + (data.get('group') || 'To discuss'),
       'Picked ideas: ' + (plan.join('; ') || 'Help me choose'),

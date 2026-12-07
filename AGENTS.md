@@ -41,3 +41,6 @@
 - Body links and footer text must be comfortably readable. Use at least 16px for supporting copy and 17px for standalone links/footer copy. Avoid tiny green links, long bright-blue underlined link lists and arrows wrapping onto a line alone. Keep the original identity colours for purposeful accents and buttons.
 
 - Mobile navigation must be a compact dropdown anchored to the Menu button. Do not use a full-width expanding navigation panel or push the page content down. Keep the links readable and close the dropdown on outside click, link selection or Escape.
+
+- Keep the local participation lane at join-in.html for island residents and working holiday makers living on Minjerribah, aged 18+. They may offer volunteer contributions, pay for hosted time or discuss a mix. Luke can freely share some time and also charge for his preparation and guidance. Never imply every session is free, that volunteer time automatically pays a fee, or that a request guarantees a place. Agree contributions, time, any costs and ongoing commitments individually. Preserve the shared purpose of the connected systems and grand narrative.
+- Local introductions use the same private enquiry delivery as bookings, with intent=local and a clear Local participation marker in the message. Record the chosen participation preference and availability without putting personal details in URLs.

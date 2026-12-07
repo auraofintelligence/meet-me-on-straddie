@@ -1097,5 +1097,30 @@
       "short": "A prototype, an investigation, a scene, a song or a shared plan. Bring your skills and imagination. Let’s find something worthwhile to develop together.",
       "art": "creative-lab"
     }
-  ]
+  ],
+  "local_participation": {
+    "audience": "Adults living on Minjerribah, including island residents and working holiday makers based here.",
+    "purpose": "Build continuing relationships around the connected systems, investigations and creative work.",
+    "principle": "I’m happy to share time where there’s a worthwhile connection. Paid sessions also help me keep developing the work. We’ll agree what each of us is contributing, what’s included and any cost before we begin.",
+    "choices": [
+      {
+        "value": "volunteer",
+        "title": "Contribute as a volunteer",
+        "short": "Offer some time or skills to an agreed piece of the work. Let’s find a contribution we’d both value.",
+        "art": "community-wealth"
+      },
+      {
+        "value": "paid",
+        "title": "Pay for hosted time",
+        "short": "Book time to explore a system, learn alongside me or develop your own contribution with my guidance.",
+        "art": "aura-workshop"
+      },
+      {
+        "value": "mix",
+        "title": "Find a mix that works",
+        "short": "You’d like to help out and spend time learning or creating together. Let’s discuss the time, contribution and any fee.",
+        "art": "creative-lab"
+      }
+    ]
+  }
 }
