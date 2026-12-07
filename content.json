@@ -986,5 +986,31 @@
     "chapters": 52,
     "words": 53557,
     "note": "Content expanded from the attached discussion manuscript. Visitor activities are proposed formats developed from its invitation to meetings, events, workshops and project tours; no schedule or confirmed partnership is invented."
-  }
+  },
+  "visit_choices": [
+    {
+      "id": "beach-play",
+      "title": "Beach play",
+      "short": "Beach volleyball, social games and a good laugh. Bring your mates or come meet a few.",
+      "art": "play-and-belong"
+    },
+    {
+      "id": "make-something",
+      "title": "Make something",
+      "short": "Turn that spark into a song, a film or something clever with AI. Let’s have a play.",
+      "art": "creative-lab"
+    },
+    {
+      "id": "films-and-music",
+      "title": "Films & music",
+      "short": "A story on screen, a few favourite songs and good company. Make an evening of it.",
+      "art": "screen-and-discuss"
+    },
+    {
+      "id": "walk-and-talk",
+      "title": "Walk & talk",
+      "short": "Stretch your legs and your imagination. Island life, big ideas or whatever’s on your mind.",
+      "art": "ferry-gateway"
+    }
+  ]
 }

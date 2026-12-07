@@ -31,3 +31,5 @@
 - Visitor requests submit directly to the existing Strange but True Apps Script endpoint with its existing enquiry field contract. Do not restore the former draft-review-second-form handoff.
 - Give every request a reference and preserve the guest's picked ideas and message. A request becomes a booking only after Luke agrees availability, cost and arrangements.
 - Keep customer details and booking administration private. Never commit customer records or a private register link to this public repository.
+
+- The visitor catalogue has four broad choices: Beach play, Make something, Films & music, and Walk & talk. Keep the default catalogue short, without search filters or the former 19-card list. Each choice goes directly to a date request. Preserve existing detail URLs for visitors with saved links.
