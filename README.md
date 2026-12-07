@@ -122,3 +122,10 @@ The visitor route is now a three-step journey: the invitation, choosing a meetin
 Island residents and working holiday makers living here can enter through join-in.html, reached from the main invitation and meeting-format page. The three preferences are a volunteer contribution, paying for hosted time, or discussing a mix. The copy keeps generosity and a sustainable income together, with the actual contribution, hosted time and any cost agreed individually.
 
 The same enquiry form receives the preference, shared interests and island availability. Messages retain the existing Meet Me on Straddie topic and reference, with Local participation in the message, so they enter the existing private inbox/register workflow. No separate booking service, public volunteer register, pricing schedule or automatic commitment was created.
+
+
+## Clearer local invitation
+
+The local route now introduces concrete ways to join in: building and testing, making films and music, and bringing people together. A single Say hello action opens the local enquiry. Payment-category radio cards and the required preference have been removed. Volunteering and paid workshops or one-to-one sessions are explained briefly, with any cost agreed before starting. Local introductions ask for interests and availability; dates and group-size fields remain available for the booking route.
+
+The local invitation now leads with casual catch-ups for readers and project followers: coffee, a beer, a bite or a relaxed chat. Project involvement and paid sessions sit in an optional disclosure. The local enquiry welcomes a social message and availability, without requiring an offer of work or a payment preference.

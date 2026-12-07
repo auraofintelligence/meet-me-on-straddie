@@ -251,3 +251,19 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 
 .booking-form .fine,.booking-form .field>label,.booking-form .check span{font-size:1rem;line-height:1.5}
 .booking-form .planning-details>summary{color:var(--white);font-size:1.0625rem}
+
+/* Local invitation: concrete activities, with one next step. */
+.local-invitation{max-width:800px}
+.local-invitation>h2{font-size:1.65rem}
+.local-activities{list-style:none;padding:0;margin:1.5rem 0 2rem}
+.local-activities>li{display:grid;grid-template-columns:100px minmax(0,1fr);gap:1.25rem;align-items:center;padding:1.25rem 0;margin:0;border-bottom:1px solid var(--line)}
+.local-activities .sprite{width:100px;aspect-ratio:1}
+.local-activities h3{font-size:1.4rem;margin-bottom:.5rem;line-height:1.2}
+.local-activities p{font-size:1.0625rem;line-height:1.5;margin:0;color:var(--muted)}
+.local-enquiry textarea{width:100%}
+@media(max-width:530px){.local-activities>li{grid-template-columns:76px minmax(0,1fr);gap:1rem}.local-activities .sprite{width:76px}.local-activities h3{font-size:1.25rem}}
+
+.local-catchup{display:grid;grid-template-columns:150px minmax(0,1fr);gap:1.5rem;align-items:start}
+.local-catchup>.sprite{width:150px;aspect-ratio:1}
+.local-catchup h2{font-size:1.65rem;line-height:1.2}
+@media(max-width:530px){.local-catchup{display:block}.local-catchup>.sprite{width:120px;margin:0 0 1.5rem}}

@@ -1100,26 +1100,23 @@
   ],
   "local_participation": {
     "audience": "Adults living on Minjerribah, including island residents and working holiday makers based here.",
-    "purpose": "Build continuing relationships around the connected systems, investigations and creative work.",
-    "principle": "I’m happy to share time where there’s a worthwhile connection. Paid sessions also help me keep developing the work. We’ll agree what each of us is contributing, what’s included and any cost before we begin.",
-    "choices": [
+    "purpose": "Casual local catch-ups for people interested in the book or projects, including enthusiasm, questions, doubts and different views. Keep conversation respectful; volunteering and paid sessions are optional further interests.",
+    "principle": "If you’d like to get more involved, there are projects to help with, plus paid workshops and one-to-one sessions. We’ll discuss any commitment or cost separately.",
+    "activities": [
       {
-        "value": "volunteer",
-        "title": "Contribute as a volunteer",
-        "short": "Offer some time or skills to an agreed piece of the work. Let’s find a contribution we’d both value.",
-        "art": "community-wealth"
+        "title": "Build and test",
+        "short": "Try the Aura tools, test a website or help turn a project idea into something people can use.",
+        "art": "ai-in-your-hands"
       },
       {
-        "value": "paid",
-        "title": "Pay for hosted time",
-        "short": "Book time to explore a system, learn alongside me or develop your own contribution with my guidance.",
-        "art": "aura-workshop"
+        "title": "Make films and music",
+        "short": "Bring your interest in stories, filming, music or design. Help bring the bigger vision to life.",
+        "art": "screen-and-discuss"
       },
       {
-        "value": "mix",
-        "title": "Find a mix that works",
-        "short": "You’d like to help out and spend time learning or creating together. Let’s discuss the time, contribution and any fee.",
-        "art": "creative-lab"
+        "title": "Bring people together",
+        "short": "Help plan a workshop, get a gathering ready or share what we’re learning.",
+        "art": "shared-table"
       }
     ]
   }

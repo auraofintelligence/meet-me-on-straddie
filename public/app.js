@@ -18,20 +18,30 @@ if (booking) {
   const intent = params.get('intent');
   if (['question', 'local'].includes(intent)) q('[name=intent][value="' + intent + '"]', booking).checked = true;
   const localFields = q('[data-local-fields]', booking);
-  const participationLabels = {volunteer: 'Contribute as a volunteer', paid: 'Pay for hosted time', mix: 'Find a mix that works'};
-  if (['volunteer', 'paid', 'mix'].includes(params.get('participation'))) q('[name=participation][value="' + params.get('participation') + '"]', booking).checked = true;
   const pageTitle = q('.page-head h1'), pageIntro = q('.page-head .lede');
   const originalTitle = pageTitle.textContent, originalIntro = pageIntro.textContent;
+  const messageHint = q('#booking-message-hint'), originalHint = messageHint.textContent;
+  const messageLabel = q('label[for=booking-message]'), originalLabel = messageLabel.textContent;
+  const eyebrow = q('.page-head .eyebrow'), originalEyebrow = eyebrow.textContent;
+  const nextNote = q('[data-request-next]'), originalNote = nextNote.textContent;
   function refreshIntent() {
     const isLocal = q('[name=intent]:checked', booking).value === 'local';
     localFields.hidden = !isLocal; localFields.disabled = !isLocal;
-    pageTitle.textContent = isLocal ? 'Let’s find your place in the work.' : originalTitle;
-    pageIntro.textContent = isLocal ? 'Tell me what draws you in, what you’d like to contribute or explore, and when you’re around. We’ll agree a useful next step and any cost together.' : originalIntro;
+    pageTitle.textContent = isLocal ? 'Let’s catch up.' : originalTitle;
+    pageIntro.textContent = isLocal ? 'Coffee, a beer, a bite or a chat about the book. Questions and different views are welcome. Tell me what you fancy.' : originalIntro;
+    messageHint.textContent = isLocal ? 'A coffee, a beer, a bite, a yarn about the book... Tell me what you fancy.' : originalHint;
+    messageLabel.textContent = isLocal ? 'What have you got in mind?' : originalLabel;
+    eyebrow.textContent = isLocal ? 'Local catch-ups' : originalEyebrow;
+    nextNote.textContent = isLocal ? 'Your message goes straight to me. I’ll get back to you to arrange a catch-up.' : originalNote;
+    q('#booking-date').closest('.field').hidden = isLocal;
+    q('#booking-group').closest('.field').hidden = isLocal;
+    const send = q('[data-send-request]');
+    if (!send.disabled) send.textContent = isLocal ? 'Send message →' : 'Send request →';
   }
   qa('[name=intent]', booking).forEach(input => input.addEventListener('change', refreshIntent));
   refreshIntent();
   let reference, sending = false;
-  window.addEventListener('pageshow', () => { sending = false; const send = q('[data-send-request]'); if (send) { send.disabled = false; send.textContent = 'Send request →'; } });
+  window.addEventListener('pageshow', () => { sending = false; const send = q('[data-send-request]'); if (send) { send.disabled = false; send.textContent = q('[name=intent]:checked', booking).value === 'local' ? 'Send message →' : 'Send request →'; } });
   booking.addEventListener('submit', event => {
     event.preventDefault();
     if (sending || !booking.reportValidity()) return;
@@ -46,11 +56,11 @@ if (booking) {
       reference = 'MM-' + parts.year + parts.month + parts.day + '-' + suffix;
     }
     const message = [
-      'Meet Me on Straddie / ' + ({question: 'Questions and ideas', local: 'Local participation', booking: 'Booking request'}[data.get('intent')] || 'Booking request'),
+      'Meet Me on Straddie / ' + ({question: 'Questions and ideas', local: 'Local catch-up / getting involved', booking: 'Booking request'}[data.get('intent')] || 'Booking request'),
       'Reference: ' + reference,
-      ...(data.get('intent') === 'local' ? ['Participation preference: ' + participationLabels[data.get('participation')], 'Time on island / availability: ' + (data.get('local_timing') || 'To discuss')] : []),
+      ...(data.get('intent') === 'local' ? ['Time on island / availability: ' + (data.get('local_timing') || 'To discuss')] : []),
       'Preferred date: ' + (data.get('dates') || 'Flexible / to discuss'),
-      'Adults: ' + (data.get('group') || 'To discuss'),
+      'Adults: ' + (data.get('intent') === 'local' ? 'To discuss' : (data.get('group') || 'To discuss')),
       'Picked ideas: ' + (plan.join('; ') || 'Help me choose'),
       'Stay plans: ' + (data.get('venue') || 'Not specified'),
       'Comfort / access preferences: ' + (data.get('access') || 'Not specified'),
