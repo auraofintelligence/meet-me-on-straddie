@@ -19,7 +19,7 @@
 ## Public invitation and visitor copy
 
 - Welcome adults from every walk of life. University audiences are one pathway, not the default or a qualification for participating.
-- Hosted Meet Me on Straddie activities are for adults aged 18 and over. State that plainly on visitor pages and the enquiry form.
+- Hosted Meet Me on Straddie activities remain adults-only. State the age requirement once, in the required enquiry-form confirmation. Do not repeat 18+ labels in page headings, eyebrows, descriptions, audience paragraphs or footers.
 - Write to the visitor in Luke's first-person voice. Be playful, sincere, specific and concise. Lead with what people can look forward to and put practical details where they need them.
 - Express Joyful Responsible Abundance through enjoyment, care, sharing and useful opportunities. Avoid repetitive slogans and internal project commentary.
 - Welcome questions, interests and ideas freely. Avoid prescribing one question or making a simple conversation sound like an assessment.
