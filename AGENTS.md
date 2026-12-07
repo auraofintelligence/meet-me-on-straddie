@@ -27,9 +27,10 @@
 - Preserve the supplied manuscript's paragraphs and source links when updating site introductions, navigation and visitor copy.
 - Form examples must remain visible and wrap on mobile. Use persistent help text and multiline fields for longer answers.
 
-- Keep the visitor journey to Visit Straddie, Find your day and Request a date. Extra reading and background belong in optional links, not a required sequence.
+- The visitor journey is The invitation, Go deeper, Get in touch. Make the wider narrative and connected project records easy to reach before arranging a session. Do not require reading the entire manuscript.
 - Visitor requests submit directly to the existing Strange but True Apps Script endpoint with its existing enquiry field contract. Do not restore the former draft-review-second-form handoff.
 - Give every request a reference and preserve the guest's picked ideas and message. A request becomes a booking only after Luke agrees availability, cost and arrangements.
 - Keep customer details and booking administration private. Never commit customer records or a private register link to this public repository.
 
-- The visitor catalogue has four broad choices: Beach play, Make something, Films & music, and Walk & talk. Keep the default catalogue short, without search filters or the former 19-card list. Each choice goes directly to a date request. Preserve existing detail URLs for visitors with saved links.
+- Meet Me on Straddie is for relationships with adults already interested in the grand narrative and connected systems, who want to investigate, build or create. Lead with that shared purpose. Walking, sport, meals and island stays support the meeting. The concise formats are Explore the connections, Work on a system, and Create the next piece. Keep direct date requests and existing detail URLs; do not restore a generic leisure catalogue.
+- The approved source for this revision is Linked 8, even though Luke is developing version 33. Preserve the imported manuscript until he supplies a replacement. Source details in content.json must match manuscript.json.

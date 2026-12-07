@@ -163,10 +163,16 @@ h1 { font-size: clamp(2.8rem, 6.3vw, 5.2rem); }
 @media(max-width:800px){.booking-layout{grid-template-columns:1fr;gap:1rem}.booking-help{order:-1;padding:0}.booking-help ol{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;list-style-position:inside;padding:0}.booking-help li{margin:0}.booking-help h2,.booking-help>p{display:none}.visitor-page .footer-main{grid-template-columns:1fr 1fr}.visitor-page .footer-main>:first-child{grid-column:1/-1}}
 @media(max-width:530px){.booking-section{padding-top:.5rem}.booking-form{padding:1.1rem}.booking-form input,.booking-form textarea{font-size:16px}.booking-bar .button{font-size:.9rem;padding:.75rem}.booking-help ol{display:block}.booking-help li{margin:.25rem 0}}
 
-/* Four clear choices, with direct date requests. */
-.day-categories{grid-template-columns:repeat(4,minmax(0,1fr))}
+/* Purpose-led meeting choices, with direct date requests. */
 .day-choice{scroll-margin-top:9rem}
 .day-choice h2{font-size:1.65rem;margin:0 0 .5rem}
 .day-choice .card-foot{margin-top:auto;padding-top:1rem}
 .day-choice .card-foot>.button{color:var(--bg)}
-@media(max-width:530px){.day-categories{grid-template-columns:repeat(2,minmax(0,1fr))}.day-choice{scroll-margin-top:7rem}}
+@media(max-width:530px){.day-choice{scroll-margin-top:7rem}}
+
+/* Purpose-led invitations, in three compact formats. */
+.day-categories{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:530px){.day-categories{grid-template-columns:1fr}.day-categories .category{flex-direction:row;gap:1rem;text-align:left;padding:.75rem}.day-categories .sprite{width:88px;flex:0 0 88px}.day-categories .category strong{font-size:1rem}}
+
+.page-head>.wrap.actions{margin-inline:auto}
+@media(max-width:530px){.host-invitation .island-host-photo{max-width:190px;margin-inline:auto}}

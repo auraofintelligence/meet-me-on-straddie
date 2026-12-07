@@ -1,15 +1,15 @@
 {
-  "title": "A little play. A wider circle.",
-  "short": "A game, a film, a shared interest. There are plenty of ways to find your people on Straddie.",
+  "title": "Community is something we build.",
+  "short": "Sport, films and club life connect the bigger vision with the people and practical systems that make a place worth belonging to.",
   "clubs": [
     {
       "title": "Sandy Sports Club",
       "tag": "The club I’m starting",
       "sprite": "stay",
       "paragraphs": [
-        "I’m starting Sandy Sports Club to bring people together through beach activities, recreation and creative life. Come with an interest in playing, helping or getting a new idea moving.",
-        "Its developing Film Club is about making films as much as watching them. We’re also working towards a modular LED screen kit through fundraising. Tell me which part sparks your interest.",
-        "Sandy Sports is a proposed club. We’ll agree the activities and equipment for your visit together."
+        "I’m starting Sandy Sports Club as part of the wider work on community capability: enjoyable activities, creative life and useful ways for people to organise and contribute.",
+        "Its developing Film Club is about making films as much as watching them, with connections to the Screen lane and worldbuilding. The modular LED screen fundraising proposal is one practical piece to explore.",
+        "Bring an interest in building the club, its systems or its creative programme. Sandy Sports remains proposed; specific activities and any club involvement need agreement."
       ],
       "url": "https://sandysportsclub.com/",
       "label": "Explore Sandy Sports Club",
@@ -29,73 +29,15 @@
       "tag": "I’m the club secretary",
       "sprite": "shared-table",
       "paragraphs": [
-        "I’m secretary of Point Lookout Fishing Club. If you enjoy fishing, volunteering or the community life around a local club, that could be a good place for our conversation to start.",
-        "Ask about a suitable introduction or club connection. Club participation and venue use are arranged with the club. Its linked clubhouse website is a developing preview."
+        "I’m secretary of Point Lookout Fishing Club. That gives the questions about volunteer work, administration, skills and community continuity a practical setting in my own life.",
+        "We can discuss those systems and my experience of the work. Any club introduction, participation or venue use needs the club’s agreement. The linked clubhouse software is a developing preview."
       ],
       "url": "https://plfc-clubhouse.auraofintelligence.workers.dev/#home",
       "label": "Explore the PLFC website preview"
     }
   ],
-  "programmes": [
-    {
-      "title": "Beach play, then a story to tell",
-      "short": "Enjoy a social game, then turn a moment from the afternoon into a photo, a short scene or a story.",
-      "activities": [
-        "Choose a suitable beach activity",
-        "Try a little filming or storytelling",
-        "Share what you made"
-      ],
-      "links": [
-        {
-          "label": "Play first, ideas later",
-          "url": "experience-play-and-belong.html"
-        },
-        {
-          "label": "Got questions? Shoot them through.",
-          "url": "experience-one-good-question.html"
-        }
-      ]
-    },
-    {
-      "title": "Play, watch, make",
-      "short": "Mix a daytime activity with a film conversation. You might leave with the beginnings of your own story.",
-      "activities": [
-        "Enjoy an activity together",
-        "Watch or discuss a film",
-        "Sketch something you would like to make"
-      ],
-      "links": [
-        {
-          "label": "A screen, a story, a conversation",
-          "url": "experience-screen-and-discuss.html"
-        },
-        {
-          "label": "Make the idea visible",
-          "url": "experience-creative-lab.html"
-        }
-      ]
-    },
-    {
-      "title": "The people who make a place",
-      "short": "Interested in how community life happens? Let’s talk about clubs, useful work and the things people make possible together.",
-      "activities": [
-        "Share your interests",
-        "Explore an agreed club connection",
-        "Find a way you might like to contribute"
-      ],
-      "links": [
-        {
-          "label": "A day beyond the usual",
-          "url": "experience-faculty-away-day.html"
-        },
-        {
-          "label": "A shared table, a wider conversation",
-          "url": "experience-shared-table.html"
-        }
-      ]
-    }
-  ],
-  "arrangements": "Meet Me on Straddie visits are for adults aged 18 and over. Tell me what interests you; we’ll agree the programme, costs and any club involvement before you book.",
+  "programmes": [],
+  "arrangements": "Meet Me on Straddie sessions are for adults aged 18 and over. We’ll agree the purpose, hosted time, costs and any club involvement before you book.",
   "source_notes": {
     "research_file": "../clubs-content.json",
     "primary_sources": [

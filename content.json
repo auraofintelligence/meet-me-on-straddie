@@ -1,20 +1,20 @@
 {
-  "audience": "Adults aged 18 and over: locals, visitors, friends, curious individuals and groups from every walk of life.",
-  "positioning": "A personal invitation from Luke to enjoy Minjerribah, share ideas and make worthwhile connections through Joyful Responsible Abundance.",
+  "audience": "Adults aged 18 and over already drawn to the connected work, who want to investigate, contribute or develop a continuing relationship. No university affiliation is required.",
+  "positioning": "Meet Luke on Straddie to explore the grand narrative of A Fair Go in the Age of Superintelligence, dig into its connected systems and find worthwhile work to pursue together.",
   "experiences": [
     {
       "slug": "one-good-question",
       "title": "Got questions? Shoot them through.",
       "category": "conversation",
-      "short": "Bring your questions, your ideas and whatever’s been on your mind. Let’s have a proper yarn.",
+      "short": "Got questions about the work? Send them through. I’d love to hear which connections have caught your attention.",
       "paragraphs": [
-        "Life, AI, music, a wild possibility or something you’re trying to work out. Send it through. I’d like to hear what interests you.",
-        "We can swap stories, explore your ideas and follow the conversation wherever it gets interesting. Come on your own, bring a friend or gather your people."
+        "If you’ve read part of the invitation, explored a project or followed the music, tell me what stayed with you. Bring the things you want to understand, challenge or pursue.",
+        "We can explore how your interests connect with the wider architecture and whether there’s work we’d enjoy taking further together."
       ],
       "activities": [
-        "Send your questions and interests",
-        "Meet, talk and see where it takes us",
-        "Take away useful ideas and connections"
+        "Share the projects or ideas that drew you in",
+        "Explore the connections and your questions",
+        "Identify a useful next conversation or piece of work"
       ],
       "topics": [
         "Personal intelligence",
@@ -22,93 +22,110 @@
         "Creative practice",
         "A fair go"
       ],
-      "audience": "Anyone aged 18 or over with a question, an idea or a curious streak.",
+      "audience": "Adults aged 18 and over who are already interested in this part of the work and want to explore or contribute. You don’t need a university affiliation.",
       "practical": "Message me with what you’re curious about. We’ll choose a comfortable place, time and price together.",
-      "status": "Adults 18+ / by arrangement"
+      "status": "Adults 18+ / by arrangement",
+      "reading_chapters": [
+        53,
+        59
+      ]
     },
     {
       "slug": "ideas-salon",
-      "title": "Strange but True ideas salon",
+      "title": "The grand narrative, around a table",
       "category": "conversation",
-      "short": "Good company, lively ideas and room for a different view.",
+      "short": "Follow the connections from a personal Aura to shared capability, creative worlds and long-term civilisation planning.",
       "paragraphs": [
-        "What makes a good life? Who gets to shape the future? What could we make better together? Bring your interests and pull up a chair.",
-        "I’ll open the conversation, then we’ll see what everyone brings. Your everyday experience belongs at the table alongside anyone’s specialist knowledge."
+        "The projects belong to an evolving whole. Let’s explore how personal intelligence, productive ownership, science, democracy and creative life could support a fair go.",
+        "Bring the connections you see and the parts you want to question. I’m interested in the relationships and possibilities that can grow from understanding one another’s work."
       ],
       "activities": [
-        "Bring your interests and questions",
-        "Swap stories and perspectives",
-        "Find a possibility worth exploring"
+        "Explore the architecture and its origins",
+        "Discuss where the systems meet",
+        "Find a connection worth developing"
       ],
       "topics": [
         "Joyful Responsible Abundance",
         "Human values",
         "AI and society"
       ],
-      "audience": "Curious adults, friends, locals and visiting groups, aged 18 and over.",
+      "audience": "Adults aged 18 and over who are already interested in this part of the work and want to explore or contribute. You don’t need a university affiliation.",
       "practical": "Choose a small private gathering or discuss an open conversation. Venue and group size are agreed together.",
-      "status": "Adults 18+ / by arrangement"
+      "status": "Adults 18+ / by arrangement",
+      "reading_chapters": [
+        33,
+        39,
+        59
+      ]
     },
     {
       "slug": "shared-table",
       "title": "A shared table, a wider conversation",
       "category": "shared-table",
-      "short": "A meal, a few stories and a chance to get to know each other.",
+      "short": "Give the bigger conversation room to breathe over a shared meal.",
       "paragraphs": [
-        "Some of the best conversations happen between mouthfuls. Bring your people, or help shape a gathering where new people can meet.",
-        "We can talk food, gardens, community or whatever gets the table going. My proposed Straddie Shared Table project offers a starting point for sharing skills and making better use of what we have."
+        "A table can be a lovely place to get beyond introductions. Bring your interest in the systems, the things you’re working on and the possibilities you keep returning to.",
+        "We can follow the connections between our lives and the work, with time to listen, disagree, laugh and get to know one another. Food and any hosted costs are agreed beforehand."
       ],
       "activities": [
-        "Share a meal",
-        "Swap a story, recipe or useful skill",
-        "Explore an idea for your own community"
+        "Bring the work or questions that interest you",
+        "Explore shared purposes over a meal",
+        "Choose how to keep the conversation going"
       ],
       "topics": [
         "Food systems",
         "Shared Table",
         "Community relationships"
       ],
-      "audience": "Adults aged 18 and over who enjoy food and company.",
+      "audience": "Adults aged 18 and over who are already interested in this part of the work and want to explore or contribute. You don’t need a university affiliation.",
       "practical": "We’ll agree the venue, food arrangements, dietary needs and cleanup. Tell me what would make you comfortable.",
       "status": "Adults 18+ / by arrangement",
-      "club_link": true
+      "club_link": true,
+      "reading_chapters": [
+        53,
+        58
+      ]
     },
     {
       "slug": "sunset-salon",
       "title": "Sunset, songs and possibilities",
       "category": "music-film",
-      "short": "Let a song start the conversation. Leave a little room for the sunset.",
+      "short": "Spend an evening with the music and the ideas running through the larger story.",
       "paragraphs": [
-        "My music wanders through island life, love, care, travel and possible futures. We can listen together and see which stories it brings out.",
-        "Come for a reflective hour or a more social gathering. Your own memories and musical interests are welcome too."
+        "The i C. infinity catalogue carries the work through songs as well as documents. Let’s listen, explore the stories behind it and talk about the futures it invites us to imagine.",
+        "Bring your interest in music, meaning or worldbuilding. An evening together could spark a creative connection we want to keep following."
       ],
       "activities": [
-        "Listen to a few songs",
-        "Share the stories they bring up",
-        "Enjoy some unhurried company"
+        "Listen to selected original music",
+        "Discuss its links with the wider narrative",
+        "Explore a possible creative contribution"
       ],
       "topics": [
         "Music",
         "Personal history",
         "Creative communication"
       ],
-      "audience": "Music lovers and curious listeners aged 18 and over.",
+      "audience": "Adults aged 18 and over who are already interested in this part of the work and want to explore or contribute. You don’t need a university affiliation.",
       "practical": "We’ll choose the setting and sound setup together. Ask about a DJ or live element if that interests you.",
-      "status": "Adults 18+ / by arrangement"
+      "status": "Adults 18+ / by arrangement",
+      "reading_chapters": [
+        34,
+        39
+      ]
     },
     {
       "slug": "ferry-gateway",
       "title": "The ferry gateway, reimagined",
       "category": "projects",
-      "short": "Arrive on the island, then have a fresh look at the way we arrive.",
+      "short": "Explore an island gateway as a connection between place, infrastructure and community capability.",
       "paragraphs": [
-        "A ferry terminal holds plenty of everyday design questions: waiting, parking, getting around and finding your way. Let’s look at what works and what could work better.",
-        "I’ll share my ferry gateway proposals and public models. You can bring a traveller’s eye, local experience or a completely different idea."
+        "The ferry gateway is a proposal we can examine together through its public designs and project records. Bring an interest in infrastructure, design, modelling or the life of the island.",
+        "An agreed walk can put the place beside the ideas. We can consider what a useful model should show, what still needs investigation and how the project relates to the wider work."
       ],
       "activities": [
-        "Look at the gateway from public areas",
-        "Explore the proposed designs",
-        "Suggest a change that would help people"
+        "Review the proposal and its assumptions",
+        "Discuss a suitable public-place walk if useful",
+        "Identify a design or research question to pursue"
       ],
       "topics": [
         "Grain by Grain",
@@ -116,23 +133,27 @@
         "Transport",
         "Built environment"
       ],
-      "audience": "Locals, visitors and design-minded adults aged 18 and over.",
+      "audience": "Adults aged 18 and over who are already interested in this part of the work and want to explore or contribute. You don’t need a university affiliation.",
       "practical": "We’ll agree an accessible public route or use an indoor presentation. The designs are proposals.",
-      "status": "Adults 18+ / by arrangement"
+      "status": "Adults 18+ / by arrangement",
+      "reading_chapters": [
+        25,
+        32
+      ]
     },
     {
       "slug": "place-and-model",
       "title": "A place and its digital twin",
       "category": "projects",
-      "short": "Look at a place, then look again through its digital twin.",
+      "short": "Bring a place and its digital representation into the same investigation.",
       "paragraphs": [
-        "A map or model can help us notice something new. It can also leave plenty out. Bring your eye for detail and let’s compare a real place with its representation.",
-        "We can explore photographs, public models and the local knowledge that gives a place meaning. A simple observation might become a useful design question."
+        "A digital twin can connect observation, design and imagination. Let’s explore the island modelling work, how a representation relates to a real place and where better information is needed.",
+        "Bring your interest in mapping, simulation, design or data. We can work through a useful example and identify a contribution worth developing."
       ],
       "activities": [
-        "Explore a place or public model",
-        "Notice what the model misses",
-        "Sketch a useful improvement"
+        "Explore an available model or project record",
+        "Trace observations and assumptions",
+        "Scope a useful improvement or investigation"
       ],
       "topics": [
         "Digital twins",
@@ -140,46 +161,55 @@
         "Provenance",
         "Accessible design"
       ],
-      "audience": "Curious adults, photographers, makers and local-history enthusiasts, aged 18 and over.",
+      "audience": "Adults aged 18 and over who are already interested in this part of the work and want to explore or contribute. You don’t need a university affiliation.",
       "practical": "Choose a suitable outing or seated session. We’ll agree any photography and respect people’s privacy and permissions.",
-      "status": "Adults 18+ / by arrangement"
+      "status": "Adults 18+ / by arrangement",
+      "reading_chapters": [
+        28,
+        32,
+        33
+      ]
     },
     {
       "slug": "citizen-science",
       "title": "Small observations, bigger questions",
       "category": "projects",
-      "short": "A little noticing can take you a long way.",
+      "short": "Connect something we can observe with the scientific questions behind the systems.",
       "paragraphs": [
-        "A patch of shade, a changing shoreline, a plant or the movement of water. Pick something ordinary and give it a closer look.",
-        "We’ll turn that curiosity into a question: what could we observe, measure or compare? My Sensorium ideas offer a way into the conversation."
+        "The Web3 Sensorium proposal asks how observations, models and interpretations can remain connected and open to examination. Let’s explore what that could mean for an investigation that interests us.",
+        "We can compare the available sources, consider a suitable observation and work through how others could inspect or challenge the result. Any field activity needs its own agreed access and arrangements."
       ],
       "activities": [
-        "Choose something to observe",
-        "Compare possible explanations",
-        "Plan a small investigation"
+        "Choose a question connected to the work",
+        "Separate observations from interpretations",
+        "Plan a useful record or small investigation"
       ],
       "topics": [
         "Web3 Sensorium",
         "Environmental observation",
         "Scientific method"
       ],
-      "audience": "Adults aged 18 and over who enjoy noticing how the world works.",
+      "audience": "Adults aged 18 and over who are already interested in this part of the work and want to explore or contribute. You don’t need a university affiliation.",
       "practical": "We’ll choose a suitable public setting and leave wildlife and plants undisturbed. Specialist research needs its own arrangements.",
-      "status": "Adults 18+ / by arrangement"
+      "status": "Adults 18+ / by arrangement",
+      "reading_chapters": [
+        28,
+        31
+      ]
     },
     {
       "slug": "aura-workshop",
       "title": "Your memories, your meaning",
       "category": "workshop",
-      "short": "A song, a photo, a turning point. What connects the pieces of your life?",
+      "short": "Dig into how an Aura could connect memory, values and the life a person wants to shape.",
       "paragraphs": [
-        "Bring something you are comfortable sharing, or use a fictional example. I’ll show how I connect memories, interests and questions in my Aura of Intelligence work.",
-        "Then we can try a small memory map of your own. You choose what matters and what stays private."
+        "Aura is the personal thread through the wider architecture. Let’s explore its proposed structures, current interfaces and the relationship between a person’s context and the capabilities available to them.",
+        "Bring an interest in design, cognition, care, software or your own reflective practice. We can use a fictional example or information you choose to share; your private archive stays yours."
       ],
       "activities": [
-        "Choose a memory or interest",
-        "Map a few connections",
-        "Find a useful next step"
+        "Explore the architecture and an available interface",
+        "Work through a chosen example",
+        "Identify a design question or next development"
       ],
       "topics": [
         "Aura of Intelligence",
@@ -187,23 +217,28 @@
         "Memory",
         "Personal archives"
       ],
-      "audience": "Adults aged 18 and over interested in memory, creativity or personal technology.",
+      "audience": "Adults aged 18 and over who are already interested in this part of the work and want to explore or contribute. You don’t need a university affiliation.",
       "practical": "Share only what you choose. This is a creative learning session; we’ll agree any tools beforehand.",
-      "status": "Adults 18+ / by arrangement"
+      "status": "Adults 18+ / by arrangement",
+      "reading_chapters": [
+        4,
+        9,
+        10
+      ]
     },
     {
       "slug": "ai-in-your-hands",
       "title": "AI in your own hands",
       "category": "workshop",
-      "short": "Bring an everyday task. Let’s see where AI can actually help.",
+      "short": "Explore the AI tools and computing arrangements that could give people more practical capability.",
       "paragraphs": [
-        "Planning something, learning a skill, making a picture or untangling an idea? We can try a useful task together and check what the tools produce.",
-        "I’ll connect the hands-on work with choices about your information, your devices and the proposed Missing Middle of community computing. Start at your own level."
+        "Bring a task connected with a project you want to pursue. We can try available tools, examine what they produce and consider the information and computing they depend on.",
+        "The hands-on work connects with Aura, personal control and the proposed Missing Middle of community computing. Let’s work towards something useful to your investigation or contribution."
       ],
       "activities": [
-        "Pick an everyday task",
-        "Try a tool and check its answer",
-        "Choose something useful to practise"
+        "Choose a task related to the shared work",
+        "Try available tools and check the result",
+        "Connect the task with ownership, context and compute"
       ],
       "topics": [
         "AI literacy",
@@ -211,23 +246,28 @@
         "Missing Middle",
         "Data control"
       ],
-      "audience": "Adults aged 18 and over, from first-time users to experienced tinkerers.",
+      "audience": "Adults aged 18 and over who are already interested in this part of the work and want to explore or contribute. You don’t need a university affiliation.",
       "practical": "We’ll agree devices and software beforehand. Use an example you can comfortably share.",
-      "status": "Adults 18+ / by arrangement"
+      "status": "Adults 18+ / by arrangement",
+      "reading_chapters": [
+        9,
+        13,
+        14
+      ]
     },
     {
       "slug": "evidence-clinic",
       "title": "From a claim to a better question",
       "category": "workshop",
-      "short": "Found a fascinating claim? Bring it along and let’s have a closer look.",
+      "short": "Choose a proposition in the work and give its evidence some proper attention.",
       "paragraphs": [
-        "A headline, a striking image or an idea that sounds almost too good. We can follow its sources and ask what it helps us understand.",
-        "Bring your curiosity and your questions. We’ll compare explanations and work out what would be useful to find out next."
+        "Bring a claim, model or connection you want to examine. We can trace its sources, distinguish what is observed from what is proposed and compare possible explanations.",
+        "The aim is a more useful investigation: clearer assumptions, a better test or a correction that helps the work develop. You’re welcome to arrive with a different view."
       ],
       "activities": [
-        "Choose a public claim",
-        "Follow the sources",
-        "Find the next question"
+        "Trace a proposition to its sources",
+        "Examine assumptions and alternative explanations",
+        "Outline a test, correction or further investigation"
       ],
       "topics": [
         "Research literacy",
@@ -235,23 +275,28 @@
         "Scientific disagreement",
         "Communication"
       ],
-      "audience": "Curious adults aged 18 and over who enjoy asking how we know what we know.",
+      "audience": "Adults aged 18 and over who are already interested in this part of the work and want to explore or contribute. You don’t need a university affiliation.",
       "practical": "Bring public material or something you have permission to share. We’ll keep the discussion focused on the chosen question.",
-      "status": "Adults 18+ / by arrangement"
+      "status": "Adults 18+ / by arrangement",
+      "reading_chapters": [
+        28,
+        55,
+        57
+      ]
     },
     {
       "slug": "community-wealth",
       "title": "Who owns the future?",
       "category": "workshop",
-      "short": "What would a fair go look like in the place you call home?",
+      "short": "Dig into how productive ownership could give communities more freedom to shape their future.",
       "paragraphs": [
-        "Choose a local business, a useful service or a piece of shared equipment. Let’s explore who does the work, who owns it and where the benefits go.",
-        "My community ownership and Braided Economy proposals offer possibilities to discuss. Your experience of earning, caring, volunteering or running something can make the conversation much richer."
+        "The Missing Middle, Mutual Futures and proposed community wealth arrangements explore related questions: who owns productive capability, how people participate and what stays useful across generations.",
+        "Bring your interest in enterprise, finance, cooperative structures or local development. We can work through a model, examine assumptions and identify what a real proposal would need."
       ],
       "activities": [
-        "Choose a familiar example",
-        "Follow the work, costs and benefits",
-        "Sketch a fairer possibility"
+        "Choose a model or local question",
+        "Work through its ownership and resource assumptions",
+        "Identify practical research or development work"
       ],
       "topics": [
         "Mutual Futures",
@@ -259,23 +304,28 @@
         "Braided Economy",
         "Community wealth"
       ],
-      "audience": "Adults aged 18 and over interested in local life, useful work and shared opportunity.",
+      "audience": "Adults aged 18 and over who are already interested in this part of the work and want to explore or contribute. You don’t need a university affiliation.",
       "practical": "We’ll use illustrative examples to explore ideas, with any business or financial decisions handled separately.",
-      "status": "Adults 18+ / by arrangement"
+      "status": "Adults 18+ / by arrangement",
+      "reading_chapters": [
+        14,
+        16,
+        17
+      ]
     },
     {
       "slug": "creative-lab",
       "title": "Make the idea visible",
       "category": "music-film",
-      "short": "Got an idea that needs to get out of your head? Let’s give it a shape.",
+      "short": "Give part of the grand narrative a form people can see, hear, play or use.",
       "paragraphs": [
-        "A sketch, a scene, a song, a storyboard or a tiny prototype. Choose a form that helps someone else see what you mean.",
-        "I’ll bring my creative tools and project experience; you bring the spark. We can connect this with the Film Club I’m developing within Sandy Sports."
+        "Bring the system, possibility or story you want to develop. We can sketch a scene, shape a song, explore an interface or map a small prototype.",
+        "The Build and Screen lanes let practical investigation and creative worldbuilding inform one another. Let’s agree a useful next piece and how we might develop it, including credit and ownership."
       ],
       "activities": [
-        "Choose an idea",
-        "Make a rough first version",
-        "Share it and see what it opens up"
+        "Choose a connection worth expressing",
+        "Develop a sketch, scene or prototype outline",
+        "Agree the next work and how contributions are recognised"
       ],
       "topics": [
         "Film",
@@ -284,24 +334,29 @@
         "Science communication",
         "Infinity Engines"
       ],
-      "audience": "Adults aged 18 and over, including complete beginners and experienced creatives.",
+      "audience": "Adults aged 18 and over who are already interested in this part of the work and want to explore or contribute. You don’t need a university affiliation.",
       "practical": "We’ll agree tools, materials and what you can take away. Ask about a longer production session if you want to go further.",
       "status": "Adults 18+ / by arrangement",
-      "club_link": true
+      "club_link": true,
+      "reading_chapters": [
+        33,
+        34,
+        36
+      ]
     },
     {
       "slug": "play-and-belong",
-      "title": "Play first, ideas later",
+      "title": "Play, belonging and community capability",
       "category": "stay",
-      "short": "A bit of beach play, a laugh and some good company.",
+      "short": "Explore how sport and recreation can become part of a community people want to help build.",
       "paragraphs": [
-        "Come for the game, the company or both. We can shape a social session around an activity and pace that suit your group.",
-        "I’m starting Sandy Sports Club to make more room for this kind of community life. We could add a little storytelling, filming or a conversation afterwards."
+        "Sandy Sports connects enjoyment with the people, skills and organisation that keep a community active. Bring an interest in club building, event design, participation or the systems behind it.",
+        "A suitable social game can be part of the session. We can use it to explore the experience we want to create and the practical work needed to support it. Sandy Sports remains a proposed club."
       ],
       "activities": [
-        "Choose a suitable beach activity",
-        "Enjoy a social game",
-        "Stay for a chat or a creative follow-up"
+        "Explore the proposed club and its systems",
+        "Try an agreed activity where useful",
+        "Develop a contribution to participation or organisation"
       ],
       "topics": [
         "Sandy Sports",
@@ -309,48 +364,59 @@
         "Belonging",
         "Event design"
       ],
-      "audience": "Adults aged 18 and over who would enjoy a social sporting afternoon.",
+      "audience": "Adults aged 18 and over who are already interested in this part of the work and want to explore or contribute. You don’t need a university affiliation.",
       "practical": "Tell me your group size and preferred pace. We’ll confirm equipment, conditions and a suitable place. Sandy Sports is a proposed club.",
       "status": "Adults 18+ / by arrangement",
-      "club_link": true
+      "club_link": true,
+      "reading_chapters": [
+        17,
+        18,
+        19
+      ]
     },
     {
       "slug": "screen-and-discuss",
       "title": "A screen, a story, a conversation",
       "category": "music-film",
-      "short": "Watch something together. See where the conversation goes.",
+      "short": "Explore the films and imagined worlds that carry the grand narrative into shared experience.",
       "paragraphs": [
-        "A short film, a song video or a glimpse of a bigger project can give us plenty to talk about. We might explore the island, an imagined future or a story of your choosing.",
-        "The Film Club I’m developing within Sandy Sports is about making films as well as watching them. Bring a viewing idea, a story to tell or an interest in helping make the next one."
+        "The Screen lane gives the larger possibilities characters, stories and worlds. Let’s explore a film idea, selected material or a worldbuilding question connected with the work.",
+        "The developing Film Club includes making as well as watching. Bring your interest in writing, performance, production, music or visual worlds, and let’s find a creative piece to pursue."
       ],
       "activities": [
-        "Choose a film or visual story",
-        "Watch and talk together",
-        "Try a creative response if you fancy it"
+        "Explore a film idea or selected material",
+        "Connect the story with the wider work",
+        "Develop a scene, concept or production next step"
       ],
       "topics": [
         "Film",
         "Grain by Grain",
         "Research communication"
       ],
-      "audience": "Film lovers, storytellers and curious adults aged 18 and over.",
+      "audience": "Adults aged 18 and over who are already interested in this part of the work and want to explore or contribute. You don’t need a university affiliation.",
       "practical": "We’ll confirm screening rights, venue and equipment. The modular LED screen kit is a fundraising goal.",
       "status": "Adults 18+ / by arrangement",
-      "club_link": true
+      "club_link": true,
+      "reading_chapters": [
+        33,
+        35,
+        36,
+        37
+      ]
     },
     {
       "slug": "game-design",
       "title": "Play with the possibilities",
       "category": "workshop",
-      "short": "What happens if we change the rules?",
+      "short": "Make the wider adventure something people can explore through play.",
       "paragraphs": [
-        "Take a shared resource, a local problem or an imagined world and turn it into a little game. Decide what people can do, try it out and see what surprises you.",
-        "A paper prototype is a perfectly good place to start. I’ll bring ideas from my simulations and creative projects; your group brings the play-testing."
+        "The manuscript connects game design with scientific environments, civic simulations, escape rooms and creative worlds. Let’s take one of those connections seriously as a design possibility.",
+        "Bring a mechanic, story or system you want to explore. We can sketch the experience, test a small interaction and consider how enjoyment and investigation might develop together."
       ],
       "activities": [
-        "Pick a situation",
-        "Invent a few choices and rules",
-        "Play, laugh and adjust"
+        "Choose a world or system to explore",
+        "Sketch rules and a playable interaction",
+        "Identify a prototype and playtesting next step"
       ],
       "topics": [
         "Game design",
@@ -358,70 +424,85 @@
         "Escape-room concepts",
         "Virtual Solar Swarm"
       ],
-      "audience": "Playful adults aged 18 and over, with or without design experience.",
+      "audience": "Adults aged 18 and over who are already interested in this part of the work and want to explore or contribute. You don’t need a university affiliation.",
       "practical": "We’ll agree simple materials or digital tools. This is a game-making session.",
-      "status": "Adults 18+ / by arrangement"
+      "status": "Adults 18+ / by arrangement",
+      "reading_chapters": [
+        30,
+        33,
+        36
+      ]
     },
     {
       "slug": "faculty-away-day",
-      "title": "A day beyond the usual",
+      "title": "A day to connect the work",
       "category": "stay",
-      "short": "Step outside the usual routine. Bring your people and a fresh question.",
+      "short": "Bring people already interested in the vision together for a focused day with Luke.",
       "paragraphs": [
-        "Friends, colleagues, a community group or people from different fields: a day away can make space for conversations you rarely get around to.",
-        "We can combine an outing, a practical session and time to talk. Bring a shared interest or let the mix of people suggest the direction."
+        "If your group has found a connection with the work, give it a day of its own. We can combine an overview of the architecture with a working session on the systems that matter to you.",
+        "Bring your different skills, perspectives and current work. Let’s leave with a clearer shared understanding and an agreed next step for any collaboration we choose."
       ],
       "activities": [
-        "Bring your shared interests",
-        "Mix an activity with conversation",
-        "Take home a useful idea or connection"
+        "Share your group’s existing interests beforehand",
+        "Explore the architecture and a focused topic",
+        "Agree a useful next step together"
       ],
       "topics": [
         "Academic collaboration",
         "Interdisciplinary research",
         "Community capability"
       ],
-      "audience": "Adult friends, work teams, community groups and university groups, aged 18 and over.",
+      "audience": "Adults aged 18 and over who are already interested in this part of the work and want to explore or contribute. You don’t need a university affiliation.",
       "practical": "We’ll agree timing, venue, access, food and costs around your group.",
       "status": "Adults 18+ / by arrangement",
-      "club_link": true
+      "club_link": true,
+      "reading_chapters": [
+        54,
+        55,
+        58
+      ]
     },
     {
       "slug": "research-clinic",
       "title": "Ideas worth following",
       "category": "stay",
-      "short": "Got things you’d like to investigate? Let’s find some useful ways to get started.",
+      "short": "Turn an interest in the systems into a worthwhile line of investigation.",
       "paragraphs": [
-        "Problems, inventions, things that fascinate you. Bring what you’ve been thinking about and we’ll explore it together.",
-        "We can look for useful connections, sources and ways to get started. My project records offer plenty of starting points; your interests set the direction."
+        "Bring a question from the projects or a connection with your own work. We can examine what currently exists, what remains uncertain and which sources or methods could help.",
+        "Your conclusions remain your own. We can scope an investigation and discuss how a continuing relationship might work; formal research, supervision and resources need separate agreement."
       ],
       "activities": [
-        "Share your starting idea",
-        "Look for useful sources",
-        "Choose a manageable investigation"
+        "Locate the question in the existing work",
+        "Examine sources, unknowns and possible methods",
+        "Scope an investigation and any ongoing relationship"
       ],
       "topics": [
         "Research design",
         "Academic independence",
         "Source archives"
       ],
-      "audience": "Curious adults, makers, community investigators and researchers, aged 18 and over.",
+      "audience": "Adults aged 18 and over who are already interested in this part of the work and want to explore or contribute. You don’t need a university affiliation.",
       "practical": "A first exploration can lead to your own next steps. Formal research, supervision and access arrangements are agreed separately.",
-      "status": "Adults 18+ / by arrangement"
+      "status": "Adults 18+ / by arrangement",
+      "reading_chapters": [
+        28,
+        55,
+        56
+      ]
     },
     {
       "slug": "island-enquiry-retreat",
-      "title": "Make room for an island enquiry",
+      "title": "A few days with the work",
       "category": "stay",
-      "short": "A little more island time for the idea you keep putting off.",
+      "short": "Give a shared investigation or creative project enough time to get beyond the introduction.",
       "paragraphs": [
-        "Bring friends, collaborators or a small team and give yourselves space to think, make and enjoy the place. We can mix hosted sessions with time that is entirely yours.",
-        "A conversation, a walk, a creative afternoon and a shared meal might be enough. Let’s choose a pace that leaves room for both the people and the project."
+        "Come with a system you want to understand or a piece of work you want to develop. We can arrange a small sequence of conversations and working sessions around it.",
+        "Time between sessions gives us room to reflect, compare ideas and enjoy being here. We’ll agree the purpose, hosted hours, costs and any next work before you commit."
       ],
       "activities": [
-        "Choose what you would enjoy",
-        "Plan a few sessions and plenty of breathing room",
-        "Leave with something worth continuing"
+        "Agree a focus and useful outcome beforehand",
+        "Work through several sessions at a comfortable pace",
+        "Review what developed and choose the next step"
       ],
       "topics": [
         "Research",
@@ -429,33 +510,42 @@
         "Team learning",
         "Community capability"
       ],
-      "audience": "Adults aged 18 and over planning a small-group stay.",
+      "audience": "Adults aged 18 and over who are already interested in this part of the work and want to explore or contribute. You don’t need a university affiliation.",
       "practical": "Book accommodation with its provider. We’ll agree hosted activities, venue permissions, local support and costs before you commit.",
       "status": "Adults 18+ / by arrangement",
-      "club_link": true
+      "club_link": true,
+      "reading_chapters": [
+        33,
+        58,
+        59
+      ]
     },
     {
       "slug": "straddie-camp-out",
       "title": "Straddie camp-out",
       "category": "stay",
-      "short": "Bring your tent and a curious mind. Make a night of it on Straddie.",
+      "short": "Bring your tent and an interest in the work. Pick up the conversation again in the morning.",
       "paragraphs": [
-        "Settle into your booked campground, then meet me for an evening conversation. Bring an idea, a story or a question you would enjoy sharing.",
-        "We’ll meet again for a short morning session before you head off. There’s time between for your own meal, a quiet evening and the pleasure of being on the island."
+        "Book your own campsite, then join me for an agreed evening session around the systems or creative work that brought us together.",
+        "A morning conversation gives us a chance to return to what emerged and consider a useful next step. We’ll agree our hosted time, price and weather alternative before you book your travel."
       ],
       "activities": [
-        "Arrive and settle into your campsite",
-        "Meet for an evening conversation",
-        "Pick up the thread the next morning"
+        "Share your interests and agree the sessions",
+        "Meet for an evening with the work",
+        "Return to the thread the following morning"
       ],
       "topics": [
         "Small-group conversation",
         "Creative collaboration",
         "Project planning"
       ],
-      "audience": "Adults aged 18 and over who are comfortable arranging their own camping.",
+      "audience": "Adults aged 18 and over who are already interested in this part of the work and want to explore or contribute. You don’t need a university affiliation.",
       "practical": "Agree our sessions and a weather fallback with me first. Book your campsite and ferry, bring your own gear and food, and follow campground rules.",
-      "status": "Adults 18+ / by arrangement"
+      "status": "Adults 18+ / by arrangement",
+      "reading_chapters": [
+        58,
+        59
+      ]
     }
   ],
   "themes": [
@@ -983,34 +1073,29 @@
   "source": {
     "title": "A Fair Go in the Age of Superintelligence",
     "date": "December 2026",
-    "chapters": 52,
-    "words": 53557,
-    "note": "Content expanded from the attached discussion manuscript. Visitor activities are proposed formats developed from its invitation to meetings, events, workshops and project tours; no schedule or confirmed partnership is invented."
+    "chapters": 59,
+    "words": 59520,
+    "note": "Visitor invitations draw on the Linked 8 manuscript, especially chapters 33, 53, 58 and 59. Preserve the full reading edition. Meetings and working sessions are arranged around shared interests; venues, prices and partnerships require agreement.",
+    "filename": "aFGiTAoSI_University_Invitation_Narration_Linked_8.docx"
   },
   "visit_choices": [
     {
-      "id": "beach-play",
-      "title": "Beach play",
-      "short": "Beach volleyball, social games and a good laugh. Bring your mates or come meet a few.",
-      "art": "play-and-belong"
+      "id": "explore-connections",
+      "title": "Explore the connections",
+      "short": "You’ve found a thread in the work. Let’s follow it through Aura, ownership, science and the larger story, and discover where our interests meet.",
+      "art": "ideas-salon"
     },
     {
-      "id": "make-something",
-      "title": "Make something",
-      "short": "Turn that spark into a song, a film or something clever with AI. Let’s have a play.",
+      "id": "work-on-a-system",
+      "title": "Work on a system",
+      "short": "Choose a project you want to understand properly. We can examine its design, explore the prototype and work through what needs testing or developing.",
+      "art": "aura-workshop"
+    },
+    {
+      "id": "create-together",
+      "title": "Create the next piece",
+      "short": "A prototype, an investigation, a scene, a song or a shared plan. Bring your skills and imagination. Let’s find something worthwhile to develop together.",
       "art": "creative-lab"
-    },
-    {
-      "id": "films-and-music",
-      "title": "Films & music",
-      "short": "A story on screen, a few favourite songs and good company. Make an evening of it.",
-      "art": "screen-and-discuss"
-    },
-    {
-      "id": "walk-and-talk",
-      "title": "Walk & talk",
-      "short": "Stretch your legs and your imagination. Island life, big ideas or whatever’s on your mind.",
-      "art": "ferry-gateway"
     }
   ]
 }
