@@ -1,1 +1,65 @@
-(()=>{'use strict';const q=(s,r=document)=>r.querySelector(s);const qa=(s,r=document)=>[...r.querySelectorAll(s)];const toggle=q('.menu-toggle'),nav=q('.navlinks');if(toggle&&nav){toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open)});document.addEventListener('keydown',e=>{if(e.key==='Escape'){toggle.setAttribute('aria-expanded','false');nav.classList.remove('open')}})}const search=q('[data-search]'),category=q('[data-category]'),items=qa('[data-filter-item]');function filter(){const term=(search?.value||'').trim().toLowerCase(),cat=category?.value||'all';let count=0;items.forEach(el=>{const show=(!term||el.dataset.search.toLowerCase().includes(term))&&(cat==='all'||el.dataset.category===cat);el.hidden=!show;if(show)count++});const output=q('[data-result-count]');if(output)output.textContent=count+' '+(count===1?'result':'results');const empty=q('[data-empty]');if(empty)empty.hidden=count>0}if(search)search.addEventListener('input',filter);if(category){const selected=new URLSearchParams(location.search).get('category');if(selected&&[...category.options].some(o=>o.value===selected))category.value=selected;category.addEventListener('change',filter)}if(items.length)filter();let plan=[];try{plan=JSON.parse(sessionStorage.getItem('straddie-plan')||'[]')}catch{}if(!Array.isArray(plan))plan=[];plan=plan.filter(x=>typeof x==='string').slice(0,18);function notify(message){let t=q('.toast');if(!t){t=document.createElement('div');t.className='toast';t.setAttribute('role','status');document.body.append(t)}t.textContent=message;clearTimeout(notify.timer);notify.timer=setTimeout(()=>t.remove(),3500)}function renderPlan(){qa('[data-plan-count]').forEach(el=>el.textContent=plan.length?String(plan.length):'');qa('[data-add-plan]').forEach(b=>{const added=plan.includes(b.dataset.addPlan);b.textContent=added?'Added to your plan':'Add to my plan';b.setAttribute('aria-pressed',String(added))});const list=q('[data-plan-list]');if(list){list.replaceChildren();plan.forEach(title=>{const li=document.createElement('li'),span=document.createElement('span'),button=document.createElement('button');span.textContent=title;button.type='button';button.className='remove';button.textContent='Remove';button.setAttribute('aria-label','Remove '+title);button.addEventListener('click',()=>{plan=plan.filter(x=>x!==title);savePlan()});li.append(span,button);list.append(li)});const empty=q('[data-plan-empty]');if(empty)empty.hidden=plan.length>0}const summary=q('[data-plan-summary]');if(summary)summary.value=plan.join(', ')}function savePlan(){try{sessionStorage.setItem('straddie-plan',JSON.stringify(plan))}catch{}renderPlan()}qa('[data-add-plan]').forEach(b=>b.addEventListener('click',()=>{const title=b.dataset.addPlan;if(!plan.includes(title)){plan.push(title);savePlan();notify('Added. Continue exploring or open Enquire to plan your visit.')}else{location.href='enquire.html'}}));renderPlan();const enquiry=q('[data-enquiry-builder]');if(enquiry){const params=new URLSearchParams(location.search);if(!plan.length&&!params.has('experience'))q('[name=kind]',enquiry).value='University or research conversation';if(params.get('experience')){const value=params.get('experience');if(!plan.includes(value)){plan.push(value);savePlan()}}enquiry.addEventListener('submit',e=>{e.preventDefault();if(!enquiry.reportValidity())return;const data=new FormData(enquiry);const lines=['Meet Me on Straddie / university invitation enquiry','', 'Enquiry type: '+data.get('kind'),'Preferred date or timing: '+(data.get('dates')||'Flexible'),'Group: '+(data.get('group')||'To discuss'),'Interests: '+([plan.join('; '),data.get('interests')].filter(Boolean).join('; ')||'To discuss'),'Venue / accommodation: '+(data.get('venue')||'To discuss'),'Access / participation preferences: '+(data.get('access')||'To discuss'),'',String(data.get('message')||''),'','I understand this is an enquiry and dates, price, venue and inclusions need to be agreed.'];const message=lines.join('\n');const url=new URL('https://strangebuttrue.xyz/contact.html');url.searchParams.set('topic',/University|invitation/.test(String(data.get('kind')))?'University invitation and collaboration':'Meet Me on Straddie');url.searchParams.set('message',message);const review=q('[data-brief-review]'),text=q('[data-brief-text]'),link=q('[data-open-contact]');text.value=message;link.href=url.toString();review.hidden=false;review.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});q('[data-copy-brief]').onclick=async()=>{try{await navigator.clipboard.writeText(message);notify('Brief copied. Open the Strange but True enquiry form to send it.')}catch{text.focus();text.select();notify('Select and copy your brief, then open the enquiry form.')}}})}qa('[data-print]').forEach(b=>b.addEventListener('click',()=>window.print()));const topButton=q('.back-to-top');if(topButton){const showTop=()=>{topButton.hidden=window.scrollY<480};window.addEventListener('scroll',showTop,{passive:true});showTop();topButton.addEventListener('click',()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}))}})();
+(()=>{'use strict';const q=(s,r=document)=>r.querySelector(s);const qa=(s,r=document)=>[...r.querySelectorAll(s)];const toggle=q('.menu-toggle'),nav=q('.navlinks');if(toggle&&nav){toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open)});document.addEventListener('keydown',e=>{if(e.key==='Escape'){toggle.setAttribute('aria-expanded','false');nav.classList.remove('open')}})}const search=q('[data-search]'),category=q('[data-category]'),items=qa('[data-filter-item]');function filter(){const term=(search?.value||'').trim().toLowerCase(),cat=category?.value||'all';let count=0;items.forEach(el=>{const show=(!term||el.dataset.search.toLowerCase().includes(term))&&(cat==='all'||el.dataset.category===cat);el.hidden=!show;if(show)count++});const output=q('[data-result-count]');if(output)output.textContent=count+' '+(count===1?'result':'results');const empty=q('[data-empty]');if(empty)empty.hidden=count>0}if(search)search.addEventListener('input',filter);if(category){const selected=new URLSearchParams(location.search).get('category');if(selected&&[...category.options].some(o=>o.value===selected))category.value=selected;category.addEventListener('change',filter)}if(items.length)filter();let plan=[];try{plan=JSON.parse(sessionStorage.getItem('straddie-plan')||'[]')}catch{}if(!Array.isArray(plan))plan=[];plan=plan.filter(x=>typeof x==='string'&&x.length<=160).slice(0,40).map(x=>({'One good question':'Got questions? Shoot them through.','A day beyond the faculty walls':'A day beyond the usual','The research-question clinic':'Ideas worth following'}[x]||x));function notify(message){let t=q('.toast');if(!t){t=document.createElement('div');t.className='toast';t.setAttribute('role','status');document.body.append(t)}t.textContent=message;clearTimeout(notify.timer);notify.timer=setTimeout(()=>t.remove(),3500)}function renderPlan(){qa('[data-plan-count]').forEach(el=>el.textContent=plan.length?String(plan.length):'');qa('[data-add-plan]').forEach(b=>{const added=plan.includes(b.dataset.addPlan);b.textContent=added?'Picked ✓':'Pick this';b.setAttribute('aria-pressed',String(added))});const list=q('[data-plan-list]');if(list){list.replaceChildren();plan.forEach(title=>{const li=document.createElement('li'),span=document.createElement('span'),button=document.createElement('button');span.textContent=title;button.type='button';button.className='remove';button.textContent='Remove';button.setAttribute('aria-label','Remove '+title);button.addEventListener('click',()=>{plan=plan.filter(x=>x!==title);savePlan()});li.append(span,button);list.append(li)});const empty=q('[data-plan-empty]');if(empty)empty.hidden=plan.length>0}const selected=q('[data-selected-ideas]');if(selected)selected.hidden=plan.length===0;const summary=q('[data-plan-summary]');if(summary)summary.value=plan.join(', ')}function savePlan(){try{sessionStorage.setItem('straddie-plan',JSON.stringify(plan))}catch{}renderPlan()}qa('[data-add-plan]').forEach(b=>b.addEventListener('click',()=>{const title=b.dataset.addPlan;if(!plan.includes(title)){plan.push(title);savePlan();notify('Picked. Add more ideas or request a date when you’re ready.')}else{location.href='enquire.html'}}));renderPlan();qa('[data-clear-plan]').forEach(button => button.addEventListener('click', () => {
+  plan = [];
+  try { sessionStorage.removeItem('straddie-plan'); } catch {}
+  renderPlan();
+  const status = q('[data-clear-status]');
+  if (status) status.textContent = 'Your saved ideas have been cleared from this browser.';
+  else notify('Your list is clear.');
+}));
+const booking = q('[data-booking-form]');
+if (booking) {
+  const params = new URLSearchParams(location.search);
+  const experience = params.get('experience');
+  if (experience && experience.length <= 160 && !plan.includes(experience) && plan.length < 40) {
+    plan.push(experience); savePlan();
+  }
+  if (params.get('intent') === 'question') q('[name=intent][value=question]', booking).checked = true;
+  let reference, sending = false;
+  window.addEventListener('pageshow', () => { sending = false; const send = q('[data-send-request]'); if (send) { send.disabled = false; send.textContent = 'Send request →'; } });
+  booking.addEventListener('submit', event => {
+    event.preventDefault();
+    if (sending || !booking.reportValidity()) return;
+    const data = new FormData(booking), error = q('[data-booking-error]');
+    if (data.get('website')) return;
+    if (!reference) {
+      const parts = Object.fromEntries(new Intl.DateTimeFormat('en', {
+        timeZone: 'Australia/Brisbane', year: 'numeric', month: '2-digit', day: '2-digit'
+      }).formatToParts(new Date()).map(part => [part.type, part.value]));
+      const suffix = [...crypto.getRandomValues(new Uint8Array(3))]
+        .map(value => value.toString(16).padStart(2, '0')).join('').toUpperCase();
+      reference = 'MM-' + parts.year + parts.month + parts.day + '-' + suffix;
+    }
+    const message = [
+      'Meet Me on Straddie / ' + (data.get('intent') === 'question' ? 'Questions and ideas' : 'Booking request'),
+      'Reference: ' + reference,
+      'Preferred date: ' + (data.get('dates') || 'Flexible / to discuss'),
+      'Adults: ' + (data.get('group') || 'To discuss'),
+      'Picked ideas: ' + (plan.join('; ') || 'Help me choose'),
+      'Stay plans: ' + (data.get('venue') || 'Not specified'),
+      'Comfort / access preferences: ' + (data.get('access') || 'Not specified'),
+      'Adults 18+: confirmed', '', String(data.get('message') || '')
+    ].join('\n');
+    if (message.length > 4000) {
+      error.textContent = 'Please shorten your message or picked list a little before sending.';
+      error.hidden = false; return;
+    }
+    error.hidden = true;
+    const submission = document.createElement('form');
+    submission.method = 'post'; submission.action = booking.action;
+    const fields = {
+      form_type: 'enquiry', name: data.get('name'), reply_to: data.get('reply_to'),
+      topic: 'Meet Me on Straddie', message, website: ''
+    };
+    Object.entries(fields).forEach(([name, value]) => {
+      const input = document.createElement('input');
+      input.type = 'hidden'; input.name = name; input.value = String(value || '');
+      submission.append(input);
+    });
+    submission.hidden = true; document.body.append(submission);
+    sending = true;
+    const send = q('[data-send-request]');
+    send.disabled = true; send.textContent = 'Sending…';
+    submission.submit();
+  });
+}
+qa('[data-print]').forEach(b=>b.addEventListener('click',()=>window.print()));const topButton=q('.back-to-top');if(topButton){const showTop=()=>{topButton.hidden=window.scrollY<480};window.addEventListener('scroll',showTop,{passive:true});showTop();topButton.addEventListener('click',()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}))}})();

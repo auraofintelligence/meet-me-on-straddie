@@ -1,15 +1,15 @@
 {
   "title": "A little play. A wider circle.",
-  "short": "Community clubs can give an island visit another dimension: a beach activity, a film conversation or a chance to understand how people make things happen together.",
+  "short": "A game, a film, a shared interest. There are plenty of ways to find your people on Straddie.",
   "clubs": [
     {
       "title": "Sandy Sports Club",
-      "tag": "Luke is starting this club",
+      "tag": "The club I’m starting",
       "sprite": "stay",
       "paragraphs": [
-        "Luke is developing Sandy Sports Club as a proposed club for beach activities, recreation and community connection on Minjerribah. Its developing Film Club belongs within Sandy Sports Club, bringing together opportunities to watch, make, share and learn about island films.",
-        "An agreed Meet Me on Straddie programme could pair suitable beach play with a conversation about recreation, belonging or community event design. A film discussion or screening could also be explored with the developing Film Club. Activities, equipment, facilitation, location, screening rights and club involvement would need to be agreed for the particular occasion.",
-        "Sandy's Film Club also proposes fundraising for a reconfigurable LED screen kit: smaller arrangements for workshops, medium arrangements for club events and larger outdoor cinema configurations. That equipment is a fundraising goal, with the actual setup for a gathering agreed separately."
+        "I’m starting Sandy Sports Club to bring people together through beach activities, recreation and creative life. Come with an interest in playing, helping or getting a new idea moving.",
+        "Its developing Film Club is about making films as much as watching them. We’re also working towards a modular LED screen kit through fundraising. Tell me which part sparks your interest.",
+        "Sandy Sports is a proposed club. We’ll agree the activities and equipment for your visit together."
       ],
       "url": "https://sandysportsclub.com/",
       "label": "Explore Sandy Sports Club",
@@ -26,12 +26,11 @@
     },
     {
       "title": "Point Lookout Fishing Club",
-      "tag": "Luke is the club secretary",
+      "tag": "I’m the club secretary",
       "sprite": "shared-table",
       "paragraphs": [
-        "Luke serves as secretary of Point Lookout Fishing Club. That role brings a practical connection with club administration, volunteering and the work behind community activities.",
-        "A suitable club or community gathering could open conversations about participation, office-holder responsibilities, local recreation or organising a group well. Any PLFC activity, introduction, venue use or club participation needs the club's agreement and its usual arrangements.",
-        "The linked PLFC clubhouse website is a developing preview for club review. Use a direct enquiry to discuss any current club arrangements rather than relying on the preview as an events booking service."
+        "I’m secretary of Point Lookout Fishing Club. If you enjoy fishing, volunteering or the community life around a local club, that could be a good place for our conversation to start.",
+        "Ask about a suitable introduction or club connection. Club participation and venue use are arranged with the club. Its linked clubhouse website is a developing preview."
       ],
       "url": "https://plfc-clubhouse.auraofintelligence.workers.dev/#home",
       "label": "Explore the PLFC website preview"
@@ -40,11 +39,11 @@
   "programmes": [
     {
       "title": "Beach play, then a story to tell",
-      "short": "Pair a suitable beach activity with a simple phone-filming or storyboard exercise. A conversation afterwards can connect teamwork, storytelling and the work of starting a community club.",
+      "short": "Enjoy a social game, then turn a moment from the afternoon into a photo, a short scene or a story.",
       "activities": [
-        "Agreed informal beach play at a suitable pace",
-        "A simple filming or storyboard activity with participants who choose to take part",
-        "A conversation about the developing Sandy Sports Club and Film Club"
+        "Choose a suitable beach activity",
+        "Try a little filming or storytelling",
+        "Share what you made"
       ],
       "links": [
         {
@@ -52,18 +51,18 @@
           "url": "experience-play-and-belong.html"
         },
         {
-          "label": "One good question",
+          "label": "Got questions? Shoot them through.",
           "url": "experience-one-good-question.html"
         }
       ]
     },
     {
-      "title": "A little play, a film and something to discuss",
-      "short": "Pair a suitable daytime activity with a Film Club conversation or a separately agreed screening. The group might explore creativity, the island, scientific storytelling or a question raised by the film.",
+      "title": "Play, watch, make",
+      "short": "Mix a daytime activity with a film conversation. You might leave with the beginnings of your own story.",
       "activities": [
-        "A suitable daytime activity",
-        "A break or independently arranged meal",
-        "A film conversation, or a screening with the required venue, rights and equipment arrangements"
+        "Enjoy an activity together",
+        "Watch or discuss a film",
+        "Sketch something you would like to make"
       ],
       "links": [
         {
@@ -77,16 +76,16 @@
       ]
     },
     {
-      "title": "People who make a community happen",
-      "short": "Combine a hosted conversation with an agreed introduction to club life, volunteering or the systems behind a community activity. University and alumni groups could bring questions about governance, learning, participation or local work.",
+      "title": "The people who make a place",
+      "short": "Interested in how community life happens? Let’s talk about clubs, useful work and the things people make possible together.",
       "activities": [
-        "A question-led discussion with Luke",
-        "A possible club introduction where the club agrees",
-        "A reflection on roles, skills and useful next steps"
+        "Share your interests",
+        "Explore an agreed club connection",
+        "Find a way you might like to contribute"
       ],
       "links": [
         {
-          "label": "A day beyond the faculty walls",
+          "label": "A day beyond the usual",
           "url": "experience-faculty-away-day.html"
         },
         {
@@ -96,7 +95,7 @@
       ]
     }
   ],
-  "arrangements": "These are possible programme shapes, with no fixed dates or prices. Club participation, venues, equipment and any screening are confirmed separately. Guests can enjoy a conversation without joining a club. Membership, volunteering, training or access to a club activity follows that club's own arrangements.",
+  "arrangements": "Meet Me on Straddie visits are for adults aged 18 and over. Tell me what interests you; we’ll agree the programme, costs and any club involvement before you book.",
   "source_notes": {
     "research_file": "../clubs-content.json",
     "primary_sources": [

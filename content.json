@@ -1,31 +1,20 @@
 {
-  "audience": {
-    "primary": "The university community: prospective and current students, graduates, teachers, lecturers, researchers, professors, heads of schools, deans and alumni.",
-    "also_welcome": "Creative practitioners, experienced tradespeople, community organisations, local enterprises, lifelong learners and curious visitors with their own questions.",
-    "principle": "No academic title, political affiliation or agreement with the whole philosophy is required to enjoy an appropriate gathering."
-  },
-  "positioning": {
-    "name": "Meet Me on Straddie",
-    "parent": "Strange but True",
-    "hero": "An island. A good question. A world of possibilities.",
-    "intro": "Meet Luke on Minjerribah, North Stradbroke Island, for hosted conversations, project outings, creative gatherings and workshops shaped around your interests. Bring your curiosity; we’ll work out the kind of occasion that suits your group.",
-    "business": "A tourism and events thread of Luke’s Strange but True sole-trader business.",
-    "booking": "Enquire to shape an occasion. Dates, availability, scope and prices are agreed directly before a booking is confirmed."
-  },
+  "audience": "Adults aged 18 and over: locals, visitors, friends, curious individuals and groups from every walk of life.",
+  "positioning": "A personal invitation from Luke to enjoy Minjerribah, share ideas and make worthwhile connections through Joyful Responsible Abundance.",
   "experiences": [
     {
       "slug": "one-good-question",
-      "title": "One good question",
+      "title": "Got questions? Shoot them through.",
       "category": "conversation",
-      "short": "Bring the question that keeps following you around. Make some space to explore it together.",
+      "short": "Bring your questions, your ideas and whatever’s been on your mind. Let’s have a proper yarn.",
       "paragraphs": [
-        "An unhurried conversation can be a useful beginning when an idea crosses more than one field. You might be choosing a course, wrestling with an AI question, considering a community project or wondering how a creative interest connects with the rest of your life. Start with the thing you actually care about.",
-        "Luke can introduce relevant examples from the public projects and explain how they developed. You bring your own experience, doubts and possible directions. The aim is to leave with a clearer question and some useful paths to follow, whether or not those paths remain connected with the wider work."
+        "Life, AI, music, a wild possibility or something you’re trying to work out. Send it through. I’d like to hear what interests you.",
+        "We can swap stories, explore your ideas and follow the conversation wherever it gets interesting. Come on your own, bring a friend or gather your people."
       ],
       "activities": [
-        "Agree one starting question",
-        "Explore related examples and sources",
-        "Sketch possible next steps"
+        "Send your questions and interests",
+        "Meet, talk and see where it takes us",
+        "Take away useful ideas and connections"
       ],
       "topics": [
         "Personal intelligence",
@@ -33,95 +22,93 @@
         "Creative practice",
         "A fair go"
       ],
-      "audience": "Individuals, Prospective students, Graduates, Lifelong learners.",
-      "practical": "An informal conversation by arrangement. Choose a suitable public meeting place or agreed venue; refreshments and other inclusions are confirmed in the quote.",
-      "status": "Suggested format ,  enquire to shape an occasion"
+      "audience": "Anyone aged 18 or over with a question, an idea or a curious streak.",
+      "practical": "Message me with what you’re curious about. We’ll choose a comfortable place, time and price together.",
+      "status": "Adults 18+ / by arrangement"
     },
     {
       "slug": "ideas-salon",
       "title": "Strange but True ideas salon",
       "category": "conversation",
-      "short": "A hosted exchange for people who enjoy a big question and a view beyond their usual subject.",
+      "short": "Good company, lively ideas and room for a different view.",
       "paragraphs": [
-        "A salon gives a small group room to compare perspectives without needing to arrive at a single agreed answer. Choose a theme such as a fair go in the age of AI, time and ownership, the future of learning or what makes a community worth belonging to. A short introduction opens the conversation; the people in the room give it direction.",
-        "The source manuscript invites criticism and independent judgement. That spirit matters here. A scientist, a musician, a tradesperson and a student may notice quite different things in the same proposal. We can keep those differences visible and ask what would help us understand them better."
+        "What makes a good life? Who gets to shape the future? What could we make better together? Bring your interests and pull up a chair.",
+        "I’ll open the conversation, then we’ll see what everyone brings. Your everyday experience belongs at the table alongside anyone’s specialist knowledge."
       ],
       "activities": [
-        "Choose a shared theme",
-        "Use a project or creative work as a conversation starter",
-        "Compare perspectives and unanswered questions"
+        "Bring your interests and questions",
+        "Swap stories and perspectives",
+        "Find a possibility worth exploring"
       ],
       "topics": [
         "Joyful Responsible Abundance",
         "Human values",
         "AI and society"
       ],
-      "audience": "Student societies, Alumni groups, Mixed-interest groups.",
-      "practical": "Public or private format, venue and group size by agreement. Participation does not imply membership or endorsement of a political or other proposed organisation.",
-      "status": "Suggested format ,  enquire to shape an occasion"
+      "audience": "Curious adults, friends, locals and visiting groups, aged 18 and over.",
+      "practical": "Choose a small private gathering or discuss an open conversation. Venue and group size are agreed together.",
+      "status": "Adults 18+ / by arrangement"
     },
     {
       "slug": "shared-table",
       "title": "A shared table, a wider conversation",
       "category": "shared-table",
-      "short": "Make a meal the meeting place for ideas, stories and new connections.",
+      "short": "A meal, a few stories and a chance to get to know each other.",
       "paragraphs": [
-        "Food is an easy way into a complex conversation. An agreed meal can bring together people who would rarely meet in the same lecture, office or committee room. It can also be enjoyed simply as a meal, with room for the conversation to wander.",
-        "The proposed Shared Table work links gardens, kitchens, surplus produce, recipes and the relationships that make useful local cooperation possible. A hosted gathering can explore those ideas through a chosen topic: food resilience, community knowledge, time, belonging or the skills we would like to share. Any catering or food preparation is arranged for the particular occasion."
+        "Some of the best conversations happen between mouthfuls. Bring your people, or help shape a gathering where new people can meet.",
+        "We can talk food, gardens, community or whatever gets the table going. My proposed Straddie Shared Table project offers a starting point for sharing skills and making better use of what we have."
       ],
       "activities": [
-        "Choose the style of gathering",
-        "Agree food and dietary arrangements",
-        "Use optional discussion prompts",
-        "Leave space for ordinary conversation"
+        "Share a meal",
+        "Swap a story, recipe or useful skill",
+        "Explore an idea for your own community"
       ],
       "topics": [
         "Food systems",
         "Shared Table",
         "Community relationships"
       ],
-      "audience": "Research groups, Alumni, Visiting friends, Community organisations.",
-      "practical": "Food, venue permission, dietary requirements, preparation and cleaning responsibilities must be agreed. No catering provider or functioning Shared Table network is implied.",
-      "status": "Suggested format ,  enquire to shape an occasion",
+      "audience": "Adults aged 18 and over who enjoy food and company.",
+      "practical": "We’ll agree the venue, food arrangements, dietary needs and cleanup. Tell me what would make you comfortable.",
+      "status": "Adults 18+ / by arrangement",
       "club_link": true
     },
     {
       "slug": "sunset-salon",
       "title": "Sunset, songs and possibilities",
       "category": "music-film",
-      "short": "An easy-going listening and conversation format shaped around place, music and the questions the day leaves behind.",
+      "short": "Let a song start the conversation. Leave a little room for the sunset.",
       "paragraphs": [
-        "Luke’s music carries stories about Minjerribah, care, travel, personal identity and imagined futures. A small listening session can open those themes without requiring everyone to read a long document beforehand. A favourite track may give one person a research question and another a memory of their own.",
-        "This format can be quiet and reflective or more social, depending on the group and the setting. Discuss how music changes the way an idea is encountered, compare versions of a song or simply enjoy an agreed selection together. A live performance or DJ element would be a separate agreed inclusion."
+        "My music wanders through island life, love, care, travel and possible futures. We can listen together and see which stories it brings out.",
+        "Come for a reflective hour or a more social gathering. Your own memories and musical interests are welcome too."
       ],
       "activities": [
-        "Choose a musical thread",
-        "Listen to selected i C. infinity songs",
-        "Discuss place, memory and possible futures"
+        "Listen to a few songs",
+        "Share the stories they bring up",
+        "Enjoy some unhurried company"
       ],
       "topics": [
         "Music",
         "Personal history",
         "Creative communication"
       ],
-      "audience": "Creative practitioners, Student groups, Visitors, Alumni.",
-      "practical": "Weather, sunset timing, sound restrictions and venue permission shape the plan. Amplified music, food and live performance are only included when specifically agreed.",
-      "status": "Suggested format ,  enquire to shape an occasion"
+      "audience": "Music lovers and curious listeners aged 18 and over.",
+      "practical": "We’ll choose the setting and sound setup together. Ask about a DJ or live element if that interests you.",
+      "status": "Adults 18+ / by arrangement"
     },
     {
       "slug": "ferry-gateway",
       "title": "The ferry gateway, reimagined",
       "category": "projects",
-      "short": "Use the island’s arrival point to explore transport, design and the choices that shape a place.",
+      "short": "Arrive on the island, then have a fresh look at the way we arrive.",
       "paragraphs": [
-        "The ferry gateway brings infrastructure into everyday view: how people arrive, wait, transfer, park, move freight and find their way. A public-place outing can use that familiar setting to introduce Luke’s independent alternative business-case enquiry and the linked Ferry Terminal Open Data Lab.",
-        "Compare the existing experience with ideas shown in public models and illustrations. Ask what a useful change would need to establish about access, ecology, cost, cultural priorities, operations and long-term benefit. This is a discussion of proposals and observations from suitable public locations; the proposed tunnels and connected facilities are not built attractions."
+        "A ferry terminal holds plenty of everyday design questions: waiting, parking, getting around and finding your way. Let’s look at what works and what could work better.",
+        "I’ll share my ferry gateway proposals and public models. You can bring a traveller’s eye, local experience or a completely different idea."
       ],
       "activities": [
-        "Observe an agreed public area",
-        "Explore source photographs and models",
-        "Compare questions about access and transport",
-        "Identify evidence a design would need"
+        "Look at the gateway from public areas",
+        "Explore the proposed designs",
+        "Suggest a change that would help people"
       ],
       "topics": [
         "Grain by Grain",
@@ -129,23 +116,23 @@
         "Transport",
         "Built environment"
       ],
-      "audience": "Engineering and design groups, Policy students, Researchers, Curious visitors.",
-      "practical": "Route, mobility requirements, weather and suitable public access are agreed in advance. No access to restricted transport operations or endorsement by ferry operators or government is implied.",
-      "status": "Suggested format ,  enquire to shape an occasion"
+      "audience": "Locals, visitors and design-minded adults aged 18 and over.",
+      "practical": "We’ll agree an accessible public route or use an indoor presentation. The designs are proposals.",
+      "status": "Adults 18+ / by arrangement"
     },
     {
       "slug": "place-and-model",
       "title": "A place and its digital twin",
       "category": "projects",
-      "short": "Take a closer look at what a model can show, what it misses and whose knowledge belongs in it.",
+      "short": "Look at a place, then look again through its digital twin.",
       "paragraphs": [
-        "A digital twin begins with a real place and a limited set of observations. An agreed walk, accessible outing or indoor session can explore how photographs, measurements, maps, memories and proposals become a representation. The interesting questions include what was selected, what remains uncertain and who has authority over the information.",
-        "Participants can compare a view of a place with selected public project material and discuss how a model might help explain an issue. Optional photography or mapping would have a defined purpose and permission arrangements. A useful outcome might be a list of better questions rather than a polished 3D model."
+        "A map or model can help us notice something new. It can also leave plenty out. Bring your eye for detail and let’s compare a real place with its representation.",
+        "We can explore photographs, public models and the local knowledge that gives a place meaning. A simple observation might become a useful design question."
       ],
       "activities": [
-        "Look at a place through several kinds of record",
-        "Distinguish observation and inference",
-        "Sketch a useful modelling question"
+        "Explore a place or public model",
+        "Notice what the model misses",
+        "Sketch a useful improvement"
       ],
       "topics": [
         "Digital twins",
@@ -153,48 +140,46 @@
         "Provenance",
         "Accessible design"
       ],
-      "audience": "Design students, Computing groups, Environmental researchers, Creative visitors.",
-      "practical": "No private property, cultural knowledge or identifiable people are recorded without appropriate permission. Equipment, route and any practical modelling work are agreed separately.",
-      "status": "Suggested format ,  enquire to shape an occasion"
+      "audience": "Curious adults, photographers, makers and local-history enthusiasts, aged 18 and over.",
+      "practical": "Choose a suitable outing or seated session. We’ll agree any photography and respect people’s privacy and permissions.",
+      "status": "Adults 18+ / by arrangement"
     },
     {
       "slug": "citizen-science",
       "title": "Small observations, bigger questions",
       "category": "projects",
-      "short": "Explore how an ordinary observation can become the beginning of a worthwhile enquiry.",
+      "short": "A little noticing can take you a long way.",
       "paragraphs": [
-        "An observation gains meaning through its place, time, method and circumstances. A coast-side discussion or agreed public-place outing can introduce the Sensorium idea through things that are easy to recognise: a changing shoreline, temperature, shade, water, a plant or the timing of an event.",
-        "Choose one question and consider what would need to be measured, what an instrument could actually establish and which other explanations might account for the result. This is an introduction to careful observation and source-linked thinking. Formal field research, collecting specimens and work requiring specialist expertise would need their own arrangements."
+        "A patch of shade, a changing shoreline, a plant or the movement of water. Pick something ordinary and give it a closer look.",
+        "We’ll turn that curiosity into a question: what could we observe, measure or compare? My Sensorium ideas offer a way into the conversation."
       ],
       "activities": [
-        "Choose an observable question",
-        "Describe a measurement and its limitations",
-        "Compare an observation with a model",
-        "Discuss how findings could return to a community"
+        "Choose something to observe",
+        "Compare possible explanations",
+        "Plan a small investigation"
       ],
       "topics": [
         "Web3 Sensorium",
         "Environmental observation",
         "Scientific method"
       ],
-      "audience": "Students, Teachers, Citizen-science groups, Lifelong learners.",
-      "practical": "Activity depends on route, conditions and permission. Wildlife observation is incidental, sightings cannot be guaranteed, and no collecting or research-station access is included by default.",
-      "status": "Suggested format ,  enquire to shape an occasion"
+      "audience": "Adults aged 18 and over who enjoy noticing how the world works.",
+      "practical": "We’ll choose a suitable public setting and leave wildlife and plants undisturbed. Specialist research needs its own arrangements.",
+      "status": "Adults 18+ / by arrangement"
     },
     {
       "slug": "aura-workshop",
       "title": "Your memories, your meaning",
       "category": "workshop",
-      "short": "A gentle introduction to personal knowledge, memory maps and the minimum viable self.",
+      "short": "A song, a photo, a turning point. What connects the pieces of your life?",
       "paragraphs": [
-        "Bring an example you are comfortable discussing, or work with a fictional one. A song, a photograph or a remembered turning point can reveal how moments connect across a life. Explore ways of ordering those connections by time, place, people and the questions that matter now.",
-        "Luke can show public examples from his own memory map, work history and spatial interfaces. The workshop asks what would make a personal intelligence environment useful to its owner, how they could correct it and what they would choose to keep private. It is an educational and creative activity, with no requirement to disclose intimate history."
+        "Bring something you are comfortable sharing, or use a fictional example. I’ll show how I connect memories, interests and questions in my Aura of Intelligence work.",
+        "Then we can try a small memory map of your own. You choose what matters and what stays private."
       ],
       "activities": [
-        "Explore public or fictional examples",
-        "Map a chosen memory or learning thread",
-        "Consider permissions and portability",
-        "Choose a useful next experiment"
+        "Choose a memory or interest",
+        "Map a few connections",
+        "Find a useful next step"
       ],
       "topics": [
         "Aura of Intelligence",
@@ -202,24 +187,23 @@
         "Memory",
         "Personal archives"
       ],
-      "audience": "Students, Educators, Designers, Alumni, Lifelong learners.",
-      "practical": "Participants choose what to bring and share. No clinical assessment, therapy, biometric collection or health treatment is part of this workshop.",
-      "status": "Suggested format ,  enquire to shape an occasion"
+      "audience": "Adults aged 18 and over interested in memory, creativity or personal technology.",
+      "practical": "Share only what you choose. This is a creative learning session; we’ll agree any tools beforehand.",
+      "status": "Adults 18+ / by arrangement"
     },
     {
       "slug": "ai-in-your-hands",
       "title": "AI in your own hands",
       "category": "workshop",
-      "short": "Move from impressive answers to questions about context, sources, tools and practical control.",
+      "short": "Bring an everyday task. Let’s see where AI can actually help.",
       "paragraphs": [
-        "AI becomes more useful when we understand the task, the information it can draw on and the way its answer will be checked. This session can use an agreed non-sensitive example to compare a generated explanation with its sources and examine what a personal or local system would need to do well.",
-        "The discussion connects personal devices with the proposed Missing Middle of community computing. There is room to explore compact models, retrieval, local operation, remote services, privacy, maintenance and the freedom to change providers. The workshop is shaped around the group’s existing knowledge and the tools available for the occasion."
+        "Planning something, learning a skill, making a picture or untangling an idea? We can try a useful task together and check what the tools produce.",
+        "I’ll connect the hands-on work with choices about your information, your devices and the proposed Missing Middle of community computing. Start at your own level."
       ],
       "activities": [
-        "Choose a practical non-sensitive task",
-        "Trace an answer back to sources",
-        "Explore personal and community computing options",
-        "Identify a useful next learning step"
+        "Pick an everyday task",
+        "Try a tool and check its answer",
+        "Choose something useful to practise"
       ],
       "topics": [
         "AI literacy",
@@ -227,24 +211,23 @@
         "Missing Middle",
         "Data control"
       ],
-      "audience": "Students, Educators, Small-business groups, Community organisations.",
-      "practical": "Demonstration software, devices and any account requirements are confirmed beforehand. Do not bring confidential workplace or personal records unless a suitable arrangement has been made.",
-      "status": "Suggested format ,  enquire to shape an occasion"
+      "audience": "Adults aged 18 and over, from first-time users to experienced tinkerers.",
+      "practical": "We’ll agree devices and software beforehand. Use an example you can comfortably share.",
+      "status": "Adults 18+ / by arrangement"
     },
     {
       "slug": "evidence-clinic",
       "title": "From a claim to a better question",
       "category": "workshop",
-      "short": "A practical session for separating observations, models, assumptions and stories.",
+      "short": "Found a fascinating claim? Bring it along and let’s have a closer look.",
       "paragraphs": [
-        "An attractive image and a confident paragraph can make a proposal feel more mature than it is. Choose a public example and explore what it actually establishes: an observation, a calculation, an interpretation, a prediction or an imagined possibility. Then ask what evidence would move the enquiry forward.",
-        "The source manuscript returns to this distinction throughout law, science, health, civic information and creative media. A group can apply the same habit to its own public communication, an assignment or a project proposal. The purpose is to make curiosity more productive and the limitations easier to see."
+        "A headline, a striking image or an idea that sounds almost too good. We can follow its sources and ask what it helps us understand.",
+        "Bring your curiosity and your questions. We’ll compare explanations and work out what would be useful to find out next."
       ],
       "activities": [
-        "Choose a public claim or illustration",
-        "Map the sources and assumptions",
-        "Compare alternative explanations",
-        "Draft a clearer question or caption"
+        "Choose a public claim",
+        "Follow the sources",
+        "Find the next question"
       ],
       "topics": [
         "Research literacy",
@@ -252,24 +235,23 @@
         "Scientific disagreement",
         "Communication"
       ],
-      "audience": "Research students, Teachers, Journalism and media groups, Lifelong learners.",
-      "practical": "Uses public or appropriately cleared material. Legal, medical and financial questions remain with the relevant qualified professionals.",
-      "status": "Suggested format ,  enquire to shape an occasion"
+      "audience": "Curious adults aged 18 and over who enjoy asking how we know what we know.",
+      "practical": "Bring public material or something you have permission to share. We’ll keep the discussion focused on the chosen question.",
+      "status": "Adults 18+ / by arrangement"
     },
     {
       "slug": "community-wealth",
       "title": "Who owns the future?",
       "category": "workshop",
-      "short": "Explore ownership, useful work and the value that a community can retain.",
+      "short": "What would a fair go look like in the place you call home?",
       "paragraphs": [
-        "An AI-generated business idea still needs people, equipment, customers, time and a workable arrangement. This workshop uses public proposals to explore how productive assets could be financed, operated, maintained and eventually owned. A community computing node or small enterprise can make the questions concrete.",
-        "Compare the perspectives of a worker, an existing owner, a customer, a financier and a community member. Follow costs and responsibilities over the life of an asset. The Braided Economy then opens another view: money, voluntary human time and actual outcomes need different measures."
+        "Choose a local business, a useful service or a piece of shared equipment. Let’s explore who does the work, who owns it and where the benefits go.",
+        "My community ownership and Braided Economy proposals offer possibilities to discuss. Your experience of earning, caring, volunteering or running something can make the conversation much richer."
       ],
       "activities": [
-        "Choose a sample enterprise or asset",
-        "Map owners, operators, users and responsibilities",
-        "Compare assumptions and missing evidence",
-        "Discuss what a fair go would mean in that setting"
+        "Choose a familiar example",
+        "Follow the work, costs and benefits",
+        "Sketch a fairer possibility"
       ],
       "topics": [
         "Mutual Futures",
@@ -277,24 +259,23 @@
         "Braided Economy",
         "Community wealth"
       ],
-      "audience": "Business students, Alumni, Social-enterprise groups, Researchers.",
-      "practical": "Educational discussion using illustrative cases. No investment offer, promised return or personalised financial advice is made.",
-      "status": "Suggested format ,  enquire to shape an occasion"
+      "audience": "Adults aged 18 and over interested in local life, useful work and shared opportunity.",
+      "practical": "We’ll use illustrative examples to explore ideas, with any business or financial decisions handled separately.",
+      "status": "Adults 18+ / by arrangement"
     },
     {
       "slug": "creative-lab",
       "title": "Make the idea visible",
       "category": "music-film",
-      "short": "Turn a complicated question into a storyboard, visual explanation or short creative concept.",
+      "short": "Got an idea that needs to get out of your head? Let’s give it a shape.",
       "paragraphs": [
-        "A question can become easier to understand when someone chooses a useful way to show it. This session can bring writers, designers, researchers and people with practical experience together around one agreed subject. A sketch, a game mechanic, a short script or a song response might be the right beginning.",
-        "The Build lane and Screen lane give the group a clear way to work with reality and imagination. Existing observations can anchor the story; an imagined scene can help expose a question. Generated pictures and speculative scenes should carry their origins so the audience can follow the distinction."
+        "A sketch, a scene, a song, a storyboard or a tiny prototype. Choose a form that helps someone else see what you mean.",
+        "I’ll bring my creative tools and project experience; you bring the spark. We can connect this with the Film Club I’m developing within Sandy Sports."
       ],
       "activities": [
-        "Choose an idea and an audience",
-        "Find the source material",
-        "Develop a storyboard or creative concept",
-        "Review what the audience might misunderstand"
+        "Choose an idea",
+        "Make a rough first version",
+        "Share it and see what it opens up"
       ],
       "topics": [
         "Film",
@@ -303,25 +284,24 @@
         "Science communication",
         "Infinity Engines"
       ],
-      "audience": "Creative students, Researchers, Media groups, Mixed-discipline teams.",
-      "practical": "Deliverable, software, equipment and rights to participant work are agreed for the session. Production of a finished film or commissioned artwork is a separate scope.",
-      "status": "Suggested format ,  enquire to shape an occasion",
+      "audience": "Adults aged 18 and over, including complete beginners and experienced creatives.",
+      "practical": "We’ll agree tools, materials and what you can take away. Ask about a longer production session if you want to go further.",
+      "status": "Adults 18+ / by arrangement",
       "club_link": true
     },
     {
       "slug": "play-and-belong",
       "title": "Play first, ideas later",
       "category": "stay",
-      "short": "Build an afternoon around enjoyable movement and the company of other people.",
+      "short": "A bit of beach play, a laugh and some good company.",
       "paragraphs": [
-        "Sport can be a doorway into friendship, teamwork, event design or a question about accessible recreation. It can also be worth doing simply because playing is fun. An agreed informal activity can be paired with a short conversation about the proposed Sandy Sports Club and the work that makes community recreation possible.",
-        "Choose a suitable activity, pace and setting for the group. Equipment, facilitation and any coaching need to be confirmed. People who prefer to watch, talk or take part in a quieter role should have room to enjoy the occasion too.",
-        "Luke is starting Sandy Sports Club, including its developing Film Club. An agreed programme could connect suitable beach play with a simple filming, storytelling or film-discussion activity. Club involvement and the equipment or facilitation for that occasion would need to be confirmed."
+        "Come for the game, the company or both. We can shape a social session around an activity and pace that suit your group.",
+        "I’m starting Sandy Sports Club to make more room for this kind of community life. We could add a little storytelling, filming or a conversation afterwards."
       ],
       "activities": [
-        "Agree an activity and pace",
-        "Enjoy an organised social session",
-        "Use optional reflection on teamwork or community sport"
+        "Choose a suitable beach activity",
+        "Enjoy a social game",
+        "Stay for a chat or a creative follow-up"
       ],
       "topics": [
         "Sandy Sports",
@@ -329,51 +309,48 @@
         "Belonging",
         "Event design"
       ],
-      "audience": "Student societies, Alumni, Visiting groups, Community groups.",
-      "practical": "Weather, surface, access, equipment and participant requirements determine suitability. Sandy Sports Club is proposed, with no clubhouse or established club service implied. Any club-linked programme is developed with the club arrangements agreed for that occasion.",
-      "status": "Suggested format ,  enquire to shape an occasion",
+      "audience": "Adults aged 18 and over who would enjoy a social sporting afternoon.",
+      "practical": "Tell me your group size and preferred pace. We’ll confirm equipment, conditions and a suitable place. Sandy Sports is a proposed club.",
+      "status": "Adults 18+ / by arrangement",
       "club_link": true
     },
     {
       "slug": "screen-and-discuss",
       "title": "A screen, a story, a conversation",
       "category": "music-film",
-      "short": "A film or visual presentation can give a group a shared place to begin.",
+      "short": "Watch something together. See where the conversation goes.",
       "paragraphs": [
-        "Choose an agreed piece of creative or project material and spend time with the questions it raises. A documentary treatment, source-linked presentation or short film can connect scientific, local and personal perspectives in a way a long report cannot.",
-        "The proposed Long Game: Grain by Grain offers one thread: a place, the capabilities people need and the future they might imagine together. The session can examine how a storyteller distinguishes evidence from a simulated scene, or it can simply open a wider discussion around an agreed theme.",
-        "Sandy Sports Club's developing Film Club provides another possible thread: watching, making and sharing island films. Its proposed modular LED screen kit is a fundraising goal, with any actual screening setup agreed for the event."
+        "A short film, a song video or a glimpse of a bigger project can give us plenty to talk about. We might explore the island, an imagined future or a story of your choosing.",
+        "The Film Club I’m developing within Sandy Sports is about making films as well as watching them. Bring a viewing idea, a story to tell or an interest in helping make the next one."
       ],
       "activities": [
-        "Choose cleared screening material",
-        "Watch together",
-        "Explore the story and its evidence",
-        "Discuss possible creative or research responses"
+        "Choose a film or visual story",
+        "Watch and talk together",
+        "Try a creative response if you fancy it"
       ],
       "topics": [
         "Film",
         "Grain by Grain",
         "Research communication"
       ],
-      "audience": "Film societies, Creative groups, Researchers, Community organisations.",
-      "practical": "Venue, equipment, screening rights, sound and weather arrangements must be agreed. An outdoor cinema installation or unreleased documentary screening is not assumed.",
-      "status": "Suggested format ,  enquire to shape an occasion",
+      "audience": "Film lovers, storytellers and curious adults aged 18 and over.",
+      "practical": "We’ll confirm screening rights, venue and equipment. The modular LED screen kit is a fundraising goal.",
+      "status": "Adults 18+ / by arrangement",
       "club_link": true
     },
     {
       "slug": "game-design",
       "title": "Play with the possibilities",
       "category": "workshop",
-      "short": "Explore a serious question through rules, choices, feedback and the pleasure of playing.",
+      "short": "What happens if we change the rules?",
       "paragraphs": [
-        "A game can let people try a decision rather than only hear about it. Begin with a question about a community, a scientific instrument, a shared resource or an imagined place, then ask which choices a player would make and how the game would respond.",
-        "The wider work includes civic simulations, virtual scientific worlds and an escape-room team-building proposal. This workshop can borrow their questions without implying an operating escape-room attraction. A paper prototype or simple playable idea may be enough to discover what is interesting and what needs to change."
+        "Take a shared resource, a local problem or an imagined world and turn it into a little game. Decide what people can do, try it out and see what surprises you.",
+        "A paper prototype is a perfectly good place to start. I’ll bring ideas from my simulations and creative projects; your group brings the play-testing."
       ],
       "activities": [
-        "Choose the player experience",
-        "Sketch rules, choices and feedback",
-        "Try a small prototype",
-        "Discuss enjoyment, accessibility and learning"
+        "Pick a situation",
+        "Invent a few choices and rules",
+        "Play, laugh and adjust"
       ],
       "topics": [
         "Game design",
@@ -381,73 +358,70 @@
         "Escape-room concepts",
         "Virtual Solar Swarm"
       ],
-      "audience": "Game-design students, Educators, Creative teams, Student societies.",
-      "practical": "A facilitated design session, not a booking for an established escape room. Tools, materials and any finished prototype are agreed in advance.",
-      "status": "Suggested format ,  enquire to shape an occasion"
+      "audience": "Playful adults aged 18 and over, with or without design experience.",
+      "practical": "We’ll agree simple materials or digital tools. This is a game-making session.",
+      "status": "Adults 18+ / by arrangement"
     },
     {
       "slug": "faculty-away-day",
-      "title": "A day beyond the faculty walls",
+      "title": "A day beyond the usual",
       "category": "stay",
-      "short": "Bring different disciplines into the same place and discover where their questions meet.",
+      "short": "Step outside the usual routine. Bring your people and a fresh question.",
       "paragraphs": [
-        "A useful away-day can combine an agreed project outing, a hosted conversation and time for independent exchange. Engineering, business, law, education, health and creative practitioners may each see something different in the same public project. The point is to make those connections available without forcing everyone into a single programme.",
-        "The group can choose a focused question or a broader introduction to A Fair Go in the Age of Superintelligence. Leave with an agreed record of useful questions, possible introductions and the matters that need separate follow-up. Formal research, placements and institutional commitments remain decisions for the people authorised to make them."
+        "Friends, colleagues, a community group or people from different fields: a day away can make space for conversations you rarely get around to.",
+        "We can combine an outing, a practical session and time to talk. Bring a shared interest or let the mix of people suggest the direction."
       ],
       "activities": [
-        "Agree the group’s purpose",
-        "Combine suitable outings and discussion",
-        "Map disciplinary connections",
-        "Identify independently useful next steps"
+        "Bring your shared interests",
+        "Mix an activity with conversation",
+        "Take home a useful idea or connection"
       ],
       "topics": [
         "Academic collaboration",
         "Interdisciplinary research",
         "Community capability"
       ],
-      "audience": "Faculties, Research centres, Leadership groups, Teaching teams.",
-      "practical": "Agenda, travel, venue, access, food and facilitation by agreement. The visit does not establish a university partnership or grant research access.",
-      "status": "Suggested format ,  enquire to shape an occasion",
+      "audience": "Adult friends, work teams, community groups and university groups, aged 18 and over.",
+      "practical": "We’ll agree timing, venue, access, food and costs around your group.",
+      "status": "Adults 18+ / by arrangement",
       "club_link": true
     },
     {
       "slug": "research-clinic",
-      "title": "The research-question clinic",
+      "title": "Ideas worth following",
       "category": "stay",
-      "short": "Bring an early idea and work towards a question someone can actually investigate.",
+      "short": "Got things you’d like to investigate? Let’s find some useful ways to get started.",
       "paragraphs": [
-        "A wide horizon can hide a small, valuable research problem. Choose one public project and identify what exists, what is proposed, what remains unknown and what a useful result would establish. The session can connect that question with relevant disciplines and public source material.",
-        "Possible outputs include a question map, a preliminary scope or a list of evidence and capabilities to seek. An academic participant retains their own standards, interests and independence. A negative finding or a better alternative can be a valuable outcome."
+        "Problems, inventions, things that fascinate you. Bring what you’ve been thinking about and we’ll explore it together.",
+        "We can look for useful connections, sources and ways to get started. My project records offer plenty of starting points; your interests set the direction."
       ],
       "activities": [
-        "Identify the originating problem",
-        "Inspect public sources and current limits",
-        "Define an investigable question",
-        "List methods, expertise and permissions needed"
+        "Share your starting idea",
+        "Look for useful sources",
+        "Choose a manageable investigation"
       ],
       "topics": [
         "Research design",
         "Academic independence",
         "Source archives"
       ],
-      "audience": "Research students, Supervisors, Graduates, Capstone coordinators.",
-      "practical": "An exploratory discussion. Supervision, ethics approval, access to facilities, data-sharing and commercial rights require separate arrangements.",
-      "status": "Suggested format ,  enquire to shape an occasion"
+      "audience": "Curious adults, makers, community investigators and researchers, aged 18 and over.",
+      "practical": "A first exploration can lead to your own next steps. Formal research, supervision and access arrangements are agreed separately.",
+      "status": "Adults 18+ / by arrangement"
     },
     {
       "slug": "island-enquiry-retreat",
       "title": "Make room for an island enquiry",
       "category": "stay",
-      "short": "A longer visit for groups that want time to think, create and enjoy being together.",
+      "short": "A little more island time for the idea you keep putting off.",
       "paragraphs": [
-        "A multi-day format can give a group room to explore one question from several directions. It might combine hosted discussions, suitable public-place outings, independent work, creative activity and meals, with time to enjoy the island between sessions. The plan begins with what the group hopes to understand or make.",
-        "Accommodation can be sourced through local estate agents or other accommodation providers under their own terms. A holiday rental can only host the agreed activity when its owner or authorised agent has permitted it. Event setup, pack-down and cleaning can be scoped separately with suitable local providers. The proposed ready SET Co-op is one future coordination pathway, not an established staffing guarantee."
+        "Bring friends, collaborators or a small team and give yourselves space to think, make and enjoy the place. We can mix hosted sessions with time that is entirely yours.",
+        "A conversation, a walk, a creative afternoon and a shared meal might be enough. Let’s choose a pace that leaves room for both the people and the project."
       ],
       "activities": [
-        "Agree purpose, dates and pace",
-        "Choose accommodation and venue arrangements",
-        "Combine hosted and self-directed sessions",
-        "Plan setup, cleaning and a useful handover"
+        "Choose what you would enjoy",
+        "Plan a few sessions and plenty of breathing room",
+        "Leave with something worth continuing"
       ],
       "topics": [
         "Research",
@@ -455,33 +429,33 @@
         "Team learning",
         "Community capability"
       ],
-      "audience": "Small research teams, Creative collaborators, Alumni groups, Professional groups.",
-      "practical": "Enquiry only. Accommodation, venue approval, transport, catering, equipment, noise conditions and supplier responsibilities must be confirmed; no current agent partnership is implied.",
-      "status": "Suggested format ,  enquire to shape an occasion",
+      "audience": "Adults aged 18 and over planning a small-group stay.",
+      "practical": "Book accommodation with its provider. We’ll agree hosted activities, venue permissions, local support and costs before you commit.",
+      "status": "Adults 18+ / by arrangement",
       "club_link": true
     },
     {
       "slug": "straddie-camp-out",
       "title": "Straddie camp-out",
       "category": "stay",
-      "short": "Bring your tent for a night on Minjerribah, with an evening conversation and a short morning session with Luke.",
+      "short": "Bring your tent and a curious mind. Make a night of it on Straddie.",
       "paragraphs": [
-        "Set up at a booked campground on Minjerribah / North Stradbroke Island, then meet Luke for a small-group conversation at a place agreed with the campground or venue manager. Bring a question, a creative idea or a project to talk through. Reconvene the next morning for a short reflection and a practical next step.",
-        "For a first camp-out, consider an established campground with the facilities your group needs. Amity Point is one option to check. Ask about tent sites, toilets, showers, accessible routes and a suitable place for the group to meet. A nearby venue can also work for the hosted sessions."
+        "Settle into your booked campground, then meet me for an evening conversation. Bring an idea, a story or a question you would enjoy sharing.",
+        "We’ll meet again for a short morning session before you head off. There’s time between for your own meal, a quiet evening and the pleasure of being on the island."
       ],
       "activities": [
-        "Arrive with time to settle in and set up your tent.",
-        "Join an evening discussion around a shared question.",
-        "Bring your own food and make time to eat together if the venue permits.",
-        "Meet again the next morning to share notes and choose what to do next."
+        "Arrive and settle into your campsite",
+        "Meet for an evening conversation",
+        "Pick up the thread the next morning"
       ],
       "topics": [
         "Small-group conversation",
         "Creative collaboration",
         "Project planning"
       ],
-      "audience": "Small groups of adults, friends, creative teams and university collaborators who are comfortable arranging their own camping.",
-      "practical": "Enquire with your group size, dates, camping experience and access needs. Agree the meeting place, hosted sessions and weather fallback with Luke before booking. Book your own campsite and ferry, and bring your own tent, bedding, torch, drinking water and food. Follow campground rules for quiet hours, cooking, waste and fire restrictions."
+      "audience": "Adults aged 18 and over who are comfortable arranging their own camping.",
+      "practical": "Agree our sessions and a weather fallback with me first. Book your campsite and ferry, bring your own gear and food, and follow campground rules.",
+      "status": "Adults 18+ / by arrangement"
     }
   ],
   "themes": [
@@ -958,33 +932,33 @@
   "practical": {
     "planning_steps": [
       {
-        "title": "Bring a starting point",
-        "text": "Tell us who is coming, the question or activity that interests you, and your preferred dates."
+        "title": "Bring your interests",
+        "text": "Tell me what you would enjoy, who is coming and when."
       },
       {
-        "title": "Shape the occasion",
-        "text": "Agree a suitable pace, route or venue, access needs, food, equipment and any local supplier requirements."
+        "title": "Find a good fit",
+        "text": "We’ll choose the activity, pace, place and practical details together."
       },
       {
-        "title": "Receive a clear proposal",
-        "text": "Confirm scope, inclusions, exclusions, price, payment and cancellation terms before committing."
+        "title": "Know the plan",
+        "text": "I’ll confirm the price, inclusions and arrangements before you book."
       },
       {
-        "title": "Meet, enjoy, follow the thread",
-        "text": "Spend time together and choose whether any useful question, source or relationship deserves a next step."
+        "title": "Enjoy the day",
+        "text": "Meet, share, play or make something. Follow the connections that interest you."
       }
     ],
-    "access": "Describe the practical access requirements that would help your group participate. Routes, seating, rest breaks, toilet access, transport and an indoor alternative can be discussed around the actual plan. Accessibility is confirmed for the chosen setting rather than promised across the whole island.",
-    "weather": "Outdoor activities depend on the conditions. An agreed plan can include a different public route, an indoor discussion, rescheduling or cancellation terms. The booking proposal should state how changes are handled.",
-    "getting_here": "Allow time for the mainland-to-island journey and onward travel. Book transport and check current timetables directly with the relevant operator. Your gathering’s meeting place and timing will be confirmed separately.",
-    "country": "Minjerribah is Quandamooka Country. Strange but True does not speak for Quandamooka people or offer their cultural knowledge as its own. Cultural experiences, restricted knowledge and access to particular places require the relevant authority and arrangements.",
-    "photos": "Enjoy the occasion without assuming that everyone wants to be recorded. Photography, audio, video, publication and any research use are discussed separately. A social visit does not automatically make someone a research participant.",
-    "children": "Tell us the ages and supervision needs of participants when enquiring so a suitable format can be discussed. Requirements vary with the activity and setting.",
-    "partnerships": "University names, source links and local project references identify invitations and subjects to explore. They do not indicate endorsement, an institutional agreement or an existing accommodation-agent partnership.",
+    "access": "Tell me what would help you enjoy the day: seating, shade, a quiet setting, shorter walks or breaks. We’ll choose a suitable place together.",
+    "weather": "We’ll agree a weather alternative before the day.",
+    "getting_here": "Check your ferry and onward travel, then we’ll fit the gathering around your arrival and departure.",
+    "country": "Minjerribah is Quandamooka Country. We’ll respect local people, places and permissions. Quandamooka cultural experiences belong with authorised Quandamooka hosts.",
+    "photos": "Ask before recording or sharing someone’s image. Everyone chooses whether to take part.",
+    "children": "Hosted Meet Me on Straddie activities are for adults aged 18 and over.",
+    "partnerships": "Activities with clubs, venues or local suppliers are arranged with the people involved.",
     "illustrations": "Generated illustrations help show the kinds of activities and ideas being explored. They do not document an existing facility, a guaranteed sighting or a confirmed event."
   },
   "hosts": {
-    "intro": "A small gathering can be arranged in a suitable hired venue or holiday property when the person authorised to approve its use has agreed. Accommodation bookings and hosted activities remain clearly scoped.",
+    "intro": "Have a holiday property or a welcoming local venue? Let’s explore a small gathering that fits your place and guests.",
     "pathway": [
       {
         "title": "Guest or group brief",
@@ -1003,8 +977,8 @@
         "text": "Agree access, timing, keys, equipment checks, cleaning expectations and responsibility for any issues."
       }
     ],
-    "ready_set": "The proposed ready SET Co-op could become a coordination pathway for suitable local providers and training opportunities. It is currently a proposal with developing software. Each actual task needs an available provider, agreed payment and the appropriate competence and authorisation.",
-    "agent_cta": "Local estate agents, property managers, venue owners and service providers are welcome to discuss a possible arrangement. No agency, property or staffing partnership is currently represented as confirmed."
+    "ready_set": "I’m developing ready SET Co-op as a way to connect local work and learning. It is still a proposal. Any setup or cleaning for your visit will have a named provider and agreed tasks and costs.",
+    "agent_cta": "Local agents, venue owners and suppliers: tell me what you can offer and the kinds of visits that suit you."
   },
   "source": {
     "title": "A Fair Go in the Age of Superintelligence",

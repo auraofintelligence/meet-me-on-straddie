@@ -37,7 +37,7 @@ Luke supplied the portrait, travel, creative and beach photographs used here. Th
 
 ## Enquiries
 
-The planner prepares a brief locally and forwards the visitor to the existing Strange but True contact form. It does not submit, charge or confirm a booking. Academic enquiries use `University invitation and collaboration`; island visits use `Meet Me on Straddie`. The existing site's shared script supports recognised `topic` and plain-text `message` query parameters.
+The visitor form submits a single enquiry directly to the existing Strange but True Apps Script service. It records a request and does not charge or confirm a booking. Visit questions and booking requests use the existing `Meet Me on Straddie` category. Submission uses the established `form_type`, `name`, `reply_to`, `topic` and `message` fields.
 
 All business-site links and the enquiry handoff use `https://strangebuttrue.xyz/`. Links to separate Aura of Intelligence projects retain their own addresses.
 
@@ -89,3 +89,17 @@ The main menu now has four plain destinations: Home, Read the invitation, Visit 
 
 Sprite artwork is now used as a landmark on selected cards. The reading index uses compact text links, the experience index uses each category illustration once, and gatherings use two distinct illustrations. The site now shows 24 illustrated cards across its pages, down from 110. The original image atlases and Luke's photographs are unchanged. Local validation passed for all 103 pages, all 737 manuscript paragraphs and 377 links. The reading list, mobile layout, footer links and back-to-top control were checked in a browser.
 
+
+## Visitor invitation copy, 8 December 2026
+
+Luke requested a concise, playful and sincere invitation for adults from all walks of life, grounded in Joyful Responsible Abundance. Updated the welcome, visitor pages, all 19 experiences, gatherings, stays, camping, club connections and enquiry wording. Hosted visits are adults only, 18 and over. The first gatherings are described as early editions, with availability agreed directly.
+
+The booking form submits directly to the existing inbox and Google spreadsheet, without a second form or personal details in a URL. Each request carries a unique reference, preferred date, adult group size, picked ideas and optional stay details. Wrapping help text remains visible on mobile. All manuscript text and embedded source links remain unchanged.
+
+## Focused booking journey, 8 December 2026
+
+Visitor navigation now follows Visit Straddie, Find your day and Request a date. Supplementary reading remains accessible in an optional footer, and the visitor pages no longer force a previous/next tour. The booking form posts one request to the existing Strange but True Apps Script enquiry service. Email is required because that service uses it as the reply-to address. The form includes a Brisbane-dated MM reference, date, adult group size, picked activities and optional notes. Native submission uses the existing field contract; no customer details are placed in a redirect URL.
+
+The privacy page explains the actual email and spreadsheet handling, booking confirmation, photo choices and correction/removal requests. Its saved-list clearing button works locally. Customer data and private register links are excluded from this repository.
+
+DOM integration checks exercised required fields, the age confirmation, payload construction, reference generation, question intent, duplicate-submit prevention and list clearing. The service submission was intercepted during testing, so no test email was sent.
