@@ -129,3 +129,10 @@ The same enquiry form receives the preference, shared interests and island avail
 The local route now introduces concrete ways to join in: building and testing, making films and music, and bringing people together. A single Say hello action opens the local enquiry. Payment-category radio cards and the required preference have been removed. Volunteering and paid workshops or one-to-one sessions are explained briefly, with any cost agreed before starting. Local introductions ask for interests and availability; dates and group-size fields remain available for the booking route.
 
 The local invitation now leads with casual catch-ups for readers and project followers: coffee, a beer, a bite or a relaxed chat. Project involvement and paid sessions sit in an optional disclosure. The local enquiry welcomes a social message and availability, without requiring an offer of work or a payment preference.
+
+
+## Purpose-specific initial enquiry
+
+The enquiry now adapts its wording and fields to a working session, casual catch-up or question. It asks for contact details and a message, with flexible timing for meetings and group size for working sessions. Initial accommodation questions have been removed. Optional meeting-place/access notes ask for actionable venue preferences. The attendance confirmation applies when arranging a meeting, while questions can be sent without it.
+
+A plain text timing field accepts dates, several possible days or a rough timeframe without the intrinsic sizing of the iPhone date control. Form copy, inputs, selection rows and actions use an 18px scale. Controls and grid tracks are constrained to their available width. The existing enquiry endpoint, private inbox/register contract, references and duplicate-submit protection are preserved.

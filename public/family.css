@@ -267,3 +267,29 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .local-catchup>.sprite{width:150px;aspect-ratio:1}
 .local-catchup h2{font-size:1.65rem;line-height:1.2}
 @media(max-width:530px){.local-catchup{display:block}.local-catchup>.sprite{width:120px;margin:0 0 1.5rem}}
+
+
+/* One readable form scale and controls that fit their grid cells. */
+.booking-form{font-size:1.125rem;min-width:0;max-width:100%}
+.booking-form .form-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.booking-form .field,.booking-form fieldset,.booking-form .selected-ideas,.booking-form .form-grid>.full{min-width:0;max-width:100%;font-size:1.125rem}
+.booking-form .field>label,.booking-form .intent-options label,.booking-form .intent-options legend,.booking-form .field-hint,.booking-form .fine,.booking-form .check,.booking-form .check span,.booking-form .plan-list li,.booking-form .remove,.booking-form .text-button{font-size:1.125rem;line-height:1.5}
+.booking-form input:not([type=radio]):not([type=checkbox]),.booking-form textarea{display:block;box-sizing:border-box;width:100%;min-width:0;max-width:100%;inline-size:100%;min-inline-size:0;max-inline-size:100%;font-size:1.125rem;font-weight:400}
+.booking-form textarea{min-height:7rem}.booking-form textarea.compact-answer{min-height:5.5rem}
+.booking-form .field-hint{font-weight:400}
+.booking-form .optional-label{display:inline-block;font-weight:400;color:var(--muted);font-size:1.125rem}
+.booking-form .planning-details>summary{font-size:1.125rem;line-height:1.5;padding:.75rem 0}
+.booking-form .planning-details>.field{margin-top:1rem}
+.booking-form .selected-ideas h2{font-size:1.375rem;line-height:1.25}
+.booking-form .plan-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.75rem}
+.booking-form .plan-list li>span{min-width:0;overflow-wrap:anywhere}
+.booking-form .remove,.booking-form .text-button{min-height:44px;padding:.35rem .6rem;color:var(--white);background:transparent;border:1px solid var(--line);border-radius:6px;text-decoration:none;font-weight:400;white-space:normal}
+.booking-form .remove:hover,.booking-form .text-button:hover{border-color:var(--purple)}
+.booking-form .button{font-size:1.125rem;max-width:100%;white-space:normal}
+.booking-form .intent-options label{min-height:44px;font-weight:400}
+.booking-form .intent-options input{accent-color:var(--purple)}
+@media(max-width:530px){.booking-form .form-grid{grid-template-columns:minmax(0,1fr)}.booking-form .form-grid>.full{grid-column:1}.booking-form{padding:1rem}.booking-form .intent-options{gap:.2rem}.booking-form .intent-options label{width:100%}}
+
+.booking-form input[type=radio],.booking-form input[type=checkbox]{font-size:1.125rem}
+
+.booking-form .selected-ideas h2{margin:0 0 .5rem}.booking-form .plan-list{margin:0}.booking-form .plan-list li{margin:0;padding:0;border-bottom:0}
