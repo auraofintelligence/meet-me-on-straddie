@@ -110,3 +110,8 @@ DOM integration checks exercised required fields, the age confirmation, payload 
 Luke clarified the audience: adults already interested in the grand narrative and connected systems, seeking deeper investigation, contributions and continuing relationships. The visitor overview now explains the connected work and Build/Screen relationship, with prominent manuscript and project links. Three meeting formats replace the generic leisure catalogue. Stays, existing detail pages and club connections support that purpose. The direct enquiry asks which work draws the visitor in, without requiring a university affiliation or reading the entire document.
 
 Linked 8 remains the approved source while Luke develops later drafts. The manuscript text and source links are unchanged. The earlier content.json summary has been corrected to 59 chapters and the imported manuscript word count. Existing booking delivery and the private 9 am admin summary are unchanged.
+
+
+## Guided visitor journey and readable typography, 8 December 2026
+
+The visitor route is now a three-step journey: the invitation, choosing a meeting format, and arranging the session. The three format choices use native radio controls and one Continue button, passing the selection directly into the existing enquiry form. Reading, stays, club links and practical details remain available in optional disclosures. The visitor footer is compact. Standalone links and footer copy use readable sizing, link arrows stay with their labels, and long bright-blue link lists have been replaced with quiet panels inside the optional reading areas. No manuscript content or enquiry delivery service was changed.

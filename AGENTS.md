@@ -36,3 +36,6 @@
 - The approved source for this revision is Linked 8, even though Luke is developing version 33. Preserve the imported manuscript until he supplies a replacement. Source details in content.json must match manuscript.json.
 
 - Brand spelling is **Ready SET Co-op**, with a capital R. Use it consistently in site copy, headings and project labels. The imported manuscript records remain faithful to the supplied file; normalise this brand spelling when rendering the reading edition. Do not change domain names or repository slugs.
+
+- Keep a guided visitor journey: connect with the vision, choose a meeting format, then send the request. Background reading, stays and other project links belong in optional disclosures. Avoid repeated route menus, competing calls to action or a large visitor footer.
+- Body links and footer text must be comfortably readable. Use at least 16px for supporting copy and 17px for standalone links/footer copy. Avoid tiny green links, long bright-blue underlined link lists and arrows wrapping onto a line alone. Keep the original identity colours for purposeful accents and buttons.

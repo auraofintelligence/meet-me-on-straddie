@@ -10,7 +10,9 @@ const booking = q('[data-booking-form]');
 if (booking) {
   const params = new URLSearchParams(location.search);
   const experience = params.get('experience');
-  if (experience && experience.length <= 160 && !plan.includes(experience) && plan.length < 40) {
+  if (experience && experience.length <= 160 && params.get('flow') === 'meeting') {
+    plan = [experience]; savePlan();
+  } else if (experience && experience.length <= 160 && !plan.includes(experience) && plan.length < 40) {
     plan.push(experience); savePlan();
   }
   if (params.get('intent') === 'question') q('[name=intent][value=question]', booking).checked = true;
