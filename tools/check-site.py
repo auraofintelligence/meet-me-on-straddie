@@ -58,7 +58,7 @@ class Page(HTMLParser):
 
 
 def clean(text):
-    return text.replace('\u2014', ', ').replace('\u2013', '-')
+    return text.replace('\u2014', ', ').replace('\u2013', '-').replace('ready SET Co-op', 'Ready SET Co-op')
 
 
 pages = {}

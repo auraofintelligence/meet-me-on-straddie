@@ -703,10 +703,10 @@
       "title": "Learning, capability and the qualified self",
       "short": "Practical knowledge that can travel with a person and remain useful to the next group.",
       "paragraphs": [
-        "The proposed ready SET Co-op explores support for sustainable employment and training. Its developing portal includes local groups, learning guides, course-building tools, progress records and administrative workspaces. Cooperative formation and training-organisation registration remain to be established; some courses are deliberately draft material.",
+        "The proposed Ready SET Co-op explores support for sustainable employment and training. Its developing portal includes local groups, learning guides, course-building tools, progress records and administrative workspaces. Cooperative formation and training-organisation registration remain to be established; some courses are deliberately draft material.",
         "The qualified self is a person’s continuing record of capability. Formal qualifications, work samples, supervised assessments, practical experience and voluntary contributions carry different authority. A receiving organisation still decides what somebody is authorised to do in that setting, under its own responsibilities.",
         "This theme connects education with handovers and institutional memory. A useful induction can show a new committee member what the role requires. A practitioner can preserve a method. A student can retain a permitted record of an experiment after the semester ends. AI-generated teaching material needs review by someone competent in the subject.",
-        "For a hosted gathering, the proposed relationship with ready SET Co-op offers a future way to coordinate suitable local work such as setup, pack-down and cleaning. Actual tasks, providers, qualifications, payment and responsibility must be established for each occasion. The website should never present a proposed cooperative as an existing guaranteed labour service."
+        "For a hosted gathering, the proposed relationship with Ready SET Co-op offers a future way to coordinate suitable local work such as setup, pack-down and cleaning. Actual tasks, providers, qualifications, payment and responsibility must be established for each occasion. The website should never present a proposed cooperative as an existing guaranteed labour service."
       ],
       "questions": [
         "What evidence shows that someone can apply a skill?",
@@ -715,7 +715,7 @@
       ],
       "links": [
         {
-          "label": "ready SET Co-op",
+          "label": "Ready SET Co-op",
           "url": "https://readysetco-op.com/"
         },
         {
@@ -1067,7 +1067,7 @@
         "text": "Agree access, timing, keys, equipment checks, cleaning expectations and responsibility for any issues."
       }
     ],
-    "ready_set": "I’m developing ready SET Co-op as a way to connect local work and learning. It is still a proposal. Any setup or cleaning for your visit will have a named provider and agreed tasks and costs.",
+    "ready_set": "I’m developing Ready SET Co-op as a way to connect local work and learning. It is still a proposal. Any setup or cleaning for your visit will have a named provider and agreed tasks and costs.",
     "agent_cta": "Local agents, venue owners and suppliers: tell me what you can offer and the kinds of visits that suit you."
   },
   "source": {

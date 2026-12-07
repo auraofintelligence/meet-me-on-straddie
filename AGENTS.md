@@ -34,3 +34,5 @@
 
 - Meet Me on Straddie is for relationships with adults already interested in the grand narrative and connected systems, who want to investigate, build or create. Lead with that shared purpose. Walking, sport, meals and island stays support the meeting. The concise formats are Explore the connections, Work on a system, and Create the next piece. Keep direct date requests and existing detail URLs; do not restore a generic leisure catalogue.
 - The approved source for this revision is Linked 8, even though Luke is developing version 33. Preserve the imported manuscript until he supplies a replacement. Source details in content.json must match manuscript.json.
+
+- Brand spelling is **Ready SET Co-op**, with a capital R. Use it consistently in site copy, headings and project labels. The imported manuscript records remain faithful to the supplied file; normalise this brand spelling when rendering the reading edition. Do not change domain names or repository slugs.
