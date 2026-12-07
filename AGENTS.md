@@ -39,3 +39,5 @@
 
 - Keep a guided visitor journey: connect with the vision, choose a meeting format, then send the request. Background reading, stays and other project links belong in optional disclosures. Avoid repeated route menus, competing calls to action or a large visitor footer.
 - Body links and footer text must be comfortably readable. Use at least 16px for supporting copy and 17px for standalone links/footer copy. Avoid tiny green links, long bright-blue underlined link lists and arrows wrapping onto a line alone. Keep the original identity colours for purposeful accents and buttons.
+
+- Mobile navigation must be a compact dropdown anchored to the Menu button. Do not use a full-width expanding navigation panel or push the page content down. Keep the links readable and close the dropdown on outside click, link selection or Escape.
