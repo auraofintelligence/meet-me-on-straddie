@@ -1082,19 +1082,19 @@
     {
       "id": "explore-connections",
       "title": "Explore the connections",
-      "short": "You’ve found a thread in the work. Let’s follow it through Aura, ownership, science and the larger story, and discover where our interests meet.",
+      "short": "Curious about my book or Aura of Intelligence? We can talk through the ideas, look at an example and test your objections.",
       "art": "ideas-salon"
     },
     {
       "id": "work-on-a-system",
       "title": "Work on a system",
-      "short": "Choose a project you want to understand properly. We can examine its design, explore the prototype and work through what needs testing or developing.",
+      "short": "Bring a project or pick one of mine. I’ll show you how it works and we can try changing it together.",
       "art": "aura-workshop"
     },
     {
       "id": "create-together",
       "title": "Create the next piece",
-      "short": "A prototype, an investigation, a scene, a song or a shared plan. Bring your skills and imagination. Let’s find something worthwhile to develop together.",
+      "short": "Let’s write a chorus, build a web page or sketch out a film scene. Bring what you’ve got so far or start with me on the day.",
       "art": "creative-lab"
     }
   ],

@@ -19,10 +19,10 @@ if (booking) {
   }
   const profiles = {
     booking: {
-      title: 'Let’s sort out a time.', eyebrow: 'Step 3 of 3: Make a plan',
+      title: 'Let’s sort out a time.', eyebrow: 'Paid sessions on Straddie',
       intro: 'Tell me what you’d like to explore, who’s coming and when. I’ll reply with availability and a price.',
       label: 'What would you like to work on?',
-      hint: 'A project you want to understand, an idea to test, or something you’d like to make.',
+      hint: 'For example, building a website with AI, writing a song or exploring one of my projects.',
       timing: 'A date, a few possible days or “flexible”.',
       send: 'Send session request →',
       next: 'I’ll reply by email. A booking is confirmed once we’ve agreed the details and any payment.'

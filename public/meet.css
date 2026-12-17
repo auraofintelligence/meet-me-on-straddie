@@ -1,0 +1,38 @@
+/* Strange but True meeting pages */
+.wrap { max-width:1080px }
+.nav { min-height:76px; padding-block:.35rem }
+.brand img { width:90px }
+.brand .site-name { font-size:18px; line-height:.98; text-transform:uppercase; color:#b68aff; text-shadow:0 0 12px #8f4dff99 }
+.site-name span:last-child { color:var(--cyan); text-shadow:0 0 12px #5fd8ff88 }
+.site-name b { color:var(--gold); text-shadow:0 0 12px #ffd16688 }
+.navlinks>a { font-size:17px }
+.meet-intro { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(0,1fr); gap:clamp(2rem,5vw,5rem); align-items:center; padding-block:3rem }
+.meet-intro img { width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; object-position:50% 12%; border-radius:8px; box-shadow:0 0 38px #5fd8ff2e,0 20px 70px #0008 }
+.meet-intro h1 { max-width:12ch; text-wrap:balance }
+.meet-lead { font-size:clamp(1.2rem,2.1vw,1.35rem); color:var(--muted) }
+.meet-price { color:var(--muted); margin-bottom:0 }
+.meet-more { border-top:1px solid var(--line); padding-block:3rem; background:#171728; scroll-margin-top:85px }
+.meet-more h2 { font-size:clamp(2rem,4vw,3rem) }
+.meet-more h3 { font-size:1.35rem; color:var(--gold); margin-bottom:.6rem }
+.meet-topics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:2rem; margin-top:2rem }
+.meet-topics p { margin:0 }
+.meet-more .actions { align-items:center; gap:1.5rem }
+.meet-social { border-top:1px solid var(--line); padding-top:2rem; max-width:75ch }
+.meet-more details { margin-inline:0 }
+@media(max-width:800px){
+ .meet-intro { grid-template-columns:1fr; gap:1.4rem; padding-block:2rem }
+ .meet-intro img { aspect-ratio:1.65; object-position:50% 2%; max-height:360px }
+ .meet-topics { grid-template-columns:1fr; gap:1.5rem }
+ .meet-more { padding-block:2rem }
+}
+@media(max-width:530px){
+ .brand img { width:71px }
+ .meet-intro>div { display:contents }
+ .meet-intro { gap:1rem }
+ .meet-intro img { grid-row:3 }
+ .meet-intro :is(p,h1,.actions) { margin:0 }
+ .meet-intro h1 { font-size:clamp(2.5rem,11vw,3.1rem) }
+ .meet-intro .eyebrow { font-size:1rem }
+ .meet-intro .meet-lead { font-size:1.125rem }
+ .meet-more .actions { justify-content:center }
+}
